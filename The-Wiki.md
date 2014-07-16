@@ -1,9 +1,9 @@
-Welcome to the TARDIS wiki!
+Welcome to the **TARDIS wiki**!
 
 A working entity version of the TARDIS for Garry's Mod. 
 > The TARDIS (Time and Relative Dimension in Space) is a time machine and spacecraft in the British science fiction television programme Doctor Who and its associated spin-offs The Sarah Jane Adventures, Torchwood and more.
 
-Information from http://en.wikipedia.org/wiki/TARDIS
+Information from **http://en.wikipedia.org/wiki/TARDIS**
 
 Usage 
 
@@ -13,53 +13,53 @@ Use the sonic screwdriver (another addon of mine) on the TARDIS to link it to yo
 
 FAQ: 
 
-Q: Isn't there another TARDIS addon like this? 
+**Q**: Isn't there another TARDIS addon like this? 
 
-A: Yes, there is. This one is a take to improve upon that one, and models are used with permission. 
+**A**: Yes, there is. This one is a take to improve upon that one, and models are used with permission. 
 
-Q: Can it fly? 
+**Q**: Can it fly? 
 
-A: Sure, while inside press E on the console to toggle flightmode - WASD for movement, shift to boost, space for up and ctrl for down. 
+**A**: Sure, while inside press E on the console to toggle flightmode - WASD for movement, shift to boost, space for up and ctrl for down. 
 
-Q: Can it turn invisible? 
+**Q**: Can it turn invisible? 
 
-A: Yeah, right click when you're inside as the pilot - or right click on it with the sonic. 
+**A**: Yeah, right click when you're inside as the pilot - or right click on it with the sonic. 
 
-Q: Where can I find this 'Sonic Screwdriver'? 
+**Q**: Where can I find this 'Sonic Screwdriver'? 
 
-A: http://steamcommunity.com/sharedfiles/filedetails/?id=153825236 
+**A**: http://steamcommunity.com/sharedfiles/filedetails/?id=153825236 
 
-Q: Help! My view is inside the box? 
+**Q**: Help! My view is inside the box? 
 
-A: Conflicting view addon, Player Resizer is one known to cause issues. (Thanks to PsychoBot for finding this one) 
+**A**: Conflicting view addon, Player Resizer is one known to cause issues. (Thanks to PsychoBot for finding this one) 
 
-Q: It's an error, what do I do? 
+**Q**: It's an error, what do I do? 
 
-A: You may have too many addons installed. 
+**A**: You may have too many addons installed. 
 
-Q: The interior isn't working on <map>, help? 
+**Q**: The interior isn't working on <map>, help? 
 
-A: There isn't much I can do about that, but press Alt-E to get in the tardis, it will bypass the interior and go straight to flight-mode. 
+**A**: There isn't much I can do about that, but press Alt-E to get in the tardis, it will bypass the interior and go straight to flight-mode. 
 
-Q: Can you make a different interior? 
+**Q**: Can you make a different interior? 
 
-A: Later. 
+**A**: Later. 
 
-Q: I can't link the sonic!? 
+**Q**: I can't link the sonic!? 
 
-A: Hold walk key (usually alt) + attack key (usually mouse1) 
+**A**: Hold walk key (usually alt) + attack key (usually mouse1) 
 
 ---------------------------------------------
 
-The autors: [Matt Jeanes](http://steamcommunity.com/id/mattjeanes), [Benjamoose](http://steamcommunity.com/id/benjamuffin).
+The autors: **[Matt Jeanes](http://steamcommunity.com/id/mattjeanes)**, **[Benjamoose](http://steamcommunity.com/id/benjamuffin)**.
 
-Offical link: http://steamcommunity.com/sharedfiles/filedetails/?id=154492380
+Offical link: **http://steamcommunity.com/sharedfiles/filedetails/?id=154492380**
 
-Facepunch thread: http://facepunch.com/showthread.php?t=1300340 
+Facepunch thread: **http://facepunch.com/showthread.php?t=1300340**
 
-The BETA of the TARDIS mod: [https://github.com/mattjeanes/tardis/tree/rewrite](https://github.com/mattjeanes/tardis/tree/rewrite)
+The BETA of the TARDIS mod: **[https://github.com/mattjeanes/tardis/tree/rewrite](https://github.com/mattjeanes/tardis/tree/rewrite)**
 
-The author of the wiki: [TheDoctorSoadTV](http://steamcommunity.com/id/TheDoctorSoad/)
+The author of the wiki: **[TheDoctorSoadTV](http://steamcommunity.com/id/TheDoctorSoad/)**
 
 
 Credit to BBC for the exterior/interior models, and to the Doctor Who Team for a code snippet which makes the light on the top. All other coding by me.
@@ -68,5 +68,4 @@ Credit to BBC for the exterior/interior models, and to the Doctor Who Team for a
 
 Installation
 
-Put this folder into Steam/Steamapps/(Steam username or 'Common')/garrysmod/garrysmod/addons/
-
+Put this folder into **Steam**_/_**Steamapps**_/_**(Steam username or 'Common')**_/_**garrysmod**_/_**garrysmod**_/_**addons**_/_
