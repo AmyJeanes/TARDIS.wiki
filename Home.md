@@ -43,7 +43,7 @@ A: There isn't much I can do about that, but press Alt-E to get in the tardis, i
 
 Q: Can you make a different interior? 
 
-A: No, stop asking. 
+A: Later. 
 
 Q: I can't link the sonic!? 
 
