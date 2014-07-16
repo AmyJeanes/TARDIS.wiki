@@ -27,7 +27,7 @@ FAQ:
 
 **Q**: Where can I find this 'Sonic Screwdriver'? 
 
-**A**: http://steamcommunity.com/sharedfiles/filedetails/?id=153825236 
+**A**: **http://steamcommunity.com/sharedfiles/filedetails/?id=153825236** 
 
 **Q**: Help! My view is inside the box? 
 
