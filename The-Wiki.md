@@ -5,7 +5,7 @@ A working entity version of the TARDIS for Garry's Mod.
 
 Information from **http://en.wikipedia.org/wiki/TARDIS**
 
-Usage 
+Usage:
 
 Use the sonic screwdriver (another addon of mine) on the TARDIS to link it to your Sonic device. You may then point at the ground to designate a location for the TARDIS to move to. Press R to initiate de-materialization. Alternatively, you can press R and the TARDIS will move straight to your AimPos. You can also now move the TARDIS directly from Wiremod, with basic inputs or an extensive E2 library (tardis* functions). To go inside the interior, press E on the TARDIS, if you press E on the console you get enter flightmode. During flight, the TARDIS can de-materialise to your AimPos by left clicking. Pressing Mouse2 will put the TARDIS into 'phase mode' and turn it invisible, pressing again reverses this. To exit flightmode or 'third-person', press E and you'll be taken back into the interior. To exit the TARDIS itself, simply walk over to the door and press E on it, or hold alt while exiting third person. With the sonic screwdriver and a linked TARDIS, you can hold left and right click at the same time to initiate tracking mode. The beeps will be faster if you're pointing near it. 
 
