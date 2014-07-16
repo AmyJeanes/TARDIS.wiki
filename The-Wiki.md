@@ -51,7 +51,7 @@ FAQ:
 
 ---------------------------------------------
 
-The autors: **[Matt Jeanes](http://steamcommunity.com/id/mattjeanes)**, **[Benjamoose](http://steamcommunity.com/id/benjamuffin)**.
+The autors: [Matt Jeanes](http://steamcommunity.com/id/mattjeanes), [Benjamoose](http://steamcommunity.com/id/benjamuffin).
 
 Offical link: **http://steamcommunity.com/sharedfiles/filedetails/?id=154492380**
 
@@ -59,10 +59,10 @@ Facepunch thread: **http://facepunch.com/showthread.php?t=1300340**
 
 The BETA of the TARDIS mod: **[https://github.com/mattjeanes/tardis/tree/rewrite](https://github.com/mattjeanes/tardis/tree/rewrite)**
 
-The author of the wiki: **[TheDoctorSoadTV](http://steamcommunity.com/id/TheDoctorSoad/)**
+The author of the wiki: [TheDoctorSoadTV](http://steamcommunity.com/id/TheDoctorSoad/)
 
 
-Credit to BBC for the exterior/interior models, and to the Doctor Who Team for a code snippet which makes the light on the top. All other coding by me.
+Credit to [BBC](http://www.bbc.com/) for the exterior/interior models, and to the Doctor Who Team for a code snippet which makes the light on the top. All other coding by me.
 
 ---
 
