@@ -63,3 +63,10 @@ The author of the wiki: [TheDoctorSoadTV](http://steamcommunity.com/id/TheDoctor
 
 
 Credit to BBC for the exterior/interior models, and to the Doctor Who Team for a code snippet which makes the light on the top. All other coding by me.
+
+---
+
+Installation
+
+Put this folder into Steam/Steamapps/(Steam username or 'Common')/garrysmod/garrysmod/addons/
+
