@@ -6,7 +6,7 @@ _A working entity version of the TARDIS for Garry's Mod._
 Links:
 ---
 
-Offical link: **http://steamcommunity.com/sharedfiles/filedetails/?id=307175678**
+Steam Workshop: **http://steamcommunity.com/sharedfiles/filedetails/?id=307175678**
 
 Facepunch thread: **http://facepunch.com/showthread.php?t=1300340**
 
