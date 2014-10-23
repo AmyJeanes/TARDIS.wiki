@@ -1,7 +1,7 @@
 A working entity version of the TARDIS for Garry's Mod.
 > The TARDIS (Time and Relative Dimension in Space) is a time machine and spacecraft in the British science fiction television programme Doctor Who and its associated spin-offs The Sarah Jane Adventures, Torchwood and more.
 
-—[Wikipedia](http://en.wikipedia.org/wiki/TARDIS)
+\- [Wikipedia](http://en.wikipedia.org/wiki/TARDIS)
 
 Links:
 ---
