@@ -1,3 +1,3 @@
 #  [[Home]]
 ### Usage
- - [[Doors]]
+- [[Doors]]
