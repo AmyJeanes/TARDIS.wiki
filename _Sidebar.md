@@ -1,5 +1,3 @@
-[[Home]]
-
-**Usage**
----
+#  [[Home]]
+### Usage
  - [[Something]]
