@@ -2,4 +2,4 @@
 ### Usage
 - [[Doors]]
 
-##[[Glossary]]
+###[[Glossary]]
