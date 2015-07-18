@@ -1,0 +1,1 @@
+The TARDIS was designed with extensions in mind, in the form of modules. This means that anyone can add their own features to the addon without touching the base addon code at all. There is an API which people can use to help the creation of their extensions, with useful features to prevent lots of copy-pasted code.
