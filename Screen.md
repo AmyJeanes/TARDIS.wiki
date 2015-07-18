@@ -30,4 +30,18 @@ Roboto size 20
 `ENT:AddScreen(string name, function callback)`
 This function is used to add a screen to the array of buttons presented to the user when they open the menu. The callback has 3 arguments: `entity self, panel frame, panel screen`. `self` is the exterior entity, `frame` is the frame which you should parent your derma items to, and `screen` is the entire screen panel.
 
-#### 
+#### ENT:GetScreens
+`ENT:GetScreens()`
+Returns all screens that were registered with `ENT:AddScreen` as a table.
+
+#### ENT:ScreenActive
+`ENT:ScreenActive(string name)`
+Returns a table of every screen that is currently displaying the given screen name, or nil if there isn't any. Can be used an as optimisation - don't run intensive code if the screen isn't being shown anywhere.
+
+#### ENT:PushScreen
+`ENT:PushScreen(string name, panel screen, panel f, panel f2)`
+Pushes f2 onto the 'directory' stack and hides f. `name` is appended to the page title, e.g. `Settings/Options/Music`
+
+#### ENT:PopScreen
+`ENT:PopScreen(panel screen, bool all)`
+Reverses the process of `ENT:PushScreen`, going back up the stack in order. If `all` is true, then the function will recursively call itself until it is at the top level.
