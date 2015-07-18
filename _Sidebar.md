@@ -6,6 +6,7 @@
 - [[Hooks]]
 - [[Screen]]
 - [[Interior]]
+- [[Parts]]
 - [[Bind]]
 - [[Settings]]
 - [[Data]]
