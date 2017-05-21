@@ -11,4 +11,4 @@
 - [[Settings]]
 - [[Data]]
 
-###[[Glossary]]
+### [[Glossary]]
