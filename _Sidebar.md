@@ -1,6 +1,7 @@
 #  [[Home]]
 ### Usage
 - [[Doors]]
+- [[Console Variables]]
 
 ### [[API]]
 - [[Hooks]]
