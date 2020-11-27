@@ -12,9 +12,9 @@ For viewing convenience, the hooks list has been split between Client and Server
 Beware some hooks may not actually pass values listed here to functions when they're called. Always check for invalid values!
 
 ## Exterior
- - [Client](hooks-ext-cl)
- - [Server](hooks-ext-sv)
+ - [Client](Exterior-Client-Hooks)
+ - [Server](Exterior-Server-Hooks)
 
 ## Interior
- - [Client](hooks-int-cl)
- - [Server](hooks-int-sv)
+ - [Client](Interior-Client-Hooks)
+ - [Server](Interior-Server-Hooks)
