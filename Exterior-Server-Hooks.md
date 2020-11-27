@@ -215,6 +215,10 @@ Called when a player has entered the TARDIS.
 
 Called when the TARDIS has fully dematerialized.
 
+## StopMap
+`function(self)`
+
+Called when the TARDIS has fully materialized.
 
 ## CanTriggerHads
 `Bool canHads function(self)`
