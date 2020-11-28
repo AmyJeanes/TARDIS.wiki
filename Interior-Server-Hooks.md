@@ -48,12 +48,15 @@ Called when power has been toggled. Bool on is the new power state.
 Called when damage is received. Return false to negate the damage.
 
 
-## health-depleted
+## OnHealthDepleted
 ` function(self)`
 
-**TODO:** This hook breaks naming conventions and should be renamed
-
 Called when health is zero.
+
+## OnHealthChange
+` function(self, Number newhealth, Number oldhealth)`
+
+Triggered when health changes.
 
 
 ## PlayerInitialize

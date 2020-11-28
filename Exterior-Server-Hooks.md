@@ -1,9 +1,7 @@
 
 
-## health-change
-` function(self)`
-
-**TODO:** This hook should be renamed as it breaks naming conventions.
+## OnHealthChange
+` function(self, Number newhealth, Number oldhealth)`
 
 Triggered when health changes.
 
@@ -80,7 +78,7 @@ Called after a player has exited the interior.
 Called before flight is enabled.
 
 
-## health-depleted
+## OnHealthDepleted
 ` function(self)`
 
 Called when health is zero.
