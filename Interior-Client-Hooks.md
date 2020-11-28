@@ -31,15 +31,15 @@ Called when a part is drawn.
 
 
 ## ShouldDrawLight
-`Bool drawLight function(self, Int lightID, DLight light)`
+`Bool drawLight function(self, Int? lightID, DLight? light)`
 
-Queried to know if the current light should be drawn. Might not actually pass arguments.
+Queried to know if the current light should be drawn.
 
 
 ## PlayerInitialize
 ` function(self, Player ply)`
 
-Presumably same as server-side.
+Used to initialize client data, net.Read* functions are available to read server sent data.
 
 
 ## PreDrawPart
@@ -51,8 +51,7 @@ Called before a part is drawn.
 ## ShouldDraw
 `Bool dontDraw function(self)`
 
-Queried to know if, for whatever reason, the interior shouldn't draw.
-
+Return false to hide the interior in the current drawing context.
 
 ## OnRemove
 ` function(self)`
