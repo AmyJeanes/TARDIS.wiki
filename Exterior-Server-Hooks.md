@@ -168,7 +168,7 @@ Called when damage is received. Return false to negate the damage.
 ## PlayerInitialize
 ` function(self, Player ply)`
 
-Called to initialize player data
+Called to initialize player data. net.Write* functions are available here to send initial data to the client.
 
 
 ## CanToggleDoor
