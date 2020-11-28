@@ -9,7 +9,7 @@ Triggered when health changes.
 ## DoorCollisionOverride
 `Bool shouldCollide function(self)`
 
-Return true to force doors to collide.
+Return true to force doors to collide. Prevents player from walking through the potentially open doors.
 
 
 ## ShouldExteriorDoorCollide
@@ -21,19 +21,19 @@ Return false to stop exterior door from colliding.
 ## PhysicsUpdate
 ` function(self, PhysObj physobj)`
 
-Called on every physics update
+Called on every physics update.
 
 
 ## ShouldTurnOffRotorwash
 `Bool forceOff function(self)`
 
-Forces rotorwash to turn off
+Return true to force rotorwash to turn off.
 
 
 ## LockedUse
 ` function(self, Entity/Player activator, Entity/Player caller)`
 
-Called when the TARDIS is used.
+Called when the TARDIS is used while locked. Return true to suppress default locked message sent to player chat.
 
 
 ## OnTakeDamage
@@ -57,7 +57,7 @@ Called when a player exits.
 ## CanPlayerEnterDoor
 `Bool canEnter function(self)`
 
-Return false to prevent anyone from entering via WALK+USE.
+Return false to prevent anyone from entering via teleport, with WALK+USE or when there is no interior.
 
 
 ## CanPlayerExit
@@ -105,7 +105,7 @@ Called when a bodygroup is changed.
 ## CanDemat
 `Bool canDemat function(self)`
 
-Called before de-materializing.
+Called before dematerializing.
 
 
 ## CanTurnOffFlight
@@ -117,13 +117,13 @@ Called before flight is disabled.
 ## CanPlayerEnter
 `Bool canEnter function(self, ply)`
 
-Called when a player tries to enter?
+Return false to disallow player entry.
 
 
 ## ShouldThinkFast
 `Bool function(self)`
 
-Return true to think faster.
+Return true to think faster. Useful for accurate timesteps for e.g. animations.
 
 
 ## Initialize
@@ -135,13 +135,16 @@ Direct hook to the ENT:Initialize() function.
 ## CanLock
 `Bool canLock function(self)`
 
-Called before locking the doors.
+**TODO:** This hook breaks the TARDIS hook principals as it explicitly requires a hook to return true to allow locking.
+This should be changed to return false to disallow but otherwise allow by default.
+
+Return true to allow locking.
 
 
 ## CanMat
 `Bool canMat function(self)`
 
-Called before materializing.
+Return false to disallow materialisation.
 
 
 ## PowerToggled
@@ -151,9 +154,9 @@ Called when power has been toggled. `Bool on` is the new power state.
 
 
 ## ShouldTurnOnRotorwash
-`Forces the rotorwash to turn on. function(self)`
+` function(self)`
 
-self
+Return true to enable rotorwash, overridden by ShouldTurnOffRotorwash hook.
 
 
 ## ShouldTakeDamage
@@ -201,7 +204,7 @@ Called when the exterior skin is changed.
 ## VortexEnabled
 ` function(Returns whether or not the vortex is enabled )`
 
- Probably shouldn't add hooks to this. Better to use Exterior:IsVortexEnabled(Player pilot)?
+Return false to hide the vortex, useful for e.g. Destination scanner camera.
 
 
 ## PlayerEnter
@@ -241,10 +244,10 @@ Called before float is turned off. Return false to refuse.
 ## PostPlayerInitialize
 ` function(self, Player ply)`
 
-Unknown. Called after player data has been initialized?
+Called after player data has been sent.
 
 
 ## Think
 ` function(self)`
 
-Direct hook to the ENT:Think() function
+Direct hook to the ENT:Think() function,
