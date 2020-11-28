@@ -3,13 +3,13 @@
 ## PreDrawPortal
 ` function(self)`
 
-Called before the portal is drawn?
+Called before any world portal is drawn.
 
 
 ## ShouldTurnOffFlightSound
 `Bool shouldOff function(self)`
 
-Return true to force flight sound off?
+Return true to force flight sound off.
 
 
 ## StopDemat
@@ -19,7 +19,7 @@ Called when the TARDIS has fully dematerialized.
 
 
 ## VortexEnabled
-` function(Returns whether or not the vortex is enabled )`
+` function(Returns whether or not the vortex is enabled)`
 
  Probably shouldn't add hooks to this. Better to use Exterior:IsVortexEnabled(Player pilot)?
 
@@ -27,7 +27,7 @@ Called when the TARDIS has fully dematerialized.
 ## PostDrawPortal
 ` function(self)`
 
-Called after the portal is drawn?
+Called after any world portal is drawn.
 
 
 ## ShouldDrawProjectedLight
@@ -51,7 +51,7 @@ Queried to force the exterior lamp on.
 ## ShouldTurnOffLight
 `Bool forceOff function(self)`
 
-Queried to force the exterior lamp off
+Queried to force the exterior lamp off.
 
 
 ## PreDraw
@@ -75,7 +75,7 @@ Direct hook to ENT:Think()
 ## ShouldEmitDoorSound
 `Bool noSound function(self)`
 
-Queried to know whether or not the door should emit sound?
+Return false to prevent door sounds.
 
 
 ## DrawPart
@@ -87,7 +87,7 @@ Called when a part is drawn.
 ## ShouldNotRenderPortal
 `Bool dontRender, Bool drawBlack function(self, Entity portalParent, WorldPortal portal, WorldPortal exitPortal, Vector origin?)`
 
-Queried if the portal should be drawn.
+Queried if the world portal should be drawn.
 
 
 ## OnRemove
@@ -99,13 +99,13 @@ Direct hook to ENT:OnRemove()
 ## PlayerInitialize
 ` function(self, Player ply)`
 
-Called to initialize player data?
+Called to initialize player data, net.Write* functions are available here to send data to clients.
 
 
 ## Destination
 ` function(self, Player ply, enabled)`
 
-Called when Desination selection is entered (DeLorean teleporter)
+Called when Destination selection is entered (DeLorean teleporter)
 
 
 ## PilotChanged
