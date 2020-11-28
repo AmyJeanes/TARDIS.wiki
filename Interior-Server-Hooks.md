@@ -15,7 +15,7 @@ Direct hook to the ENT:OnRemove() function.
 ## PartUsed
 ` function(self, TardisPart part, Player activator)`
 
-Called whenever a part is used. Utilized by the Control Sequence system.
+Called whenever a part is used.
 
 
 ## Think
@@ -33,7 +33,7 @@ Direct hook to the ENT:Initialize() function.
 ## PlayerEnter
 ` function(self, Player ply, Bool notp)`
 
-Called when a player has entered the TARDIS.
+Called when a player has entered the interior.
 
 
 ## PowerToggled
@@ -51,25 +51,27 @@ Called when damage is received. Return false to negate the damage.
 ## health-depleted
 ` function(self)`
 
+**TODO:** This hook breaks naming conventions and should be renamed
+
 Called when health is zero.
 
 
 ## PlayerInitialize
 ` function(self, Player ply)`
 
-Called to initialize player data
+Called to initialize player data. net.Write* functions are available here to send data to the client.
 
 
 ## CanStartControlSequence
 `Bool canStart function(self)`
 
-Called before starting a Control Sequence. Return false to refuse.
+Return false to prevent control sequence start.
 
 
 ## PostPlayerInitialize
 ` function(self, Player ply)`
 
-Unknown. Called after player data has been initialized?
+Called after player data has been initialized.
 
 
 ## OnTakeDamage
