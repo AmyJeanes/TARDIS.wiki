@@ -3,6 +3,8 @@
 ## health-change
 ` function(self)`
 
+**TODO:** This hook should be renamed as it breaks naming conventions.
+
 Triggered when health changes.
 
 
