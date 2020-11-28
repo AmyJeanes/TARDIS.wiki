@@ -99,7 +99,7 @@ Direct hook to ENT:OnRemove()
 ## PlayerInitialize
 ` function(self, Player ply)`
 
-Called to initialize player data, net.Write* functions are available here to send data to clients.
+Called to initialize player data, net.Read* functions are available here to read data sent from the server.
 
 
 ## Destination
