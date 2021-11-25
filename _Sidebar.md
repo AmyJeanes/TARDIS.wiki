@@ -4,6 +4,8 @@
 - [[Console Variables]]
 
 ### [[API]]
+- [[Controls]]
+- [[Tips]]
 - [[Hooks]]
   - [[Using Hooks]]
   - Exterior
