@@ -1,11 +1,11 @@
 ## New control system 
 
 Instead of having to use functions like  
-`self:Demat()`  
-`self:Mat()`  
-`self:ToggleFloat()`  
-you can now use   
-`TARDIS:Control(<control_name>, <activator/player>)`  
+`  self:Demat()`  
+`  self:Mat()`  
+`  self:ToggleFloat()`  
+you can now use:  
+`  TARDIS:Control(<control_name>, <activator/player>)`  
   
 This interface is same for all controls, and it automates notifications, server/client interaction and interior tip texts (which you still can change)  
   
