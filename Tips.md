@@ -43,18 +43,19 @@ PartTips = {
 ```
  
 ## Adding custom tips (the tips which aren't connected to any of the parts)
-If tip isn't related to a part, you need to add a new section called CustomTips for interior parameters
-(inside section T.Interior, alongside Parts = {...}, Controls = {...}, ...)
+If tip isn't related to a part, you need to add a new section called `CustomTips` for interior parameters
+(inside section `T.Interior`, alongside `Parts = {...}, Controls = {...}, ...)`
 
 Adding of the tips is the same, but you always need to specify the tip text 
 
-Example: 
+Example:
+```lua
 Parts = {...}, ...
 CustomTips = {
     {pos = Vector(8.8, 5, 5.5), right = false, down = true, text = "Nothing to see here, it's just air", },
     ...
 }
-
+```
 
 ## (Optional) Configure tip settings
 There are default values for settings, so you don't need to specify those
