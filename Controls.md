@@ -10,7 +10,9 @@ you can just type `PART.Control = <control_name>`, and it will create the `PART:
 You may still use the old ways to add controls if any kind of complex behaviour is required
 
 However, the best and recommended way to specify controls is in the interior metadata (the main interior file in lua/tardis/interiors folder)
+
 To do that, after `Parts = { ... },`, insert the list of controls like this:
+
 ```lua
 Parts = {
    ...
@@ -28,8 +30,12 @@ We recommend you to change the way the controls are specified into this new (met
 The implementation of all controls is in a single folder lua/tardis/controls of the main addon
 (https://github.com/MattJeanes/TARDIS/tree/main/lua/tardis/controls)
 
-Currently supported controls (values of control_name):
-- Movement and other physical controls: `teleport flight float hads vortexflight fastreturn physlock handbrake enginerelease`
-- Setting and TARDIS state controls: `power repair door doorlock cloak toggle_screens sonic_dispenser redecorate isomorphic`
-- Screen-opening controls: `coordinates virtualconsole music scanner settings`
-- Third person controls: `thirdperson destination`
+## Currently supported controls (values of control_name):
+### Physical and movement-related controls 
+`teleport flight float hads vortexflight fastreturn physlock handbrake enginerelease`
+### Setting and TARDIS state controls
+`power repair door doorlock cloak toggle_screens sonic_dispenser redecorate isomorphic`
+### Screen-opening controls
+`coordinates virtualconsole music scanner settings`
+### Third person view controls
+`thirdperson destination`
