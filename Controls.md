@@ -1,12 +1,12 @@
 ## Control system
 
-Instead of having to use functions like self:Demat(), self:Mat(), self:ToggleFloat()
+Instead of having to use functions like `self:Demat()`, `self:Mat()`, `self:ToggleFloat()`
 you can use `TARDIS:Control(<control_name>, <activator/player>)`
 
 This interface is same for all controls, and it automates the notifications, the server/client interaction, and interior tip text presets (which you can reconfigure)
 
 What is more, instead of specifying `PART:Use(ply) { ... }` function in its code, 
-you can just type PART.Control = <control_name>, and it will create the PART:Use() function for you
+you can just type `PART.Control = <control_name>`, and it will create the `PART:Use()` function for you
 You may still use the old ways to add controls if any kind of complex behaviour is required
 
 However, the best and recommended way to specify controls is in the interior metadata (the main interior file in lua/tardis/interiors folder)
