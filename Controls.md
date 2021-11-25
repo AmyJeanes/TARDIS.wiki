@@ -11,7 +11,7 @@ You may still use the old ways to add controls if any kind of complex behaviour 
 
 However, the best and recommended way to specify controls is in the interior metadata (the main interior file in lua/tardis/interiors folder)
 To do that, after `Parts = { ... },`, insert the list of controls like this:
-```
+```lua
 Parts = {
    ...
 },
