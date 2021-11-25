@@ -41,10 +41,26 @@ The implementation of all controls is in a single folder lua/tardis/controls of 
 
 ## Currently supported controls (values of control_name):
 ### Physical and movement-related controls 
-`teleport flight float hads vortexflight fastreturn physlock handbrake enginerelease`
+```teleport
+flight
+float
+hads
+vortexflight
+fastreturn
+physlock
+handbrake
+enginerelease```
 ### Setting and TARDIS state controls
-`power repair door doorlock cloak toggle_screens sonic_dispenser redecorate isomorphic`
+```power
+repair 
+door 
+doorlock 
+cloak 
+toggle_screens 
+sonic_dispenser 
+redecorate 
+isomorphic```
 ### Screen-opening controls
-`coordinates virtualconsole music scanner settings`
+```coordinates virtualconsole music scanner settings```
 ### Third person view controls
-`thirdperson destination`
+```thirdperson destination```
