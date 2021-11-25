@@ -1,4 +1,4 @@
-As you might now, in the recent few updates, a new control system has been added to the game
+## Control system
 
 Instead of having to use functions like self:Demat(), self:Mat(), self:ToggleFloat()
 you can use `TARDIS:Control(<control_name>, <activator/player>)`
