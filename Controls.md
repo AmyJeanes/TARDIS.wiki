@@ -1,4 +1,4 @@
-## Control system
+## New control system 
 
 Instead of having to use functions like `self:Demat()`, `self:Mat()`, `self:ToggleFloat()`
 you can use `TARDIS:Control(<control_name>, <activator/player>)`
