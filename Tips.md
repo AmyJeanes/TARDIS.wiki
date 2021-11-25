@@ -1,7 +1,7 @@
 ## Tip system
 
 There are several ways to add tips to your interior, however, here I will write only about the most up-to-date and recommended one.
-All actions are done in the interior metadata file (the main file of your interior in lua/tardis/interiors folder) 
+All actions are done in the interior metadata file (the main file of your interior in `lua/tardis/interiors` folder) 
 
 ## Adding part tips (the tips related to specific parts, highlighted with control sequences etc.)
 Add a new section called `PartTips` for interior parameters
