@@ -46,7 +46,7 @@ teleport
 flight
 float
 hads
-vortexflight
+vortex_flight
 fastreturn
 physlock
 handbrake
