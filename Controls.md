@@ -82,4 +82,8 @@ destination
 spin_cycle
 spin_toggle
 spin_switch 
+shields (?)
+stabilizers (?)
+interior_lights (?)
+
 ```
