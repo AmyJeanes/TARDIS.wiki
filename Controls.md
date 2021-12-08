@@ -77,3 +77,9 @@ settings
 thirdperson 
 destination
 ```
+### Coming in the next updates
+```
+spin_cycle
+spin_toggle
+spin_switch 
+```
