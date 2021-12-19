@@ -50,7 +50,7 @@ vortex_flight
 fastreturn
 physlock
 handbrake
-enginerelease
+engine_release
 ```
 ### Setting and TARDIS state controls
 ```
