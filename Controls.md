@@ -70,7 +70,6 @@ coordinates
 virtualconsole 
 music 
 scanner 
-settings
 ```
 ### Third person view controls
 ```
@@ -87,3 +86,4 @@ stabilizers (?)
 interior_lights (?)
 
 ```
+
