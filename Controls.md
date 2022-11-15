@@ -43,6 +43,7 @@ The implementation of all controls is in a single folder lua/tardis/controls of 
 ### Physical and movement-related controls 
 ```
 teleport
+random_coords
 flight
 float
 hads
@@ -51,6 +52,10 @@ fastreturn
 physlock
 handbrake
 engine_release
+
+spin_cycle  (cycles between all spinning options)
+spin_toggle (turns spinning on and off)
+spin_switch (switches direction)
 ```
 ### Setting and TARDIS state controls
 ```
@@ -60,6 +65,7 @@ door
 doorlock 
 cloak 
 toggle_screens 
+toggle_scanners 
 sonic_dispenser 
 redecorate 
 isomorphic
@@ -74,13 +80,11 @@ scanner
 ### Third person view controls
 ```
 thirdperson 
+thirdperson_careful (requires ALT+E / WALK+USE instead of E / USE)
 destination
 ```
 ### Coming in the next updates
 ```
-spin_cycle
-spin_toggle
-spin_switch 
 shields (?)
 stabilizers (?)
 interior_lights (?)
