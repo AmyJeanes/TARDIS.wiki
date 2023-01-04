@@ -11,6 +11,15 @@ For viewing convenience, the hooks list has been split between Client and Server
 
 Beware some hooks may not actually pass values listed here to functions when they're called. Always check for invalid values!
 
+| Hook | Arguments | Returns | int / ext / both | Server / Client / Shared | Description |
+|-|-|-|-|-|-|
+|Draw|-|-|i|C|Called when the interior is drawn.|
+|PreDraw|-|-|i|C|Called before the interior is drawn.|
+|Think|-|-|i|C|Direct hook into ENT:Think()|
+|PostDrawTranslucentRenderables|-|-|i|C|Called after translucent models are drawn.|
+|DrawPart|-|-|i|C|Called when a part is drawn.|
+|ShouldDrawLight|Int? lightID, DLight? light|Bool|i|C|Queried to know if the current light should be drawn.|
+
 ## Exterior
  - [Client](Exterior-Client-Hooks)
  - [Server](Exterior-Server-Hooks)
