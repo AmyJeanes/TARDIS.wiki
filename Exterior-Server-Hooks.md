@@ -202,8 +202,9 @@ Called when the exterior skin is changed.
 
 
 ## VortexEnabled
-` function(Returns whether or not the vortex is enabled )`
+` function(self)`
 
+Returns whether or not the vortex is enabled.
 Return false to hide the vortex, useful for e.g. Destination scanner camera.
 
 
@@ -218,7 +219,7 @@ Called when a player has entered the TARDIS.
 
 Called when the TARDIS has fully dematerialized.
 
-## StopMap
+## StopMat
 `function(self)`
 
 Called when the TARDIS has fully materialized.

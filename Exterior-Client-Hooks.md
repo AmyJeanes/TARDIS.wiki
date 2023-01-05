@@ -19,9 +19,10 @@ Called when the TARDIS has fully dematerialized.
 
 
 ## VortexEnabled
-` function(Returns whether or not the vortex is enabled)`
+` function(self)`
 
- Probably shouldn't add hooks to this. Better to use Exterior:IsVortexEnabled(Player pilot)?
+ Returns whether or not the vortex is enabled.
+Probably shouldn't add hooks to this. Better to use Exterior:IsVortexEnabled(Player pilot)?
 
 
 ## PostDrawPortal
