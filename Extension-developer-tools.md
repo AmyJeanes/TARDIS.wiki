@@ -18,3 +18,19 @@ TBA
 - click the lamp with the "USE" key (default: E) to generate the code for adding this lamp into this current state into the TARDIS
 (the code will be printed into the console)
 - to disable this, set the convar to 0 (`tardis2_debug_lamps 0`)
+
+## TARDIS TextureSet generator
+
+**How to use:** 
+- Toggled by a convar (console variable) called `tardis2_debug_textures` (1 to enable, 0 to disable)
+- If enabled, spawning the TARDIS will print to the console the list of all textures in a TextureSet format 
+
+
+
+## TARDIS Power / Warning state toggle
+
+- `tardis2_debug_power` toggles the power in your TARDIS
+- `tardis2_debug_warning` switches the TARDIS between 10% and 100% of health
+
+Both only work for server administrators
+We recommend using these only for debugging effects in different states, not for everyday gaming (since it might ruin the gameplay)
