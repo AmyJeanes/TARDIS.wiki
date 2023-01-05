@@ -69,7 +69,7 @@ Interior part textures:
 
 **How to use:** 
 - to enable debug messages, set console variable `tardis2_debug` to 1 (0 to disable). 
-- the messages appear in the console by default. To make them appear in chat, set console variable `tardis2_debug_chat` to 1 (0 to disable)
+- the messages appear in the console by default. To make them appear in chat, set convar `tardis2_debug_chat` to 1 (0 to disable)
 - while scripting any TARDIS behaviour, use `tardisdebug(...)` or `TARDIS:Debug(...)` function to print absolutely ANYTHING
 - the function can have any number of arguments of any type, including tables: `tardisdebug(anything, anything, anything, ...)`
 - values will be printed for both SERVER and CLIENT separately
