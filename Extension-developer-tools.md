@@ -1,4 +1,4 @@
-# TARDIS Debug Pointer
+## TARDIS Debug Pointer
 
 **How to use:** 
 - run console command `tardis2_debug_pointer` in the console to spawn the pointer entity
@@ -8,7 +8,7 @@
 **Options:**
 TBA
 
-# TARDIS Lamps Debugger
+## TARDIS Lamps Debugger
 
 **How to use:** 
 - Toggled by a convar (console variable) called `tardis2_debug_lamps`
