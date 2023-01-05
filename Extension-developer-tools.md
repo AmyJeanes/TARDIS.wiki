@@ -23,8 +23,33 @@ TBA
 
 **How to use:** 
 - Toggled by a convar (console variable) called `tardis2_debug_textures` (1 to enable, 0 to disable)
-- If enabled, spawning the TARDIS will print to the console the list of all textures in a TextureSet format 
+- If enabled, spawning the TARDIS will print to the console a list of all its submaterials in a TextureSet format 
 
+Example:
+```lua
+Interior textures:
+
+{"self", 0, "models/cem/toyota_smith/ceiling"},
+{"self", 1, "models/cem/toyota_smith/ceilingmesh"},
+{"self", 2, "models/cem/toyota_smith/ceilingl_a"},
+{"self", 3, "models/cem/toyota_smith/ceilingl_b"},
+
+...
+
+Interior part textures:
+
+{"door", 0, "models/doctorwho1200/toyota/2013/exterior"},
+{"door", 1, "models/doctorwho1200/toyota/2013/stjohn"},
+{"door", 2, "models/doctorwho1200/toyota/2013/windows"},
+{"toyota_audio_system", 0, "models/cem/toyota_smith/details"},
+{"toyota_balls", 0, "models/cem/toyota_smith/details"},
+{"toyota_bouncy_lever", 0, "models/cem/toyota_smith/details"},
+{"toyota_console_details", 0, "models/cem/toyota_smith/details"},
+{"toyota_console_details", 1, "models/cem/toyota_smith/detailsm"},
+{"toyota_console_scanner", 0, "models/cem/toyota_smith/screen"},
+{"toyota_console_scanner", 1, "models/cem/toyota_smith/console"},
+...
+```
 
 
 ## TARDIS Power / Warning state toggle
