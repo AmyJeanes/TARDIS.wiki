@@ -102,11 +102,3 @@ Beware some hooks may not actually pass values listed here to functions when the
 | Exterior | ShouldNotRenderPortal          | CLIENT | Queried if the world portal should be drawn.                                                   | `Bool dontRender, Bool drawBlack`  | `Entity portalParent, WorldPortal portal, WorldPortal exitPortal, Vector origin?` |
 | Interior | PostDrawTranslucentRenderables | CLIENT | Called after translucent models are drawn                                                      | `-` | `-` |
 
-
-## Exterior
- - [Client](Exterior-Client-Hooks)
- - [Server](Exterior-Server-Hooks)
-
-## Interior
- - [Client](Interior-Client-Hooks)
- - [Server](Interior-Server-Hooks)
