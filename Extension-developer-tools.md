@@ -6,7 +6,18 @@
 - click the pointer with the "USE" key (default: E) to output its coordinates into the console 
 
 **Options:**
-TBA
+- `model` - sets the model of the pointer
+- `part` - sets the model of the pointer to the model of a specific part
+- `scale X` - sets the scale of the pointer to X
+- `pos X Y Z` - spawns the pointer at the specific coordinates related to the current interior (**only works INSIDE the TARDIS**)
+- `ang X Y Z` - sets the initial angle of the pointer
+
+The options may follow each other. Examples:
+```
+tardis2_debug_pointer model models/hunter/plates/plate.mdl scale 0.5
+tardis2_debug_pointer part tardis2010_wibblylever pos 20.4 100 0
+tardis2_debug_pointer pos 0 0 100 ang 0 -90 180 scale 1.5
+```
 
 ## TARDIS Lamps Debugger
 
