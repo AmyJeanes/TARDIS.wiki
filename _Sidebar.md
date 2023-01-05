@@ -6,7 +6,7 @@
 ### [[API]]
 - [[Controls]]
 - [[Tips]]
-- [[Debug-tools-for-extension-developers]]
+- [[Debug tools for extension developers]]
 - [[Hooks]]
   - [[Using Hooks]]
 - [[Screen]]
