@@ -18,6 +18,20 @@ TBA
 - click the lamp with the "USE" key (default: E) to generate the code for adding this lamp into this current state into the TARDIS
 (the code will be printed into the console)
 - to disable this, set the convar to 0 (`tardis2_debug_lamps 0`)
+- _**NOTE:**_ unlike projected lights, the lamp debug entities don't support the `shadows` parameter and will always have them enabled
+
+**Output example:**
+```lua
+{
+	color = Color(255, 125, 35),
+	texture = "effects/flashlight/soft",
+	fov = 156.36363220215,
+	distance = 661.45452880859,
+	brightness = 0.75,
+	pos = Vector(6.7666015625, 42.2294921875, 164.078125),
+	ang = Angle(28.094324111938, 94.355094909668, -131.17744445801),
+},
+```
 
 ## TARDIS TextureSet generator
 
@@ -25,7 +39,7 @@ TBA
 - Toggled by a convar (console variable) called `tardis2_debug_textures` (1 to enable, 0 to disable)
 - If enabled, spawning the TARDIS will print to the console a list of all its submaterials in a TextureSet format 
 
-Example:
+**Output example:**
 ```lua
 Interior textures:
 
@@ -51,6 +65,14 @@ Interior part textures:
 ...
 ```
 
+## TARDIS debug messages
+
+**How to use:** 
+- to enable debug messages, set console variable `tardis2_debug` to 1 (0 to disable). 
+- the messages appear in the console by default. To make them appear in chat, set console variable `tardis2_debug_chat` to 1 (0 to disable)
+- while scripting any TARDIS behaviour, use `tardisdebug(...)` or `TARDIS:Debug(...)` function to print absolutely ANYTHING
+- the function can have any number of arguments of any type, including tables: `tardisdebug(anything, anything, anything, ...)`
+- values will be printed for both SERVER and CLIENT separately
 
 ## TARDIS Power / Warning state toggle
 
