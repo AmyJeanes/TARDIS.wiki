@@ -6,6 +6,7 @@
 ### [[API]]
 - [[Controls]]
 - [[Tips]]
+- [[Lights, lamps and light states]]
 - [[Debug tools for extension developers]]
 - [[Hooks]]
   - [[Using Hooks]]
