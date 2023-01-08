@@ -1,7 +1,7 @@
 > Note: a TARDIS can not have more than 3 lights; it can have as many lamps as you like, as long as it doesn't become laggy
 
 ## Adding lights to the addon
-The lights are specified in two tables: `Light` (for the main light) and `Lights` (for the additional ones).
+The lights are specified in two tables of interior metadata: `Light` (for the main light) and `Lights` (for the additional ones).
 
 ```lua
 T.Interior = {
@@ -76,5 +76,80 @@ Lights = {
 }
 ```
 
+## Adding lamps (projected lights) to the addon
+Lamps are defined in the `Lamps` table of the interior metadata:
 
+```lua
+T.Interior = {
+    ...
+    Lamps = {
+        some_lamp_id1 = { <1st lamp data> },
+        some_lamp_id2 = { <2nd lamp data> },
+        some_lamp_id3 = { <3rd lamp data> },
+        ...
+    },   
+    ...
+}
+```
 
+Check out the [lamps debugger tool](https://github.com/MattJeanes/TARDIS/wiki/Debug-tools-for-extension-developers#tardis-lamps-debugger) that can help you set up lamps easier
+
+Lamps are more customizable than lights. 
+Here's an example of options for a lamp:
+
+```lua
+    example_lamp = {
+        color = Color(0, 255, 230),
+	texture = "effects/flashlight/soft",
+	fov = 169.09091186523,
+	distance = 165.45454406738,
+	brightness = 0.3,
+	pos = Vector(329.08, -88.87, 74.012),
+	ang = Angle(87.64, 20.88, 169.94),
+        shadows = true,
+    },
+```
+
+You can specify all of those values for different states using `warn`, `off`, `off_warn` sub-tables:
+
+```lua
+example_lamp_2 = {
+	color = Color(0, 255, 230),
+	texture = "effects/flashlight/soft",
+	fov = 169.09091186523,
+	distance = 165.45454406738,
+	brightness = 0.3,
+	pos = Vector(329.08, -88.87, 74.012),
+	ang = Angle(87.64, 20.88, 169.94),
+
+	nopower = true,
+	
+	warn = {
+	    -- same list of options available
+	    color = Color(200, 255, 230),
+            brightness = 2.3,
+            texture = "effects/flashlight/soft",
+	    fov = 169.09091186523,
+	    distance = 165.45454,
+	    pos = Vector(329.08, -88.87, 74.012),
+	    ang = Angle(87.64, 20.88, 169.94),
+	},
+	off = {
+	    -- same list of options available
+	    color = ...
+	    brightness = ...
+	    pos = ...
+	    ang = ...
+            texture = ...
+            fov = ...
+	    distance = ...
+	},
+	off_warn = {
+	    -- same list of options available
+      	    color = ...
+	    brightness = ...
+	    pos = ...
+	    ang = ...
+	},
+},
+```
