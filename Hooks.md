@@ -69,7 +69,7 @@ Beware some hooks may not actually pass values listed here to functions when the
 | Exterior | CanPlayerEnter                 | SERVER | Return false to disallow player entry.                                                         | `Bool canEnter ` | `ply` |
 | Exterior | CanPlayerEnterDoor             | SERVER | Return false to prevent anyone from entering via teleport (WALK+USE or when no interior)       | `Bool canEnter ` | `-` |
 | Exterior | PlayerExit                     | SERVER | Called when a player exits.                                                                    | `-` | `Player ply, Bool forced, Bool notp` |
-| Exterior | PlayerExit                     | CLIENT | Called when the current player (LocalPlayer() exits.                                                                    | `-` | `-` |
+| Exterior | PlayerExit                     | CLIENT | Called when the current player (`LocalPlayer()`) exits.                                                                    | `-` | `-` |
 | Exterior | CanPlayerExit | SERVER | Called when a player tries to exit. | `Bool canExit ` | `Player ply` |
 | Exterior | PostPlayerExit                 | SERVER | Called after a player has exited the interior.                                                 | `-` | `Player ply, Bool forced, Bool notp` |
 | Exterior | DoorCollisionOverride          | SERVER | Return true to force doors to collide. Prevents player from walking through even if opened     | `Bool shouldCollide ` | `-` |
