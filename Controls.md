@@ -5,7 +5,7 @@ Instead of having to use functions like
 `  self:Mat()`  
 `  self:ToggleFloat()`  
 you can now use:  
-`  TARDIS:Control(<control_name>, <activator/player>)`  
+`  TARDIS:Control(<control_name>, <activator/player> [, <part entity>])`  
   
 This interface is same for all controls, and it automates notifications, server/client interaction and interior tip texts (which you still can change)  
   
@@ -43,6 +43,7 @@ The implementation of all controls is in a single folder lua/tardis/controls of 
 ### Physical and movement-related controls 
 ```
 teleport
+teleport_double -- same as teleport, but part-dependent
 random_coords
 flight
 float
