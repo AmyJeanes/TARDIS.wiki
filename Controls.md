@@ -65,6 +65,7 @@ repair
 door 
 doorlock 
 cloak 
+shields
 toggle_screens 
 toggle_scanners 
 sonic_dispenser 
@@ -86,7 +87,6 @@ destination
 ```
 ### Coming in the next updates
 ```
-shields (?)
 stabilizers (?)
 interior_lights (?)
 
