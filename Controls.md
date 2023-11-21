@@ -72,6 +72,7 @@ sonic_dispenser
 redecorate 
 isomorphic
 exterior_light
+toggle_console
 ```
 ### Screen-opening controls
 ```
