@@ -71,6 +71,7 @@ toggle_scanners
 sonic_dispenser 
 redecorate 
 isomorphic
+exterior_light
 ```
 ### Screen-opening controls
 ```
