@@ -1,1 +1,3 @@
-The [multi]interior system allows developers to design and create different interiors and put them up for selection on the monitors. It works by having an 'interiors' folder inside the interior modules folder, in which there are Lua files for each interior, including the two bundled ones - `default` and `legacy`. You can customize lots of things using the file, including the lighting, parts positioning and more.
+The [multi]interior system allows developers to design and create different interiors and put them up for selection on the monitors. It works by having an 'interiors' folder inside the interior modules folder, in which there are Lua files for each interior, including the one bundled interior - `base`. You can customize lots of things using the file, including the lighting, parts positioning and more.
+
+**_Note:_** The `base` interior module doesnt include a model anymore
