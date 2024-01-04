@@ -2,7 +2,7 @@
 ### Usage
 - [[Doors]]
 - [[Console Variables]]
-- [[Chameleon Circuits]]
+- [[Chameleon Circuit]]
 
 ### [[API]]
 - [[Controls]]
