@@ -75,6 +75,19 @@ Interior part textures:
 {"toyota_console_scanner", 1, "models/cem/toyota_smith/console"},
 ...
 ```
+## TARDIS Debug Portal's
+
+**How to use:** 
+- run console command `tardis2_debug_portals` in the console to open a menu
+- _**NOTE:**_ this works both inside or outside the TARDIS
+
+**Options:**
+- `actions` - either print the portal to the console or reset the portal to its default values
+- `3D` - changes the thickness of the portal (can be inverted)
+- `size` - changes the height or the width of the portal
+- `pos X Y Z` - changes the position of portal
+- `ang pitch yaw roll` - changes the angle of the portal
+
 
 ## TARDIS debug messages
 
