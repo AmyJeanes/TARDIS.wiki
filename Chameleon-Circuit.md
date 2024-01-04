@@ -1,0 +1,1 @@
+The Chameleon Circuit can be used by developers to add exteriors to a list that can be used on every TARDISes it uses the same coding as a normal exterior but in a new file usually it needs to be added to a 'category' you can either use a custom or use a premade one Example: 'Exteriors.Categories.PoliceBoxes'
