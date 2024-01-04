@@ -13,8 +13,7 @@ Facepunch thread: **http://facepunch.com/showthread.php?t=1300340**
 Credits:
 ---
 
-Interior model by [DiCHWer](http://steamcommunity.com/id/DiCHWer).  
-Exterior model © [Supermassive Games](http://www.supermassivegames.com/games/doctor-who), [BBC](http://www.bbc.co.uk/).  
-Improved exterior textures by [Benjamoose](http://steamcommunity.com/id/benjamuffin).  
+Interior model by [MOLDA](https://steamcommunity.com/id/molda76), [Cem](https://steamcommunity.com/id/Cem111333), [Uriel](https://steamcommunity.com/id/UrielND4), [Parar020100](https://steamcommunity.com/id/parar020100).
+Exterior model [MOLDA](https://steamcommunity.com/id/molda76), [Vtalanov](https://steamcommunity.com/id/vtalanov98), [Artixc](https://steamcommunity.com/id/artixcs).
+Debug Pointer model [Brundoob](https://steamcommunity.com/id/brundoob).
 Portals adapted from [Bliptec](https://github.com/bliptec)'s [world-portals](https://github.com/bliptec/world-portals).  
-Model porting and improving, some textures and all other code by [MattJeanes](https://github.com/MattJeanes).  
