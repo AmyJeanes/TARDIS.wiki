@@ -65,7 +65,8 @@ Beware some hooks may not actually pass values listed here to functions when the
 ## Door
 | Entity | Hook | Networking | Description | Returns | Arguments |
 |-|-|-|-|-|-|
-| Common   | PlayerEnter                    | SERVER | Called when a player has entered the TARDIS.                                                   | `-` | `Player ply, Bool notp` |
+| Common   | PlayerEnter                    | SERVER | Called when a player has entered the TARDIS.                                                   | `-` 
+| Common | PlayerEnter                    | CLIENT | Called when the current player (`LocalPlayer()`) enters the TARDIS.                                                                    | `-` | `-` | | `Player ply, Bool notp` |
 | Exterior | CanPlayerEnter                 | SERVER | Return false to disallow player entry.                                                         | `Bool canEnter ` | `ply` |
 | Exterior | CanPlayerEnterDoor             | SERVER | Return false to prevent anyone from entering via teleport (WALK+USE or when no interior)       | `Bool canEnter ` | `-` |
 | Exterior | PlayerExit                     | SERVER | Called when a player exits.                                                                    | `-` | `Player ply, Bool forced, Bool notp` |
