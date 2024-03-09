@@ -1,6 +1,6 @@
 This is a page to store information about Garry's Mod addons which break the TARDIS.
 
-Addon|Link|Bugs / how it breaks|Discovered
+Addon|Link|Bugs / how it breaks|Discovered / Discussion
 -- | -- | -- | -- 
 AAX Raven addon | [steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3087563095) |makes TARDIS parts un-freezable by physgun|TλrdisGal (Discord support)
 improved prop interact addon | [steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2818729885) | makes the controls / parts clicked twice | FuzzyLeo (Discord support) 
