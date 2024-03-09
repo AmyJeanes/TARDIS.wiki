@@ -11,7 +11,7 @@ InfMap - Infinite Map Base|[steam](https://steamcommunity.com/sharedfiles/filede
 Modern Warfare base|[steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2459720887)|script errors|[discord](https://discord.com/channels/1192662071817535598/1208177249954828298)|
 
 
-### Previous incompatibilities (currently fixed):
+### Resolved (previously unsupported):
 Addon|Link|Bugs / how it breaks|Discovered / Discussion
 -- | -- | -- | -- 
 AAX Raven addon | [steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3087563095) |makes TARDIS parts un-freezable by physgun|TλrdisGal (Discord support) + [discord](https://discord.com/channels/1192662071817535598/1196140062824480928)
