@@ -19,7 +19,7 @@
 - [[Data]]
 
 ### Other
-[[Known addon conflicts & incompatibilities]]
+- [[Known addon conflicts & incompatibilities]]
 
 
 ### [[Glossary]]
