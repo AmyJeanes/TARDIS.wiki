@@ -6,5 +6,5 @@ AAX Raven addon | [steam](https://steamcommunity.com/sharedfiles/filedetails/?id
 improved prop interact addon | [steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2818729885) | makes the controls / parts clicked twice | FuzzyLeo (Discord support) 
 Reshade (post-processing software / injector)| [link](https://reshade.me/) | Portal viewpoint breaking (causes seeing exterior parts through interior portal) | boris (Discord support)
 Star Wars Vehicles Episode 1|[steam](https://steamcommunity.com/workshop/filedetails/?id=495762961)|breaking third person|gooshlarg (Discord support)
-InfMap - Infinite Map Base|[steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2905327911)|the TARDIS is not compatible to infmaps due to having different rendering workarounds. Support is not planned||
+InfMap - Infinite Map Base|[steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2905327911)|the TARDIS is not compatible to infmaps due to having different rendering workarounds. Support is not planned|#1068|
 Modern Warfare base|[steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2459720887)|script errors|[discord](https://discord.com/channels/1192662071817535598/1208177249954828298)|
