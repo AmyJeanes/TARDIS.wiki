@@ -18,4 +18,8 @@
 - [[Settings]]
 - [[Data]]
 
+### Other
+[[Known addon conflicts & incompatibilities]]
+
+
 ### [[Glossary]]
