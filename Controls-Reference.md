@@ -11,7 +11,7 @@ Create with `TARDIS:NewControl()`.
 
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `id` | `string` | yes | TEMP CI PUSH TEST |
+| `id` | `string` | yes |  |
 | `ext_func` | `(fun(self: gmod_tardis, ply: Player, part: gmod_tardis_part?, complete: fun(ent: gmod_tardis)): boolean?)?` |  |  |
 | `int_func` | `(fun(self: gmod_tardis_interior, ply: Player, part: gmod_tardis_part?, complete: fun(ent: gmod_tardis_interior)): boolean?)?` |  |  |
 | `serveronly` | `boolean?` |  |  |
