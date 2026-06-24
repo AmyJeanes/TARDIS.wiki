@@ -49,6 +49,7 @@ Create with `TARDIS:NewInterior()`.
 | `Light` | [`tardis_light?`](#tardis_light) |  |  |
 | `Lights` | `table?` |  |  |
 | `ScreensEnabled` | `boolean?` |  |  |
+| `UseFullName` | `boolean` | yes |  |
 | `Screens` | `table?` |  |  |
 | `Parts` | `table<string, table\|false>` | yes |  |
 | `Controls` | `table?` |  |  |
