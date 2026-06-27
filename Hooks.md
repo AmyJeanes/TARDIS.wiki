@@ -73,8 +73,6 @@ Beware some hooks may not actually pass values listed here to functions when the
 | Exterior | PlayerExit                     | CLIENT | Called when the current player (`LocalPlayer()`) exits.                                                                    | `-` | `-` |
 | Exterior | CanPlayerExit | SERVER | Called when a player tries to exit. | `Bool canExit ` | `Player ply` |
 | Exterior | PostPlayerExit                 | SERVER | Called after a player has exited the interior.                                                 | `-` | `Player ply, Bool forced, Bool notp` |
-| Exterior | DoorCollisionOverride          | SERVER | Return true to force doors to collide. Prevents player from walking through even if opened     | `Bool shouldCollide ` | `-` |
-| Exterior | ShouldExteriorDoorCollide      | SERVER | Return false to stop exterior door from colliding                                              | `Bool dontCollide ` | `-` |
 | Exterior | CanToggleDoor                  | SERVER | Called when the door is going to be toggled.                                                   | `Bool canToggle ` | `Bool doorstate` |
 | Exterior | CanLock                        | SERVER | Return true to allow locking                                                                   | `Bool canLock ` | `-` |
 | Exterior | LockedUse                      | SERVER | Called when the TARDIS is used while locked. Return true to suppress default locked message    | `-` | `Entity/Player activator, Entity/Player caller` |
