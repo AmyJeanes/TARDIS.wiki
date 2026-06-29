@@ -7,8 +7,6 @@ Reference for the `PART` table you register with `TARDIS:AddPart()`. Part files 
 
 ## `gmod_tardis_part`
 
-Create with `TARDIS:NewPart()`.
-
 Extends `Entity`.
 
 | Field | Type | Required | Description |
@@ -40,7 +38,7 @@ Extends `Entity`.
 | `Sound` | `string?` |  |  |
 | `SoundOn` | `string?` |  |  |
 | `SoundOff` | `string?` |  |  |
-| `SoundNoPower` | `string\|false\|nil` | yes |  |
+| `SoundNoPower` | `(string\|false)?` |  |  |
 | `SoundOnNoPower` | `string?` |  |  |
 | `SoundOffNoPower` | `string?` |  |  |
 | `SoundLoop` | `string?` |  |  |
@@ -70,34 +68,26 @@ Extends `Entity`.
 | `ShadowLocalPos` | `Vector?` |  |  |
 | `ShadowLocalAng` | `Angle?` |  |  |
 | `LastShadowTarget` | `Vector?` |  |  |
-
-**Injected by the part system at setup:**
-
-| Field | Type | Required | Description |
-|-|-|-|-|
 | `exterior` | `gmod_tardis` | yes |  |
 | `interior` | `gmod_tardis_interior` | yes |  |
-| `parent` | `gmod_tardis\|gmod_tardis_interior` | yes |  |
+| `parent` | `(gmod_tardis\|gmod_tardis_interior)` | yes |  |
 | `o` | [`tardis_part_original`](#tardis_part_original) | yes |  |
 | `Control` | `string` | yes |  |
 | `pos` | `Vector` | yes |  |
 | `ang` | `Angle` | yes |  |
 | `static` | `boolean?` |  |  |
-
-**Non-engine hooks (Initialize/Think/Use/Draw/OnRemove come from Entity):**
-
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `UseBasic` | `fun(self: gmod_tardis_part, activator: Player)?` |  |  |
-| `PreDraw` | `fun(self: gmod_tardis_part)?` |  |  |
-| `PostDraw` | `fun(self: gmod_tardis_part)?` |  |  |
+| `UseBasic` | `(fun(self: gmod_tardis_part, activator: Player))?` |  |  |
+| `PreDraw` | `(fun(self: gmod_tardis_part))?` |  |  |
+| `PostDraw` | `(fun(self: gmod_tardis_part))?` |  |  |
 
 ## `tardis_part_original`
+
+The original SENT methods, saved by SetupOverrides before they are wrapped.
 
 | Field | Type | Required | Description |
 |-|-|-|-|
 | `Initialize` | `fun(self: gmod_tardis_part)` | yes |  |
 | `Think` | `fun(self: gmod_tardis_part)` | yes |  |
-| `Draw` | `fun(self: gmod_tardis_part, flags?: number)` | yes |  |
-| `Use` | `fun(self: gmod_tardis_part, activator: Entity, caller?: Entity, useType?: number, value?: number)` | yes |  |
+| `Draw` | `fun(self: gmod_tardis_part, flags: number?)` | yes |  |
+| `Use` | `fun(self: gmod_tardis_part, activator: Entity, caller: Entity?, useType: number?, value: number?)` | yes |  |
 <!-- END GENERATED API REFERENCE -->

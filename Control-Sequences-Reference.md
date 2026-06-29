@@ -7,8 +7,6 @@ Reference for the control-sequence definition table - built with `TARDIS:NewCont
 
 ## `tardis_sequence`
 
-Create with `TARDIS:NewControlSequence()`.
-
 | Field | Type | Required | Description |
 |-|-|-|-|
 | `ID` | `string` | yes |  |
@@ -21,5 +19,5 @@ Create with `TARDIS:NewControlSequence()`.
 | `Controls` | `string[]` | yes |  |
 | `OnFinish` | `fun(int: gmod_tardis_interior, ply: Player, step: integer, part: gmod_tardis_part)` | yes |  |
 | `OnFail` | `(fun(int: gmod_tardis_interior, ply: Player, step: integer, part: gmod_tardis_part))?` |  |  |
-| `Condition` | `(fun(self: gmod_tardis_interior): boolean)?` |  |  |
+| `Condition` | `(fun(self: gmod_tardis_interior) -> boolean)?` |  |  |
 <!-- END GENERATED API REFERENCE -->

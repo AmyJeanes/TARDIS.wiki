@@ -7,8 +7,6 @@ Reference for the exterior definition table - built with `TARDIS:NewExterior()` 
 
 ## `tardis_exterior_metadata`
 
-Create with `TARDIS:NewExterior()`.
-
 | Field | Type | Required | Description |
 |-|-|-|-|
 | `Model` | `string?` |  |  |
@@ -25,7 +23,7 @@ Create with `TARDIS:NewExterior()`.
 | `Sounds` | [`tardis_exterior_sound_metadata`](#tardis_exterior_sound_metadata) | yes |  |
 | `Chameleon` | [`tardis_chameleon`](#tardis_chameleon) | yes |  |
 | `LockedDoor` | [`tardis_locked_door`](#tardis_locked_door) | yes |  |
-| `Parts` | `table<string, table\|false>` | yes |  |
+| `Parts` | `table<string,(table\|false)>` | yes |  |
 | `Controls` | `table?` |  |  |
 | `Teleport` | [`tardis_teleport`](#tardis_teleport) | yes |  |
 | `TextureSets` | `table` | yes |  |
@@ -33,7 +31,7 @@ Create with `TARDIS:NewExterior()`.
 | `UseLegacyDoors` | `boolean?` |  |  |
 | `PortalNoCollide` | `boolean?` |  |  |
 | `ID` | `string?` |  |  |
-| `Base` | `string\|boolean\|nil` | yes |  |
+| `Base` | `(boolean\|string)?` |  |  |
 | `Name` | `string?` |  |  |
 | `Category` | `string?` |  |  |
 
@@ -95,11 +93,11 @@ Create with `TARDIS:NewExterior()`.
 
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `SequenceSpeed` | `number\|table` | yes |  |
-| `SequenceSpeedWarning` | `number\|table` | yes |  |
-| `SequenceSpeedFast` | `number\|table` | yes |  |
-| `SequenceSpeedHads` | `number\|table` | yes |  |
-| `SequenceSpeedWarnFast` | `number\|table` | yes |  |
+| `SequenceSpeed` | `(table\|number)` | yes |  |
+| `SequenceSpeedWarning` | `(table\|number)` | yes |  |
+| `SequenceSpeedFast` | `(table\|number)` | yes |  |
+| `SequenceSpeedHads` | `(table\|number)` | yes |  |
+| `SequenceSpeedWarnFast` | `(table\|number)` | yes |  |
 | `DematInterruptSpeed` | `number` | yes |  |
 | `PrematDelayFast` | `number` | yes |  |
 | `PrematDelay` | `number` | yes |  |

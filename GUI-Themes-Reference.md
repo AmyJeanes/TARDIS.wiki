@@ -7,8 +7,6 @@ Reference for the GUI-theme table - built with `TARDIS:NewGUITheme()` and regist
 
 ## `tardis_gui_theme`
 
-Create with `TARDIS:NewGUITheme()`.
-
 | Field | Type | Required | Description |
 |-|-|-|-|
 | `id` | `string` | yes |  |
@@ -16,8 +14,8 @@ Create with `TARDIS:NewGUITheme()`.
 | `base_id` | `string?` |  |  |
 | `bgcolor` | `Color?` |  |  |
 | `folder` | `string?` |  |  |
-| `frames` | `table<string, string>?` |  |  |
-| `backgrounds` | `table<string, string>?` |  |  |
-| `text_icons_off` | `table<string, string>?` |  |  |
-| `text_icons_on` | `table<string, string>?` |  |  |
+| `frames` | `table<string,string>?` |  |  |
+| `backgrounds` | `table<string,string>?` |  |  |
+| `text_icons_off` | `table<string,string>?` |  |  |
+| `text_icons_on` | `table<string,string>?` |  |  |
 <!-- END GENERATED API REFERENCE -->

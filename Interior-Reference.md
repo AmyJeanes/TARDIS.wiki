@@ -7,8 +7,6 @@ Reference for the interior definition table - the `T` you build with `TARDIS:New
 
 ## `tardis_metadata`
 
-Create with `TARDIS:NewInterior()`.
-
 | Field | Type | Required | Description |
 |-|-|-|-|
 | `Interior` | [`tardis_interior_metadata`](#tardis_interior_metadata) | yes |  |
@@ -16,7 +14,7 @@ Create with `TARDIS:NewInterior()`.
 | `ExteriorOriginal` | [`tardis_exterior_metadata?`](Exterior-Reference#tardis_exterior_metadata) |  |  |
 | `ID` | `string` | yes |  |
 | `Name` | `string?` |  |  |
-| `Base` | `string\|boolean` | yes |  |
+| `Base` | `(boolean\|string)` | yes |  |
 | `BaseMerged` | `boolean?` |  |  |
 | `Templates` | `table?` |  |  |
 | `TemplatesMergeOrder` | `table?` |  |  |
@@ -51,7 +49,7 @@ Create with `TARDIS:NewInterior()`.
 | `ScreensEnabled` | `boolean?` |  |  |
 | `UseFullName` | `boolean` | yes |  |
 | `Screens` | `table?` |  |  |
-| `Parts` | `table<string, table\|false>` | yes |  |
+| `Parts` | `table<string,(table\|false)>` | yes |  |
 | `Controls` | `table?` |  |  |
 | `TextureSets` | `table` | yes |  |
 | `CustomPortals` | `table?` |  |  |
@@ -141,7 +139,7 @@ Create with `TARDIS:NewInterior()`.
 | `basebrightness` | `number?` |  |  |
 | `nopowerbrightness` | `number?` |  |  |
 | `transitionspeed` | `number` | yes |  |
-| `basebrightnessRGB` | `Vector\|table\|nil` | yes |  |
+| `basebrightnessRGB` | `(Vector\|table)?` |  |  |
 
 ## `tardis_light`
 

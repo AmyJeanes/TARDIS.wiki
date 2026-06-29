@@ -7,8 +7,6 @@ Reference for the icon-pack table - built with `TARDIS:NewIconPack()` and regist
 
 ## `tardis_icon_pack`
 
-Create with `TARDIS:NewIconPack()`.
-
 | Field | Type | Required | Description |
 |-|-|-|-|
 | `ID` | `string` | yes |  |

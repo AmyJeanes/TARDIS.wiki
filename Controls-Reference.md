@@ -7,21 +7,19 @@ Reference for the control definition table - built with `TARDIS:NewControl()` an
 
 ## `tardis_control`
 
-Create with `TARDIS:NewControl()`.
-
 | Field | Type | Required | Description |
 |-|-|-|-|
 | `id` | `string` | yes |  |
-| `ext_func` | `(fun(self: gmod_tardis, ply: Player, part: gmod_tardis_part?, complete: fun(ent: gmod_tardis)): boolean?)?` |  |  |
-| `int_func` | `(fun(self: gmod_tardis_interior, ply: Player, part: gmod_tardis_part?, complete: fun(ent: gmod_tardis_interior)): boolean?)?` |  |  |
+| `ext_func` | `(fun(self: gmod_tardis, ply: Player, part: gmod_tardis_part?, complete: fun(ent: gmod_tardis)) -> boolean?)?` |  |  |
+| `int_func` | `(fun(self: gmod_tardis_interior, ply: Player, part: gmod_tardis_part?, complete: fun(ent: gmod_tardis_interior)) -> boolean?)?` |  |  |
 | `serveronly` | `boolean?` |  |  |
 | `clientonly` | `boolean?` |  |  |
 | `power_independent` | `boolean` | yes |  |
 | `bypass_isomorphic` | `boolean?` |  |  |
 | `bypass_console_toggle` | `boolean?` |  |  |
 | `tip_text` | `string?` |  |  |
-| `moves` | `table<string, true\|fun(self: gmod_tardis, part: gmod_tardis_part, ...): boolean?>?` |  |  |
-| `screen_button` | `tardis_screen_button\|false?` |  |  |
+| `moves` | `table<string,(true\|fun(...) -> ...)>?` |  |  |
+| `screen_button` | `(tardis_screen_button\|false)?` |  |  |
 
 ## `tardis_screen_button`
 
@@ -34,7 +32,7 @@ Create with `TARDIS:NewControl()`.
 | `toggle` | `boolean?` |  |  |
 | `frame_type` | `integer[]?` |  |  |
 | `text` | `string?` |  |  |
-| `pressed_state_data` | `string\|string[]?` |  |  |
+| `pressed_state_data` | `(string\|string[])?` |  |  |
 | `pressed_state_from_interior` | `boolean?` |  |  |
 | `order` | `integer?` |  |  |
 <!-- END GENERATED API REFERENCE -->
