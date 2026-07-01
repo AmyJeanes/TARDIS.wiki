@@ -165,11 +165,11 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
-| `SequenceSpeed` | `(table\|number)` | No | `0.77` |  |
-| `SequenceSpeedWarning` | `(table\|number)` | No | `0.6` |  |
-| `SequenceSpeedFast` | `(table\|number)` | No | `0.935` |  |
-| `SequenceSpeedHads` | `(table\|number)` | No | `1.8` |  |
-| `SequenceSpeedWarnFast` | `(table\|number)` | No | `0.97` |  |
+| `SequenceSpeed` | `(number\|{ Demat: number, Mat: number })` | No | `0.77` |  |
+| `SequenceSpeedWarning` | `(number\|{ Demat: number, Mat: number })` | No | `0.6` |  |
+| `SequenceSpeedFast` | `(number\|{ Demat: number, Mat: number })` | No | `0.935` |  |
+| `SequenceSpeedHads` | `(number\|{ Demat: number, Mat: number })` | No | `1.8` |  |
+| `SequenceSpeedWarnFast` | `(number\|{ Demat: number, Mat: number })` | No | `0.97` |  |
 | `DematInterruptSpeed` | `number` | No | `5` |  |
 | `PrematDelayFast` | `number` | No | `1.9` |  |
 | `PrematDelay` | `number` | No | `8.5` |  |

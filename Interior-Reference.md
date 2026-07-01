@@ -54,9 +54,9 @@ Used in [`tardis_metadata`](#tardis_metadata).
 | `Parts` | `table<string,(table\|false)>` | Yes | - |  |
 | `Controls` | `table<string,string>?` | No | - |  |
 | `TextureSets` | `table<string,`[`tardis_texture_set`](#tardis_texture_set)`>` | Yes | - |  |
-| `CustomPortals` | `table[]?` | No | - |  |
+| `CustomPortals` | `table<string,DoorCustomPortal>?` | No | - |  |
 | `FalseWorlds` | `table<string,table>?` | No | - |  |
-| `FalseWorldWindows` | `{ falseworld: string }[]?` | No | - |  |
+| `FalseWorldWindows` | `table<string,`[`tardis_false_world_window`](#tardis_false_world_window)`>?` | No | - |  |
 | `ExitBox` | [`tardis_box?`](#tardis_box) | No | - |  |
 | `UI_Theme` | `string?` | No | - |  |
 | `MatProxy` | [`tardis_matproxy?`](#tardis_matproxy) | No | - |  |
@@ -239,7 +239,7 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 | `basebrightness` | `number?` | No | `0.3` |  |
 | `nopowerbrightness` | `number?` | No | `0.05` |  |
 | `transitionspeed` | `number` | No | `1` |  |
-| `basebrightnessRGB` | `(Vector\|table)?` | No | - |  |
+| `basebrightnessRGB` | `(Vector\|number[])?` | No | - |  |
 
 ## `tardis_interior_light`
 
@@ -325,6 +325,18 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata), [`tardis_exteri
 | `prefix` | `string?` | No | - |  |
 | `base` | `string?` | No | - |  |
 | `[integer]` | `{ [1]: string, [2]: integer, [3]: string }` | No | - |  |
+
+## `tardis_false_world_window`
+
+A Doors false-world window (its DoorPortalSide fields) plus the id of the false world it opens onto.
+
+Extends `DoorPortalSide`.
+
+Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `falseworld` | `string?` | No | - |  |
 
 ## `tardis_matproxy`
 

@@ -28,6 +28,6 @@ Used in [`tardis_setting`](#tardis_setting).
 | Field | Type | Required | Description |
 |-|-|-|-|
 | `name` | `string` | Yes |  |
-| `flags` | `table` | Yes |  |
+| `flags` | `integer[]` | Yes |  |
 | `desc` | `string?` | No |  |
 <!-- END GENERATED API REFERENCE -->
