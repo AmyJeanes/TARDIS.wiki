@@ -34,9 +34,9 @@ Used in [`tardis_part_original`](#tardis_part_original), [`tardis_control`](Cont
 | `HasUseBasic` | `boolean?` | No |  |
 | `Animate` | `boolean?` | No |  |
 | `AnimateSpeed` | `number?` | No |  |
-| `AnimateOptions` | `table?` | No |  |
-| `ExtraAnimations` | `table?` | No |  |
-| `animation` | `table?` | No |  |
+| `AnimateOptions` | [`tardis_part_animation?`](#tardis_part_animation) | No |  |
+| `ExtraAnimations` | `table<string,tardis_part_animation>?` | No |  |
+| `animation` | [`tardis_part_animation_state?`](#tardis_part_animation_state) | No |  |
 | `Sound` | `string?` | No |  |
 | `SoundOn` | `string?` | No |  |
 | `SoundOff` | `string?` | No |  |
@@ -81,6 +81,46 @@ Used in [`tardis_part_original`](#tardis_part_original), [`tardis_control`](Cont
 | `UseBasic` | `(fun(self: gmod_tardis_part, activator: Player))?` | No |  |
 | `PreDraw` | `(fun(self: gmod_tardis_part))?` | No |  |
 | `PostDraw` | `(fun(self: gmod_tardis_part))?` | No |  |
+
+## `tardis_part_animation`
+
+Used in [`gmod_tardis_part`](#gmod_tardis_part).
+
+| Field | Type | Required | Description |
+|-|-|-|-|
+| `Type` | `string?` | No |  |
+| `MaxPos` | `number?` | No |  |
+| `MinPos` | `number?` | No |  |
+| `StartPos` | `number?` | No |  |
+| `Speed` | `number?` | No |  |
+| `PoseParameter` | `string?` | No |  |
+| `StopAnywhere` | `boolean?` | No |  |
+| `NoDirectionChange` | `boolean?` | No |  |
+| `NoPowerFreeze` | `boolean?` | No |  |
+| `ReturnAfterStop` | `boolean?` | No |  |
+| `SpeedOverrideFunc` | `(function)?` | No |  |
+| `ConditionFunc` | `(function)?` | No |  |
+| `CustomAnimationFunc` | `(function)?` | No |  |
+
+## `tardis_part_animation_state`
+
+Used in [`gmod_tardis_part`](#gmod_tardis_part).
+
+| Field | Type | Required | Description |
+|-|-|-|-|
+| `type` | `string` | Yes |  |
+| `max` | `number` | Yes |  |
+| `min` | `number` | Yes |  |
+| `pos` | `number` | Yes |  |
+| `speed` | `number` | Yes |  |
+| `pose_param` | `string` | Yes |  |
+| `stop_anywhere` | `boolean?` | No |  |
+| `constant_dir` | `boolean?` | No |  |
+| `no_power` | `boolean?` | No |  |
+| `should_return` | `boolean?` | No |  |
+| `speed_override_func` | `(function)?` | No |  |
+| `condition_func` | `(function)?` | No |  |
+| `custom_func` | `(function)?` | No |  |
 
 ## `tardis_part_original`
 

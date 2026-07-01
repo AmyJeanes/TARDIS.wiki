@@ -13,8 +13,8 @@ Used in [`tardis_metadata`](Interior-Reference#tardis_metadata).
 |-|-|-|-|-|
 | `Model` | `string?` | No | `"models/drmatt/tardis/exterior/exterior.mdl"` |  |
 | `Mass` | `number?` | No | `5000` |  |
-| `ExcludedSkins` | `table?` | No | `{}` |  |
-| `WinterSkins` | `table?` | No | - |  |
+| `ExcludedSkins` | `integer[]?` | No | `{}` |  |
+| `WinterSkins` | `integer[]?` | No | - |  |
 | `DoorAnimationTime` | `number` | No | `0.5` |  |
 | `ScannerOffset` | `Vector` | No | `Vector(22, 0, 50)` |  |
 | `PhaseMaterial` | `string?` | No | `"models/drmatt/tardis/exterior/phase_noise.vmt"` |  |
@@ -26,10 +26,10 @@ Used in [`tardis_metadata`](Interior-Reference#tardis_metadata).
 | `Chameleon` | [`tardis_chameleon`](#tardis_chameleon) | No | [`{...}`](#tardis_chameleon) |  |
 | `LockedDoor` | [`tardis_locked_door`](#tardis_locked_door) | No | [`{...}`](#tardis_locked_door) |  |
 | `Parts` | `table<string,(table\|false)>` | No | [`{...}`](#parts-default) |  |
-| `Controls` | `table?` | No | - |  |
+| `Controls` | `table<string,string>?` | No | - |  |
 | `Teleport` | [`tardis_teleport`](#tardis_teleport) | No | [`{...}`](#tardis_teleport) |  |
-| `TextureSets` | `table` | Yes | - |  |
-| `CustomHooks` | `table?` | No | - |  |
+| `TextureSets` | `table<string,tardis_texture_set>` | Yes | - |  |
+| `CustomHooks` | `{ [1]: (string\|table<...>), [2]: function }[]?` | No | - |  |
 | `UseLegacyDoors` | `boolean?` | No | - |  |
 | `PortalNoCollide` | `boolean?` | No | - |  |
 | `ID` | `string?` | No | - |  |
@@ -61,18 +61,9 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 | `width` | `number` | No | `44` |  |
 | `height` | `number` | No | `91` |  |
 | `model` | `string?` | No | `""` |  |
-| `model_offset` | `table` | No | [`{...}`](#model_offset-default) |  |
+| `model_offset` | [`tardis_model_offset`](#tardis_model_offset) | No | [`{...}`](#tardis_model_offset) |  |
 | `thickness` | `number?` | No | - |  |
 | `inverted` | `boolean?` | No | - |  |
-
-#### `model_offset` default
-
-```lua
-{
-    ang = Angle(0, 0, 0),
-    pos = Vector(0, 0, 0),
-}
-```
 
 ## `tardis_exterior_fallback`
 
@@ -131,14 +122,14 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 | `FlightLoopBroken` | `string?` | No | `"p00gie/tardis/flight_loop_broken.wav"` |  |
 | `FlightLand` | `string?` | No | `"p00gie/tardis/base/tardis_landing.wav"` |  |
 | `FlightFall` | `string?` | No | `"p00gie/tardis/fall.wav"` |  |
-| `BrokenFlightTurn` | `table?` | No | [`[...]`](#brokenflightturn-default) |  |
+| `BrokenFlightTurn` | `string[]?` | No | [`[...]`](#brokenflightturn-default) |  |
 | `BrokenFlightExplosion` | `string?` | No | `"p00gie/tardis/flight_turn_explosion.wav"` |  |
 | `BrokenFlightEnable` | `string?` | No | `"p00gie/tardis/flight_broken_start.wav"` |  |
 | `BrokenFlightDisable` | `string?` | No | `"p00gie/tardis/flight_broken_stop.wav"` |  |
 | `Cloak` | `string?` | No | `"drmatt/tardis/phase_enable.wav"` |  |
 | `CloakOff` | `string?` | No | `"drmatt/tardis/phase_disable.wav"` |  |
 | `Chameleon` | `string?` | No | `"drmatt/tardis/chameleon_circuit.wav"` |  |
-| `Hum` | `table?` | No | - |  |
+| `Hum` | [`tardis_sound_entry?`](Interior-Reference#tardis_sound_entry) | No | - |  |
 
 #### `BrokenFlightTurn` default
 
@@ -185,14 +176,23 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 | `DematSequence` | `number[]` | No | `[200, 100, 150, 50, 100, 0]` |  |
 | `MatSequence` | `number[]` | No | `[50, 150, 100, 200, 150, 255]` |  |
 | `HadsDematSequence` | `number[]` | No | `[100, 200, 0]` |  |
-| `DematSequenceSaved` | `table?` | No | - |  |
-| `MatSequenceSaved` | `table?` | No | - |  |
-| `HadsDematSequenceSaved` | `table?` | No | - |  |
-| `DematSequenceDelays` | `table?` | No | - |  |
-| `DematFastSequenceDelays` | `table?` | No | - |  |
-| `DematHadsSequenceDelays` | `table?` | No | - |  |
-| `MatSequenceDelays` | `table?` | No | - |  |
-| `MatFastSequenceDelays` | `table?` | No | - |  |
+| `DematSequenceSaved` | `number[]?` | No | - |  |
+| `MatSequenceSaved` | `number[]?` | No | - |  |
+| `HadsDematSequenceSaved` | `number[]?` | No | - |  |
+| `DematSequenceDelays` | `number[]?` | No | - |  |
+| `DematFastSequenceDelays` | `number[]?` | No | - |  |
+| `DematHadsSequenceDelays` | `number[]?` | No | - |  |
+| `MatSequenceDelays` | `number[]?` | No | - |  |
+| `MatFastSequenceDelays` | `number[]?` | No | - |  |
+
+## `tardis_model_offset`
+
+Used in [`tardis_exterior_portal`](#tardis_exterior_portal).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `pos` | `Vector` | No | `Vector(0, 0, 0)` |  |
+| `ang` | `Angle` | No | `Angle(0, 0, 0)` |  |
 
 ## `tardis_exterior_sound_teleport`
 

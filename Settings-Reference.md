@@ -17,7 +17,17 @@ Reference for the setting table you register with `TARDIS:AddSetting()`. For an 
 | `subsection` | `string?` | No |  |
 | `option` | `boolean?` | No |  |
 | `class` | `string?` | No |  |
-| `convar` | `table?` | No |  |
+| `convar` | [`tardis_setting_convar?`](#tardis_setting_convar) | No |  |
 | `min` | `number?` | No |  |
 | `max` | `number?` | No |  |
+
+## `tardis_setting_convar`
+
+Used in [`tardis_setting`](#tardis_setting).
+
+| Field | Type | Required | Description |
+|-|-|-|-|
+| `name` | `string` | Yes |  |
+| `flags` | `table` | Yes |  |
+| `desc` | `string?` | No |  |
 <!-- END GENERATED API REFERENCE -->
