@@ -28,7 +28,7 @@ Used in [`tardis_metadata`](Interior-Reference#tardis_metadata).
 | `Parts` | `table<string,(table\|false)>` | No | [`{...}`](#parts-default) |  |
 | `Controls` | `table<string,string>?` | No | - |  |
 | `Teleport` | [`tardis_teleport`](#tardis_teleport) | No | [`{...}`](#tardis_teleport) |  |
-| `TextureSets` | `table<string,tardis_texture_set>` | Yes | - |  |
+| `TextureSets` | `table<string,`[`tardis_texture_set`](Interior-Reference#tardis_texture_set)`>` | Yes | - |  |
 | `CustomHooks` | `{ [1]: (string\|table<...>), [2]: function }[]?` | No | - |  |
 | `UseLegacyDoors` | `boolean?` | No | - |  |
 | `PortalNoCollide` | `boolean?` | No | - |  |

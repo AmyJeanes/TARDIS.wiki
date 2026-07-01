@@ -16,14 +16,14 @@ Reference for the interior definition table - the `T` you build with `TARDIS:New
 | `Name` | `string?` | No | - |  |
 | `Base` | `(boolean\|string)` | Yes | - |  |
 | `BaseMerged` | `boolean?` | No | - |  |
-| `Templates` | `table<string,tardis_interior_template>?` | No | - |  |
+| `Templates` | `table<string,`[`tardis_interior_template`](#tardis_interior_template)`>?` | No | - |  |
 | `TemplatesMergeOrder` | `string[]?` | No | - |  |
 | `Timings` | [`tardis_timings`](#tardis_timings) | No | [`{...}`](#tardis_timings) |  |
 | `Versions` | [`tardis_versions?`](#tardis_versions) | No | - |  |
 | `IsVersionOf` | `string?` | No | - |  |
-| `CustomHooks` | `table<string,tardis_custom_hook>?` | No | - |  |
-| `CustomControls` | `table<string,tardis_custom_control>?` | No | - |  |
-| `CustomSettings` | `table<string,tardis_custom_setting>?` | No | - |  |
+| `CustomHooks` | `table<string,`[`tardis_custom_hook`](#tardis_custom_hook)`>?` | No | - |  |
+| `CustomControls` | `table<string,`[`tardis_custom_control`](#tardis_custom_control)`>?` | No | - |  |
+| `CustomSettings` | `table<string,`[`tardis_custom_setting`](#tardis_custom_setting)`>?` | No | - |  |
 | `SyncExteriorBodygroupToDoors` | `boolean?` | No | `true` |  |
 | `EnableClassicDoors` | `boolean?` | No | - |  |
 | `Hidden` | `boolean?` | No | - |  |
@@ -40,20 +40,20 @@ Used in [`tardis_metadata`](#tardis_metadata).
 | `Portal` | [`tardis_interior_portal`](#tardis_interior_portal) | No | [`{...}`](#tardis_interior_portal) |  |
 | `Fallback` | [`tardis_interior_fallback`](#tardis_interior_fallback) | No | [`{...}`](#tardis_interior_fallback) |  |
 | `Sounds` | [`tardis_interior_sound_metadata`](#tardis_interior_sound_metadata) | No | [`{...}`](#tardis_interior_sound_metadata) |  |
-| `IdleSound` | `tardis_sound_entry[]?` | No | - |  |
+| `IdleSound` | [`tardis_sound_entry`](#tardis_sound_entry)`[]?` | No | - |  |
 | `Tips` | `table[]?` | No | `{}` |  |
-| `CustomTips` | `tardis_custom_tip[]?` | No | `{}` |  |
-| `PartTips` | `table<string,tardis_part_tip>?` | No | `{}` |  |
+| `CustomTips` | [`tardis_custom_tip`](#tardis_custom_tip)`[]?` | No | `{}` |  |
+| `PartTips` | `table<string,`[`tardis_part_tip`](#tardis_part_tip)`>?` | No | `{}` |  |
 | `TipSettings` | [`tardis_tip_settings`](#tardis_tip_settings) | No | [`{...}`](#tardis_tip_settings) |  |
 | `LightOverride` | [`tardis_light_override`](#tardis_light_override) | No | [`{...}`](#tardis_light_override) |  |
 | `Light` | [`tardis_interior_light?`](#tardis_interior_light) | No | - |  |
-| `Lights` | `table<string,tardis_interior_light_state>?` | No | - |  |
+| `Lights` | `table<string,`[`tardis_interior_light_state`](#tardis_interior_light_state)`>?` | No | - |  |
 | `ScreensEnabled` | `boolean?` | No | `true` |  |
 | `UseFullName` | `boolean` | No | `true` |  |
-| `Screens` | `tardis_screen[]?` | No | - |  |
+| `Screens` | [`tardis_screen`](#tardis_screen)`[]?` | No | - |  |
 | `Parts` | `table<string,(table\|false)>` | Yes | - |  |
 | `Controls` | `table<string,string>?` | No | - |  |
-| `TextureSets` | `table<string,tardis_texture_set>` | Yes | - |  |
+| `TextureSets` | `table<string,`[`tardis_texture_set`](#tardis_texture_set)`>` | Yes | - |  |
 | `CustomPortals` | `table[]?` | No | - |  |
 | `FalseWorlds` | `table<string,table>?` | No | - |  |
 | `FalseWorldWindows` | `{ falseworld: string }[]?` | No | - |  |
@@ -69,9 +69,9 @@ Used in [`tardis_metadata`](#tardis_metadata).
 | `Sequences` | `string?` | No | - |  |
 | `PortalNoCollide` | `boolean?` | No | - |  |
 | `RoundThings` | `Vector[]?` | No | - |  |
-| `Scanners` | `tardis_scanner[]?` | No | - |  |
-| `Lamps` | `tardis_lamp[]?` | No | - |  |
-| `Seats` | `tardis_seat[]?` | No | - |  |
+| `Scanners` | [`tardis_scanner`](#tardis_scanner)`[]?` | No | - |  |
+| `Lamps` | [`tardis_lamp`](#tardis_lamp)`[]?` | No | - |  |
+| `Seats` | [`tardis_seat`](#tardis_seat)`[]?` | No | - |  |
 
 ## `tardis_interior_template`
 
@@ -186,7 +186,7 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 | `Cloister` | `string?` | No | `"drmatt/tardis/cloisterbell_loop.wav"` |  |
 | `Lock` | `string?` | No | `"drmatt/tardis/lock_int.wav"` |  |
 | `Unlock` | `string?` | No | `"p00gie/tardis/base/door_unlock.wav"` |  |
-| `Idle` | `tardis_sound_entry[]?` | No | - |  |
+| `Idle` | [`tardis_sound_entry`](#tardis_sound_entry)`[]?` | No | - |  |
 | `Hum` | `string?` | No | - |  |
 
 ## `tardis_sound_entry`
@@ -275,7 +275,7 @@ Inherited from [`tardis_interior_light_state`](#tardis_interior_light_state):
 | `off_warn_pos` | `Vector?` | No | - |  |
 | `off_warn_brightness` | `number?` | No | - |  |
 | `off_warn_falloff` | `number?` | No | - |  |
-| `states` | `table<string,tardis_interior_light_state>?` | No | - |  |
+| `states` | `table<string,`[`tardis_interior_light_state`](#tardis_interior_light_state)`>?` | No | - |  |
 
 ## `tardis_interior_light_state`
 
@@ -301,7 +301,7 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata), [`tardis_interi
 | `off_warn_pos` | `Vector?` | No | - |  |
 | `off_warn_brightness` | `number?` | No | - |  |
 | `off_warn_falloff` | `number?` | No | - |  |
-| `states` | `table<string,tardis_interior_light_state>?` | No | - |  |
+| `states` | `table<string,`[`tardis_interior_light_state`](#tardis_interior_light_state)`>?` | No | - |  |
 
 ## `tardis_screen`
 
@@ -364,7 +364,7 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 | `brightness` | `number?` | No | - |  |
 | `ang` | `Angle?` | No | - |  |
 | `shadows` | `boolean?` | No | - |  |
-| `states` | `table<string,tardis_lamp>?` | No | - |  |
+| `states` | `table<string,`[`tardis_lamp`](#tardis_lamp)`>?` | No | - |  |
 | `warn` | [`tardis_lamp?`](#tardis_lamp) | No | - |  |
 | `off` | [`tardis_lamp?`](#tardis_lamp) | No | - |  |
 | `off_warn` | [`tardis_lamp?`](#tardis_lamp) | No | - |  |

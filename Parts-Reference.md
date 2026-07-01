@@ -35,7 +35,7 @@ Used in [`tardis_part_original`](#tardis_part_original), [`tardis_control`](Cont
 | `Animate` | `boolean?` | No |  |
 | `AnimateSpeed` | `number?` | No |  |
 | `AnimateOptions` | [`tardis_part_animation?`](#tardis_part_animation) | No |  |
-| `ExtraAnimations` | `table<string,tardis_part_animation>?` | No |  |
+| `ExtraAnimations` | `table<string,`[`tardis_part_animation`](#tardis_part_animation)`>?` | No |  |
 | `animation` | [`tardis_part_animation_state?`](#tardis_part_animation_state) | No |  |
 | `Sound` | `string?` | No |  |
 | `SoundOn` | `string?` | No |  |
@@ -78,9 +78,9 @@ Used in [`tardis_part_original`](#tardis_part_original), [`tardis_control`](Cont
 | `pos` | `Vector` | Yes |  |
 | `ang` | `Angle` | Yes |  |
 | `static` | `boolean?` | No |  |
-| `UseBasic` | `(fun(self: gmod_tardis_part, activator: Player))?` | No |  |
-| `PreDraw` | `(fun(self: gmod_tardis_part))?` | No |  |
-| `PostDraw` | `(fun(self: gmod_tardis_part))?` | No |  |
+| `UseBasic` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, activator: Player))?` | No |  |
+| `PreDraw` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`))?` | No |  |
+| `PostDraw` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`))?` | No |  |
 
 ## `tardis_part_animation`
 
@@ -130,8 +130,8 @@ Used in [`gmod_tardis_part`](#gmod_tardis_part).
 
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `Initialize` | `fun(self: gmod_tardis_part)` | Yes |  |
-| `Think` | `fun(self: gmod_tardis_part)` | Yes |  |
-| `Draw` | `fun(self: gmod_tardis_part, flags: number?)` | Yes |  |
-| `Use` | `fun(self: gmod_tardis_part, activator: Entity, caller: Entity?, useType: number?, value: number?)` | Yes |  |
+| `Initialize` | `fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`)` | Yes |  |
+| `Think` | `fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`)` | Yes |  |
+| `Draw` | `fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, flags: number?)` | Yes |  |
+| `Use` | `fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, activator: Entity, caller: Entity?, useType: number?, value: number?)` | Yes |  |
 <!-- END GENERATED API REFERENCE -->
