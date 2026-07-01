@@ -7,118 +7,191 @@ Reference for the exterior definition table - built with `TARDIS:NewExterior()` 
 
 ## `tardis_exterior_metadata`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `Model` | `string?` |  |  |
-| `Mass` | `number?` |  |  |
-| `ExcludedSkins` | `table?` |  |  |
-| `WinterSkins` | `table?` |  |  |
-| `DoorAnimationTime` | `number` | yes |  |
-| `ScannerOffset` | `Vector` | yes |  |
-| `PhaseMaterial` | `string?` |  |  |
-| `Portal` | [`tardis_portal`](Interior-Reference#tardis_portal) | yes |  |
-| `Fallback` | [`tardis_fallback`](Interior-Reference#tardis_fallback) | yes |  |
-| `Light` | [`tardis_light`](Interior-Reference#tardis_light) | yes |  |
-| `ProjectedLight` | [`tardis_projected_light`](#tardis_projected_light) | yes |  |
-| `Sounds` | [`tardis_exterior_sound_metadata`](#tardis_exterior_sound_metadata) | yes |  |
-| `Chameleon` | [`tardis_chameleon`](#tardis_chameleon) | yes |  |
-| `LockedDoor` | [`tardis_locked_door`](#tardis_locked_door) | yes |  |
-| `Parts` | `table<string,(table\|false)>` | yes |  |
-| `Controls` | `table?` |  |  |
-| `Teleport` | [`tardis_teleport`](#tardis_teleport) | yes |  |
-| `TextureSets` | `table` | yes |  |
-| `CustomHooks` | `table?` |  |  |
-| `UseLegacyDoors` | `boolean?` |  |  |
-| `PortalNoCollide` | `boolean?` |  |  |
-| `ID` | `string?` |  |  |
-| `Base` | `(boolean\|string)?` |  |  |
-| `Name` | `string?` |  |  |
-| `Category` | `string?` |  |  |
+Used in [`tardis_metadata`](Interior-Reference#tardis_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `Model` | `string?` | No | `"models/drmatt/tardis/exterior/exterior.mdl"` |  |
+| `Mass` | `number?` | No | `5000` |  |
+| `ExcludedSkins` | `table?` | No | `{...}` |  |
+| `WinterSkins` | `table?` | No | - |  |
+| `DoorAnimationTime` | `number` | No | `0.5` |  |
+| `ScannerOffset` | `Vector` | No | `Vector(22, 0, 50)` |  |
+| `PhaseMaterial` | `string?` | No | `"models/drmatt/tardis/exterior/phase_noise.vmt"` |  |
+| `Portal` | [`tardis_exterior_portal`](#tardis_exterior_portal) | No | [`{...}`](#tardis_exterior_portal) |  |
+| `Fallback` | [`tardis_exterior_fallback`](#tardis_exterior_fallback) | No | [`{...}`](#tardis_exterior_fallback) |  |
+| `Light` | [`tardis_exterior_light`](#tardis_exterior_light) | No | [`{...}`](#tardis_exterior_light) |  |
+| `ProjectedLight` | [`tardis_projected_light`](#tardis_projected_light) | No | [`{...}`](#tardis_projected_light) |  |
+| `Sounds` | [`tardis_exterior_sound_metadata`](#tardis_exterior_sound_metadata) | No | [`{...}`](#tardis_exterior_sound_metadata) |  |
+| `Chameleon` | [`tardis_chameleon`](#tardis_chameleon) | No | [`{...}`](#tardis_chameleon) |  |
+| `LockedDoor` | [`tardis_locked_door`](#tardis_locked_door) | No | [`{...}`](#tardis_locked_door) |  |
+| `Parts` | `table<string,(table\|false)>` | No | `{...}` |  |
+| `Controls` | `table?` | No | - |  |
+| `Teleport` | [`tardis_teleport`](#tardis_teleport) | No | [`{...}`](#tardis_teleport) |  |
+| `TextureSets` | `table` | Yes | - |  |
+| `CustomHooks` | `table?` | No | - |  |
+| `UseLegacyDoors` | `boolean?` | No | - |  |
+| `PortalNoCollide` | `boolean?` | No | - |  |
+| `ID` | `string?` | No | - |  |
+| `Base` | `(boolean\|string)?` | No | - |  |
+| `Name` | `string?` | No | - |  |
+| `Category` | `string?` | No | - |  |
+
+## `tardis_exterior_portal`
+
+Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `pos` | `Vector` | No | `Vector(26, 0, 51.65)` |  |
+| `ang` | `Angle` | No | `Angle(0, 0, 0)` |  |
+| `width` | `number` | No | `44` |  |
+| `height` | `number` | No | `91` |  |
+| `model` | `string?` | No | `""` |  |
+| `model_offset` | `table` | No | `{...}` |  |
+| `thickness` | `number?` | No | - |  |
+| `inverted` | `boolean?` | No | - |  |
+
+## `tardis_exterior_fallback`
+
+Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `pos` | `Vector` | No | `Vector(60, 0, 5)` |  |
+| `ang` | `Angle` | No | `Angle(0, 0, 0)` |  |
+
+## `tardis_exterior_light`
+
+Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `enabled` | `boolean?` | No | `true` |  |
+| `pos` | `Vector?` | No | `Vector(0, 0, 122)` |  |
+| `color` | `Color?` | No | `Color(255, 255, 255)` |  |
+| `dynamicpos` | `Vector?` | No | `Vector(0, 0, 130)` |  |
+| `dynamicbrightness` | `number?` | No | `2` |  |
+| `dynamicsize` | `number` | No | `300` |  |
 
 ## `tardis_projected_light`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `brightness` | `number?` |  |  |
-| `farz` | `number?` |  |  |
-| `offset` | `Vector?` |  |  |
-| `texture` | `string?` |  |  |
-| `baselightmix` | `number` | yes |  |
-| `color` | `Color?` |  |  |
-| `warncolor` | `Color?` |  |  |
-| `vertfov` | `number?` |  |  |
-| `horizfov` | `number?` |  |  |
+Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `brightness` | `number?` | No | `0.1` |  |
+| `farz` | `number?` | No | `750` |  |
+| `offset` | `Vector?` | No | `Vector(-21, 0, 51.1)` |  |
+| `texture` | `string?` | No | `"effects/flashlight/square"` |  |
+| `baselightmix` | `number` | No | `0` |  |
+| `color` | `Color?` | No | - |  |
+| `warncolor` | `Color?` | No | - |  |
+| `vertfov` | `number?` | No | - |  |
+| `horizfov` | `number?` | No | - |  |
 
 ## `tardis_exterior_sound_metadata`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `Teleport` | [`tardis_sound_teleport`](Interior-Reference#tardis_sound_teleport) | yes |  |
-| `Door` | [`tardis_sound_door`](#tardis_sound_door) | yes |  |
-| `RepairFinish` | `string?` |  |  |
-| `RepairLoop` | `string?` |  |  |
-| `Lock` | `string?` |  |  |
-| `Unlock` | `string?` |  |  |
-| `Spawn` | `string?` |  |  |
-| `Delete` | `string?` |  |  |
-| `FlightLoop` | `string?` |  |  |
-| `FlightLoopDamaged` | `string?` |  |  |
-| `FlightLoopBroken` | `string?` |  |  |
-| `FlightLand` | `string?` |  |  |
-| `FlightFall` | `string?` |  |  |
-| `BrokenFlightTurn` | `table?` |  |  |
-| `BrokenFlightExplosion` | `string?` |  |  |
-| `BrokenFlightEnable` | `string?` |  |  |
-| `BrokenFlightDisable` | `string?` |  |  |
-| `Cloak` | `string?` |  |  |
-| `CloakOff` | `string?` |  |  |
-| `Chameleon` | `string?` |  |  |
-| `Hum` | `table?` |  |  |
+Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `Teleport` | [`tardis_exterior_sound_teleport`](#tardis_exterior_sound_teleport) | No | [`{...}`](#tardis_exterior_sound_teleport) |  |
+| `Door` | [`tardis_sound_door`](#tardis_sound_door) | No | [`{...}`](#tardis_sound_door) |  |
+| `RepairFinish` | `string?` | No | `"p00gie/tardis/base/repairfinish.wav"` |  |
+| `RepairLoop` | `string?` | No | - |  |
+| `Lock` | `string?` | No | `"drmatt/tardis/lock.wav"` |  |
+| `Unlock` | `string?` | No | `"p00gie/tardis/base/door_unlock_ext.wav"` |  |
+| `Spawn` | `string?` | No | `"p00gie/tardis/base/repairfinish.wav"` |  |
+| `Delete` | `string?` | No | `"p00gie/tardis/base/tardis_delete.wav"` |  |
+| `FlightLoop` | `string?` | No | `"drmatt/tardis/flight_loop.wav"` |  |
+| `FlightLoopDamaged` | `string?` | No | `"drmatt/tardis/flight_loop_damaged.wav"` |  |
+| `FlightLoopBroken` | `string?` | No | `"p00gie/tardis/flight_loop_broken.wav"` |  |
+| `FlightLand` | `string?` | No | `"p00gie/tardis/base/tardis_landing.wav"` |  |
+| `FlightFall` | `string?` | No | `"p00gie/tardis/fall.wav"` |  |
+| `BrokenFlightTurn` | `table?` | No | `[...]` |  |
+| `BrokenFlightExplosion` | `string?` | No | `"p00gie/tardis/flight_turn_explosion.wav"` |  |
+| `BrokenFlightEnable` | `string?` | No | `"p00gie/tardis/flight_broken_start.wav"` |  |
+| `BrokenFlightDisable` | `string?` | No | `"p00gie/tardis/flight_broken_stop.wav"` |  |
+| `Cloak` | `string?` | No | `"drmatt/tardis/phase_enable.wav"` |  |
+| `CloakOff` | `string?` | No | `"drmatt/tardis/phase_disable.wav"` |  |
+| `Chameleon` | `string?` | No | `"drmatt/tardis/chameleon_circuit.wav"` |  |
+| `Hum` | `table?` | No | - |  |
 
 ## `tardis_chameleon`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `AnimTime` | `number` | yes |  |
-| `Enable` | `boolean?` |  |  |
+Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `AnimTime` | `number` | No | `4` |  |
+| `Enable` | `boolean?` | No | - |  |
 
 ## `tardis_locked_door`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `AnimPos` | `number` | yes |  |
-| `AnimTime` | `number` | yes |  |
+Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `AnimPos` | `number` | No | `0.06` |  |
+| `AnimTime` | `number` | No | `0.1` |  |
 
 ## `tardis_teleport`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `SequenceSpeed` | `(table\|number)` | yes |  |
-| `SequenceSpeedWarning` | `(table\|number)` | yes |  |
-| `SequenceSpeedFast` | `(table\|number)` | yes |  |
-| `SequenceSpeedHads` | `(table\|number)` | yes |  |
-| `SequenceSpeedWarnFast` | `(table\|number)` | yes |  |
-| `DematInterruptSpeed` | `number` | yes |  |
-| `PrematDelayFast` | `number` | yes |  |
-| `PrematDelay` | `number` | yes |  |
-| `DematSequence` | `number[]` | yes |  |
-| `MatSequence` | `number[]` | yes |  |
-| `HadsDematSequence` | `number[]` | yes |  |
-| `DematSequenceSaved` | `table?` |  |  |
-| `MatSequenceSaved` | `table?` |  |  |
-| `HadsDematSequenceSaved` | `table?` |  |  |
-| `DematSequenceDelays` | `table?` |  |  |
-| `DematFastSequenceDelays` | `table?` |  |  |
-| `DematHadsSequenceDelays` | `table?` |  |  |
-| `MatSequenceDelays` | `table?` |  |  |
-| `MatFastSequenceDelays` | `table?` |  |  |
+Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `SequenceSpeed` | `(table\|number)` | No | `0.77` |  |
+| `SequenceSpeedWarning` | `(table\|number)` | No | `0.6` |  |
+| `SequenceSpeedFast` | `(table\|number)` | No | `0.935` |  |
+| `SequenceSpeedHads` | `(table\|number)` | No | `1.8` |  |
+| `SequenceSpeedWarnFast` | `(table\|number)` | No | `0.97` |  |
+| `DematInterruptSpeed` | `number` | No | `5` |  |
+| `PrematDelayFast` | `number` | No | `1.9` |  |
+| `PrematDelay` | `number` | No | `8.5` |  |
+| `DematSequence` | `number[]` | No | `[200, 100, 150, 50, 100, 0]` |  |
+| `MatSequence` | `number[]` | No | `[50, 150, 100, 200, 150, 255]` |  |
+| `HadsDematSequence` | `number[]` | No | `[100, 200, 0]` |  |
+| `DematSequenceSaved` | `table?` | No | - |  |
+| `MatSequenceSaved` | `table?` | No | - |  |
+| `HadsDematSequenceSaved` | `table?` | No | - |  |
+| `DematSequenceDelays` | `table?` | No | - |  |
+| `DematFastSequenceDelays` | `table?` | No | - |  |
+| `DematHadsSequenceDelays` | `table?` | No | - |  |
+| `MatSequenceDelays` | `table?` | No | - |  |
+| `MatFastSequenceDelays` | `table?` | No | - |  |
+
+## `tardis_exterior_sound_teleport`
+
+Used in [`tardis_exterior_sound_metadata`](#tardis_exterior_sound_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `demat` | `string?` | No | `"p00gie/tardis/base/demat.wav"` |  |
+| `demat_damaged` | `string?` | No | `"drmatt/tardis/demat_damaged.wav"` |  |
+| `demat_fast` | `string?` | No | `"p00gie/tardis/base/demat.wav"` |  |
+| `demat_hads` | `string?` | No | `"p00gie/tardis/base/demat_hads.wav"` |  |
+| `demat_fail` | `string?` | No | `"drmatt/tardis/demat_fail.wav"` |  |
+| `demat_fail_loop` | `string?` | No | - |  |
+| `demat_fail_loop_stop` | `string?` | No | - |  |
+| `mat` | `string?` | No | `"p00gie/tardis/base/mat.wav"` |  |
+| `mat_damaged` | `string?` | No | `"jeredek/tardis/mat_damaged.wav"` |  |
+| `mat_fail` | `string?` | No | `"p00gie/tardis/mat_fail.wav"` |  |
+| `mat_fast` | `string?` | No | `"p00gie/tardis/base/mat_fast.wav"` |  |
+| `mat_damaged_fast` | `string?` | No | `"p00gie/tardis/base/mat_damaged_fast.wav"` |  |
+| `fullflight` | `string?` | No | `"p00gie/tardis/base/full.wav"` |  |
+| `fullflight_damaged` | `string?` | No | `"drmatt/tardis/full_damaged.wav"` |  |
+| `interrupt` | `string?` | No | `"p00gie/tardis/base/repairfinish.wav"` |  |
 
 ## `tardis_sound_door`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `enabled` | `boolean?` |  |  |
-| `open` | `string?` |  |  |
-| `close` | `string?` |  |  |
-| `locked` | `string?` |  |  |
+Used in [`tardis_exterior_sound_metadata`](#tardis_exterior_sound_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `enabled` | `boolean?` | No | `true` |  |
+| `open` | `string?` | No | `"drmatt/tardis/door_open.wav"` |  |
+| `close` | `string?` | No | `"drmatt/tardis/door_close.wav"` |  |
+| `locked` | `string?` | No | `"drmatt/tardis/door_locked.wav"` |  |
 <!-- END GENERATED API REFERENCE -->

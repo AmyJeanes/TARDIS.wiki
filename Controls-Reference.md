@@ -9,30 +9,32 @@ Reference for the control definition table - built with `TARDIS:NewControl()` an
 
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `id` | `string` | yes |  |
-| `ext_func` | `(fun(self: gmod_tardis, ply: Player, part: gmod_tardis_part?, complete: fun(ent: gmod_tardis)) -> boolean?)?` |  |  |
-| `int_func` | `(fun(self: gmod_tardis_interior, ply: Player, part: gmod_tardis_part?, complete: fun(ent: gmod_tardis_interior)) -> boolean?)?` |  |  |
-| `serveronly` | `boolean?` |  |  |
-| `clientonly` | `boolean?` |  |  |
-| `power_independent` | `boolean` | yes |  |
-| `bypass_isomorphic` | `boolean?` |  |  |
-| `bypass_console_toggle` | `boolean?` |  |  |
-| `tip_text` | `string?` |  |  |
-| `moves` | `table<string,(true\|fun(...) -> ...)>?` |  |  |
-| `screen_button` | `(tardis_screen_button\|false)?` |  |  |
+| `id` | `string` | Yes |  |
+| `ext_func` | `(fun(self: gmod_tardis, ply: Player, part: gmod_tardis_part?, complete: fun(ent: gmod_tardis)) -> boolean?)?` | No |  |
+| `int_func` | `(fun(self: gmod_tardis_interior, ply: Player, part: gmod_tardis_part?, complete: fun(ent: gmod_tardis_interior)) -> boolean?)?` | No |  |
+| `serveronly` | `boolean?` | No |  |
+| `clientonly` | `boolean?` | No |  |
+| `power_independent` | `boolean` | Yes |  |
+| `bypass_isomorphic` | `boolean?` | No |  |
+| `bypass_console_toggle` | `boolean?` | No |  |
+| `tip_text` | `string?` | No |  |
+| `moves` | `table<string,(true\|fun(...) -> ...)>?` | No |  |
+| `screen_button` | `(tardis_screen_button\|false)?` | No |  |
 
 ## `tardis_screen_button`
 
+Used in [`tardis_control`](#tardis_control).
+
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `mmenu` | `boolean?` |  |  |
-| `virt_console` | `boolean?` |  |  |
-| `popup_only` | `boolean?` |  |  |
-| `id` | `string?` |  |  |
-| `toggle` | `boolean?` |  |  |
-| `frame_type` | `integer[]?` |  |  |
-| `text` | `string?` |  |  |
-| `pressed_state_data` | `(string\|string[])?` |  |  |
-| `pressed_state_from_interior` | `boolean?` |  |  |
-| `order` | `integer?` |  |  |
+| `mmenu` | `boolean?` | No |  |
+| `virt_console` | `boolean?` | No |  |
+| `popup_only` | `boolean?` | No |  |
+| `id` | `string?` | No |  |
+| `toggle` | `boolean?` | No |  |
+| `frame_type` | `integer[]?` | No |  |
+| `text` | `string?` | No |  |
+| `pressed_state_data` | `(string\|string[])?` | No |  |
+| `pressed_state_from_interior` | `boolean?` | No |  |
+| `order` | `integer?` | No |  |
 <!-- END GENERATED API REFERENCE -->

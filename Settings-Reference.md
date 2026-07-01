@@ -9,15 +9,15 @@ Reference for the setting table you register with `TARDIS:AddSetting()`. For an 
 
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `id` | `string` | yes |  |
-| `name` | `string` | yes |  |
-| `type` | `string?` |  |  |
-| `value` | `any` | yes |  |
-| `section` | `string?` |  |  |
-| `subsection` | `string?` |  |  |
-| `option` | `boolean?` |  |  |
-| `class` | `string?` |  |  |
-| `convar` | `table?` |  |  |
-| `min` | `number?` |  |  |
-| `max` | `number?` |  |  |
+| `id` | `string` | Yes |  |
+| `name` | `string` | Yes |  |
+| `type` | `string?` | No |  |
+| `value` | `any` | Yes |  |
+| `section` | `string?` | No |  |
+| `subsection` | `string?` | No |  |
+| `option` | `boolean?` | No |  |
+| `class` | `string?` | No |  |
+| `convar` | `table?` | No |  |
+| `min` | `number?` | No |  |
+| `max` | `number?` | No |  |
 <!-- END GENERATED API REFERENCE -->

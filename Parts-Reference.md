@@ -9,85 +9,89 @@ Reference for the `PART` table you register with `TARDIS:AddPart()`. Part files 
 
 Extends `Entity`.
 
+Used in [`tardis_part_original`](#tardis_part_original), [`tardis_control`](Controls-Reference#tardis_control), [`tardis_sequence_step`](Control-Sequences-Reference#tardis_sequence_step).
+
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `ID` | `string?` |  |  |
-| `Name` | `string?` |  |  |
-| `Model` | `string?` |  |  |
-| `AutoSetup` | `boolean?` |  |  |
-| `AutoPosition` | `boolean?` |  |  |
-| `Collision` | `boolean?` |  |  |
-| `CollisionUse` | `boolean?` |  |  |
-| `PortalNoCollide` | `boolean?` |  |  |
-| `NoStrictUse` | `boolean?` |  |  |
-| `ShouldTakeDamage` | `boolean?` |  |  |
-| `BypassIsomorphic` | `boolean?` |  |  |
-| `Motion` | `boolean?` |  |  |
-| `StartFrozen` | `boolean?` |  |  |
-| `ResetPositionOnUse` | `boolean?` |  |  |
-| `UnfreezeHint` | `boolean?` |  |  |
-| `EnabledOnStart` | `boolean?` |  |  |
-| `PowerOffUse` | `boolean?` |  |  |
-| `HasUse` | `boolean?` |  |  |
-| `HasUseBasic` | `boolean?` |  |  |
-| `Animate` | `boolean?` |  |  |
-| `AnimateSpeed` | `number?` |  |  |
-| `AnimateOptions` | `table?` |  |  |
-| `ExtraAnimations` | `table?` |  |  |
-| `animation` | `table?` |  |  |
-| `Sound` | `string?` |  |  |
-| `SoundOn` | `string?` |  |  |
-| `SoundOff` | `string?` |  |  |
-| `SoundNoPower` | `(string\|false)?` |  |  |
-| `SoundOnNoPower` | `string?` |  |  |
-| `SoundOffNoPower` | `string?` |  |  |
-| `SoundLoop` | `string?` |  |  |
-| `SoundLoopVolume` | `number?` |  |  |
-| `SoundStop` | `string?` |  |  |
-| `SoundPos` | `Vector?` |  |  |
-| `PowerOffSound` | `boolean?` |  |  |
-| `ClientThinkOverride` | `boolean?` |  |  |
-| `ClientDrawOverride` | `boolean?` |  |  |
-| `ShouldDrawOverride` | `boolean?` |  |  |
-| `Translucent` | `boolean?` |  |  |
-| `CustomAlpha` | `boolean?` |  |  |
-| `NoShadow` | `boolean?` |  |  |
-| `NoShadowCopy` | `boolean?` |  |  |
-| `NoCloak` | `boolean?` |  |  |
-| `NoDraw` | `boolean?` |  |  |
-| `InvisibleFade` | `boolean?` |  |  |
-| `InvisibleCollision` | `boolean?` |  |  |
-| `FadeSpeed` | `number?` |  |  |
-| `Scale` | `number?` |  |  |
-| `InteriorPart` | `boolean?` |  |  |
-| `ExteriorPart` | `boolean?` |  |  |
-| `AllowThroughPortals` | `boolean?` |  |  |
-| `DrawThroughPortal` | `boolean?` |  |  |
-| `ShadowCollision` | `boolean?` |  |  |
-| `ShadowPending` | `boolean?` |  |  |
-| `ShadowLocalPos` | `Vector?` |  |  |
-| `ShadowLocalAng` | `Angle?` |  |  |
-| `LastShadowTarget` | `Vector?` |  |  |
-| `exterior` | `gmod_tardis` | yes |  |
-| `interior` | `gmod_tardis_interior` | yes |  |
-| `parent` | `(gmod_tardis\|gmod_tardis_interior)` | yes |  |
-| `o` | [`tardis_part_original`](#tardis_part_original) | yes |  |
-| `Control` | `string` | yes |  |
-| `pos` | `Vector` | yes |  |
-| `ang` | `Angle` | yes |  |
-| `static` | `boolean?` |  |  |
-| `UseBasic` | `(fun(self: gmod_tardis_part, activator: Player))?` |  |  |
-| `PreDraw` | `(fun(self: gmod_tardis_part))?` |  |  |
-| `PostDraw` | `(fun(self: gmod_tardis_part))?` |  |  |
+| `ID` | `string?` | No |  |
+| `Name` | `string?` | No |  |
+| `Model` | `string?` | No |  |
+| `AutoSetup` | `boolean?` | No |  |
+| `AutoPosition` | `boolean?` | No |  |
+| `Collision` | `boolean?` | No |  |
+| `CollisionUse` | `boolean?` | No |  |
+| `PortalNoCollide` | `boolean?` | No |  |
+| `NoStrictUse` | `boolean?` | No |  |
+| `ShouldTakeDamage` | `boolean?` | No |  |
+| `BypassIsomorphic` | `boolean?` | No |  |
+| `Motion` | `boolean?` | No |  |
+| `StartFrozen` | `boolean?` | No |  |
+| `ResetPositionOnUse` | `boolean?` | No |  |
+| `UnfreezeHint` | `boolean?` | No |  |
+| `EnabledOnStart` | `boolean?` | No |  |
+| `PowerOffUse` | `boolean?` | No |  |
+| `HasUse` | `boolean?` | No |  |
+| `HasUseBasic` | `boolean?` | No |  |
+| `Animate` | `boolean?` | No |  |
+| `AnimateSpeed` | `number?` | No |  |
+| `AnimateOptions` | `table?` | No |  |
+| `ExtraAnimations` | `table?` | No |  |
+| `animation` | `table?` | No |  |
+| `Sound` | `string?` | No |  |
+| `SoundOn` | `string?` | No |  |
+| `SoundOff` | `string?` | No |  |
+| `SoundNoPower` | `(string\|false)?` | No |  |
+| `SoundOnNoPower` | `string?` | No |  |
+| `SoundOffNoPower` | `string?` | No |  |
+| `SoundLoop` | `string?` | No |  |
+| `SoundLoopVolume` | `number?` | No |  |
+| `SoundStop` | `string?` | No |  |
+| `SoundPos` | `Vector?` | No |  |
+| `PowerOffSound` | `boolean?` | No |  |
+| `ClientThinkOverride` | `boolean?` | No |  |
+| `ClientDrawOverride` | `boolean?` | No |  |
+| `ShouldDrawOverride` | `boolean?` | No |  |
+| `Translucent` | `boolean?` | No |  |
+| `CustomAlpha` | `boolean?` | No |  |
+| `NoShadow` | `boolean?` | No |  |
+| `NoShadowCopy` | `boolean?` | No |  |
+| `NoCloak` | `boolean?` | No |  |
+| `NoDraw` | `boolean?` | No |  |
+| `InvisibleFade` | `boolean?` | No |  |
+| `InvisibleCollision` | `boolean?` | No |  |
+| `FadeSpeed` | `number?` | No |  |
+| `Scale` | `number?` | No |  |
+| `InteriorPart` | `boolean?` | No |  |
+| `ExteriorPart` | `boolean?` | No |  |
+| `AllowThroughPortals` | `boolean?` | No |  |
+| `DrawThroughPortal` | `boolean?` | No |  |
+| `ShadowCollision` | `boolean?` | No |  |
+| `ShadowPending` | `boolean?` | No |  |
+| `ShadowLocalPos` | `Vector?` | No |  |
+| `ShadowLocalAng` | `Angle?` | No |  |
+| `LastShadowTarget` | `Vector?` | No |  |
+| `exterior` | `gmod_tardis` | Yes |  |
+| `interior` | `gmod_tardis_interior` | Yes |  |
+| `parent` | `(gmod_tardis\|gmod_tardis_interior)` | Yes |  |
+| `o` | [`tardis_part_original`](#tardis_part_original) | Yes |  |
+| `Control` | `string` | Yes |  |
+| `pos` | `Vector` | Yes |  |
+| `ang` | `Angle` | Yes |  |
+| `static` | `boolean?` | No |  |
+| `UseBasic` | `(fun(self: gmod_tardis_part, activator: Player))?` | No |  |
+| `PreDraw` | `(fun(self: gmod_tardis_part))?` | No |  |
+| `PostDraw` | `(fun(self: gmod_tardis_part))?` | No |  |
 
 ## `tardis_part_original`
 
 The original SENT methods, saved by SetupOverrides before they are wrapped.
 
+Used in [`gmod_tardis_part`](#gmod_tardis_part).
+
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `Initialize` | `fun(self: gmod_tardis_part)` | yes |  |
-| `Think` | `fun(self: gmod_tardis_part)` | yes |  |
-| `Draw` | `fun(self: gmod_tardis_part, flags: number?)` | yes |  |
-| `Use` | `fun(self: gmod_tardis_part, activator: Entity, caller: Entity?, useType: number?, value: number?)` | yes |  |
+| `Initialize` | `fun(self: gmod_tardis_part)` | Yes |  |
+| `Think` | `fun(self: gmod_tardis_part)` | Yes |  |
+| `Draw` | `fun(self: gmod_tardis_part, flags: number?)` | Yes |  |
+| `Use` | `fun(self: gmod_tardis_part, activator: Entity, caller: Entity?, useType: number?, value: number?)` | Yes |  |
 <!-- END GENERATED API REFERENCE -->

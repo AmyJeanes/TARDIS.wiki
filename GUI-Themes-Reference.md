@@ -9,13 +9,13 @@ Reference for the GUI-theme table - built with `TARDIS:NewGUITheme()` and regist
 
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `id` | `string` | yes |  |
-| `name` | `string` | yes |  |
-| `base_id` | `string?` |  |  |
-| `bgcolor` | `Color?` |  |  |
-| `folder` | `string?` |  |  |
-| `frames` | `table<string,string>?` |  |  |
-| `backgrounds` | `table<string,string>?` |  |  |
-| `text_icons_off` | `table<string,string>?` |  |  |
-| `text_icons_on` | `table<string,string>?` |  |  |
+| `id` | `string` | Yes |  |
+| `name` | `string` | Yes |  |
+| `base_id` | `string?` | No |  |
+| `bgcolor` | `Color?` | No |  |
+| `folder` | `string?` | No |  |
+| `frames` | `table<string,string>?` | No |  |
+| `backgrounds` | `table<string,string>?` | No |  |
+| `text_icons_off` | `table<string,string>?` | No |  |
+| `text_icons_on` | `table<string,string>?` | No |  |
 <!-- END GENERATED API REFERENCE -->

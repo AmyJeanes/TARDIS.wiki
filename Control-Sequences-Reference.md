@@ -9,15 +9,17 @@ Reference for the control-sequence definition table - built with `TARDIS:NewCont
 
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `ID` | `string` | yes |  |
-| `[string]` | [`tardis_sequence_step`](#tardis_sequence_step) |  |  |
+| `ID` | `string` | Yes |  |
+| `[string]` | [`tardis_sequence_step`](#tardis_sequence_step) | No |  |
 
 ## `tardis_sequence_step`
 
+Used in [`tardis_sequence`](#tardis_sequence).
+
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `Controls` | `string[]` | yes |  |
-| `OnFinish` | `fun(int: gmod_tardis_interior, ply: Player, step: integer, part: gmod_tardis_part)` | yes |  |
-| `OnFail` | `(fun(int: gmod_tardis_interior, ply: Player, step: integer, part: gmod_tardis_part))?` |  |  |
-| `Condition` | `(fun(self: gmod_tardis_interior) -> boolean)?` |  |  |
+| `Controls` | `string[]` | Yes |  |
+| `OnFinish` | `fun(int: gmod_tardis_interior, ply: Player, step: integer, part: gmod_tardis_part)` | Yes |  |
+| `OnFail` | `(fun(int: gmod_tardis_interior, ply: Player, step: integer, part: gmod_tardis_part))?` | No |  |
+| `Condition` | `(fun(self: gmod_tardis_interior) -> boolean)?` | No |  |
 <!-- END GENERATED API REFERENCE -->

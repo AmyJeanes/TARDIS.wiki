@@ -9,8 +9,8 @@ Reference for the icon-pack table - built with `TARDIS:NewIconPack()` and regist
 
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `ID` | `string` | yes |  |
-| `Folder` | `string?` |  |  |
-| `Name` | `string` | yes |  |
-| `IsBase` | `true?` |  |  |
+| `ID` | `string` | Yes |  |
+| `Folder` | `string?` | No |  |
+| `Name` | `string` | Yes |  |
+| `IsBase` | `true?` | No |  |
 <!-- END GENERATED API REFERENCE -->

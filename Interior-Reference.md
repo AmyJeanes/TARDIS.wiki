@@ -7,188 +7,256 @@ Reference for the interior definition table - the `T` you build with `TARDIS:New
 
 ## `tardis_metadata`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `Interior` | [`tardis_interior_metadata`](#tardis_interior_metadata) | yes |  |
-| `Exterior` | [`tardis_exterior_metadata`](Exterior-Reference#tardis_exterior_metadata) | yes |  |
-| `ExteriorOriginal` | [`tardis_exterior_metadata?`](Exterior-Reference#tardis_exterior_metadata) |  |  |
-| `ID` | `string` | yes |  |
-| `Name` | `string?` |  |  |
-| `Base` | `(boolean\|string)` | yes |  |
-| `BaseMerged` | `boolean?` |  |  |
-| `Templates` | `table?` |  |  |
-| `TemplatesMergeOrder` | `table?` |  |  |
-| `Timings` | [`tardis_timings`](#tardis_timings) | yes |  |
-| `Versions` | `table?` |  |  |
-| `IsVersionOf` | `string?` |  |  |
-| `CustomHooks` | `table?` |  |  |
-| `CustomControls` | `table?` |  |  |
-| `CustomSettings` | `table?` |  |  |
-| `SyncExteriorBodygroupToDoors` | `boolean?` |  |  |
-| `EnableClassicDoors` | `boolean?` |  |  |
-| `Hidden` | `boolean?` |  |  |
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `Interior` | [`tardis_interior_metadata`](#tardis_interior_metadata) | No | [`{...}`](#tardis_interior_metadata) |  |
+| `Exterior` | [`tardis_exterior_metadata`](Exterior-Reference#tardis_exterior_metadata) | No | [`{...}`](Exterior-Reference#tardis_exterior_metadata) |  |
+| `ExteriorOriginal` | [`tardis_exterior_metadata?`](Exterior-Reference#tardis_exterior_metadata) | No | - |  |
+| `ID` | `string` | Yes | - |  |
+| `Name` | `string?` | No | - |  |
+| `Base` | `(boolean\|string)` | Yes | - |  |
+| `BaseMerged` | `boolean?` | No | - |  |
+| `Templates` | `table?` | No | - |  |
+| `TemplatesMergeOrder` | `table?` | No | - |  |
+| `Timings` | [`tardis_timings`](#tardis_timings) | No | [`{...}`](#tardis_timings) |  |
+| `Versions` | `table?` | No | - |  |
+| `IsVersionOf` | `string?` | No | - |  |
+| `CustomHooks` | `table?` | No | - |  |
+| `CustomControls` | `table?` | No | - |  |
+| `CustomSettings` | `table?` | No | - |  |
+| `SyncExteriorBodygroupToDoors` | `boolean?` | No | `true` |  |
+| `EnableClassicDoors` | `boolean?` | No | - |  |
+| `Hidden` | `boolean?` | No | - |  |
 
 ## `tardis_interior_metadata`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `Model` | `string?` |  |  |
-| `ExitDistance` | `number?` |  |  |
-| `Size` | [`tardis_box`](#tardis_box) | yes |  |
-| `Portal` | [`tardis_portal`](#tardis_portal) | yes |  |
-| `Fallback` | [`tardis_fallback`](#tardis_fallback) | yes |  |
-| `Sounds` | [`tardis_interior_sound_metadata`](#tardis_interior_sound_metadata) | yes |  |
-| `IdleSound` | `table?` |  |  |
-| `Tips` | `table` | yes |  |
-| `CustomTips` | `table` | yes |  |
-| `PartTips` | `table` | yes |  |
-| `TipSettings` | [`tardis_tip_settings`](#tardis_tip_settings) | yes |  |
-| `LightOverride` | [`tardis_light_override`](#tardis_light_override) | yes |  |
-| `Light` | [`tardis_light?`](#tardis_light) |  |  |
-| `Lights` | `table?` |  |  |
-| `ScreensEnabled` | `boolean?` |  |  |
-| `UseFullName` | `boolean` | yes |  |
-| `Screens` | `table?` |  |  |
-| `Parts` | `table<string,(table\|false)>` | yes |  |
-| `Controls` | `table?` |  |  |
-| `TextureSets` | `table` | yes |  |
-| `CustomPortals` | `table?` |  |  |
-| `FalseWorlds` | `table?` |  |  |
-| `FalseWorldWindows` | `table?` |  |  |
-| `ExitBox` | [`tardis_box?`](#tardis_box) |  |  |
-| `UI_Theme` | `string?` |  |  |
-| `MatProxy` | `table?` |  |  |
-| `FloorLevel` | `number?` |  |  |
-| `IntDoorAnimationTime` | `number?` |  |  |
-| `CustomHooks` | `table?` |  |  |
-| `RequireLightOverride` | `boolean?` |  |  |
-| `RequireHighModelDetail` | `boolean?` |  |  |
-| `BreakdownEffectPos` | `Vector?` |  |  |
-| `Sequences` | `table?` |  |  |
-| `PortalNoCollide` | `boolean?` |  |  |
-| `RoundThings` | `table?` |  |  |
-| `Scanners` | `table?` |  |  |
-| `Lamps` | `table?` |  |  |
-| `Seats` | `table?` |  |  |
+Used in [`tardis_metadata`](#tardis_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `Model` | `string?` | No | `"models/drmatt/tardis/interior.mdl"` |  |
+| `ExitDistance` | `number?` | No | `600` |  |
+| `Size` | [`tardis_box`](#tardis_box) | No | [`{...}`](#tardis_box) |  |
+| `Portal` | [`tardis_interior_portal`](#tardis_interior_portal) | No | [`{...}`](#tardis_interior_portal) |  |
+| `Fallback` | [`tardis_interior_fallback`](#tardis_interior_fallback) | No | [`{...}`](#tardis_interior_fallback) |  |
+| `Sounds` | [`tardis_interior_sound_metadata`](#tardis_interior_sound_metadata) | No | [`{...}`](#tardis_interior_sound_metadata) |  |
+| `IdleSound` | `table?` | No | - |  |
+| `Tips` | `table` | No | `{...}` |  |
+| `CustomTips` | `table` | No | `{...}` |  |
+| `PartTips` | `table` | No | `{...}` |  |
+| `TipSettings` | [`tardis_tip_settings`](#tardis_tip_settings) | No | [`{...}`](#tardis_tip_settings) |  |
+| `LightOverride` | [`tardis_light_override`](#tardis_light_override) | No | [`{...}`](#tardis_light_override) |  |
+| `Light` | [`tardis_interior_light?`](#tardis_interior_light) | No | - |  |
+| `Lights` | `table?` | No | - |  |
+| `ScreensEnabled` | `boolean?` | No | `true` |  |
+| `UseFullName` | `boolean` | No | `true` |  |
+| `Screens` | `table?` | No | - |  |
+| `Parts` | `table<string,(table\|false)>` | Yes | - |  |
+| `Controls` | `table?` | No | - |  |
+| `TextureSets` | `table` | Yes | - |  |
+| `CustomPortals` | `table?` | No | - |  |
+| `FalseWorlds` | `table?` | No | - |  |
+| `FalseWorldWindows` | `table?` | No | - |  |
+| `ExitBox` | [`tardis_box?`](#tardis_box) | No | - |  |
+| `UI_Theme` | `string?` | No | - |  |
+| `MatProxy` | `table?` | No | - |  |
+| `FloorLevel` | `number?` | No | - |  |
+| `IntDoorAnimationTime` | `number?` | No | - |  |
+| `CustomHooks` | `table?` | No | - |  |
+| `RequireLightOverride` | `boolean?` | No | - |  |
+| `RequireHighModelDetail` | `boolean?` | No | - |  |
+| `BreakdownEffectPos` | `Vector?` | No | - |  |
+| `Sequences` | `table?` | No | - |  |
+| `PortalNoCollide` | `boolean?` | No | - |  |
+| `RoundThings` | `table?` | No | - |  |
+| `Scanners` | `table?` | No | - |  |
+| `Lamps` | `table?` | No | - |  |
+| `Seats` | `table?` | No | - |  |
 
 ## `tardis_timings`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `DematAbortState` | `number` | yes |  |
-| `DematFail` | `number` | yes |  |
-| `MatFail` | `number` | yes |  |
-| `TakeOffState` | `number` | yes |  |
-| `ParkingState` | `number` | yes |  |
+Used in [`tardis_metadata`](#tardis_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `DematAbortState` | `number` | No | `1` |  |
+| `DematFail` | `number` | No | `4` |  |
+| `MatFail` | `number` | No | `8` |  |
+| `TakeOffState` | `number` | No | `0` |  |
+| `ParkingState` | `number` | No | `0` |  |
 
 ## `tardis_box`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `Min` | `Vector` | yes |  |
-| `Max` | `Vector` | yes |  |
+Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 
-## `tardis_portal`
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `Min` | `Vector` | Yes | - |  |
+| `Max` | `Vector` | Yes | - |  |
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `pos` | `Vector` | yes |  |
-| `ang` | `Angle` | yes |  |
-| `width` | `number` | yes |  |
-| `height` | `number` | yes |  |
-| `model` | `string?` |  |  |
-| `model_offset` | `table` | yes |  |
-| `thickness` | `number?` |  |  |
-| `inverted` | `boolean?` |  |  |
+## `tardis_interior_portal`
 
-## `tardis_fallback`
+Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `pos` | `Vector` | yes |  |
-| `ang` | `Angle` | yes |  |
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `pos` | `Vector` | No | `Vector(-1, -353.5, 136)` |  |
+| `ang` | `Angle` | No | `Angle(0, 90, 0)` |  |
+| `width` | `number` | No | `60` |  |
+| `height` | `number` | No | `91` |  |
+| `thickness` | `number?` | No | - |  |
+| `inverted` | `boolean?` | No | - |  |
+
+## `tardis_interior_fallback`
+
+Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `pos` | `Vector` | No | `Vector(0, -330, 95)` |  |
+| `ang` | `Angle` | No | `Angle(0, 90, 0)` |  |
 
 ## `tardis_interior_sound_metadata`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `Damage` | [`tardis_sound_damage`](#tardis_sound_damage) | yes |  |
-| `Teleport` | [`tardis_sound_teleport`](#tardis_sound_teleport) | yes |  |
-| `Power` | [`tardis_sound_power`](#tardis_sound_power) | yes |  |
-| `SequenceOK` | `string?` |  |  |
-| `SequenceFail` | `string?` |  |  |
-| `Cloister` | `string?` |  |  |
-| `Lock` | `string?` |  |  |
-| `Unlock` | `string?` |  |  |
-| `Idle` | `table?` |  |  |
-| `Hum` | `string?` |  |  |
+Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `Damage` | [`tardis_sound_damage`](#tardis_sound_damage) | No | [`{...}`](#tardis_sound_damage) |  |
+| `Teleport` | [`tardis_interior_sound_teleport`](#tardis_interior_sound_teleport) | No | [`{...}`](#tardis_interior_sound_teleport) |  |
+| `Power` | [`tardis_sound_power`](#tardis_sound_power) | No | [`{...}`](#tardis_sound_power) |  |
+| `SequenceOK` | `string?` | No | `"drmatt/tardis/seq_ok.wav"` |  |
+| `SequenceFail` | `string?` | No | `"drmatt/tardis/seq_bad.wav"` |  |
+| `Cloister` | `string?` | No | `"drmatt/tardis/cloisterbell_loop.wav"` |  |
+| `Lock` | `string?` | No | `"drmatt/tardis/lock_int.wav"` |  |
+| `Unlock` | `string?` | No | `"p00gie/tardis/base/door_unlock.wav"` |  |
+| `Idle` | `table?` | No | - |  |
+| `Hum` | `string?` | No | - |  |
 
 ## `tardis_tip_settings`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `style` | `string?` |  |  |
-| `view_range_min` | `number` | yes |  |
-| `view_range_max` | `number` | yes |  |
-| `TextOverrides` | `table?` |  |  |
+Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `style` | `string?` | No | `"white_on_grey"` |  |
+| `view_range_min` | `number` | No | `70` |  |
+| `view_range_max` | `number` | No | `100` |  |
+| `TextOverrides` | `table?` | No | - |  |
 
 ## `tardis_light_override`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `basebrightness` | `number?` |  |  |
-| `nopowerbrightness` | `number?` |  |  |
-| `transitionspeed` | `number` | yes |  |
-| `basebrightnessRGB` | `(Vector\|table)?` |  |  |
+Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 
-## `tardis_light`
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `basebrightness` | `number?` | No | `0.3` |  |
+| `nopowerbrightness` | `number?` | No | `0.05` |  |
+| `transitionspeed` | `number` | No | `1` |  |
+| `basebrightnessRGB` | `(Vector\|table)?` | No | - |  |
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `enabled` | `boolean?` |  |  |
-| `pos` | `Vector?` |  |  |
-| `color` | `Color?` |  |  |
-| `dynamicpos` | `Vector?` |  |  |
-| `dynamicbrightness` | `number?` |  |  |
-| `dynamicsize` | `number` | yes |  |
-| `NoLO` | [`tardis_light?`](#tardis_light) |  |  |
-| `NoExtra` | [`tardis_light?`](#tardis_light) |  |  |
-| `NoExtraNoLO` | [`tardis_light?`](#tardis_light) |  |  |
+## `tardis_interior_light`
+
+Extends [`tardis_interior_light_state`](#tardis_interior_light_state).
+
+Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `NoLO` | [`tardis_interior_light_state?`](#tardis_interior_light_state) | No | - |  |
+| `NoExtra` | [`tardis_interior_light_state?`](#tardis_interior_light_state) | No | - |  |
+| `NoExtraNoLO` | [`tardis_interior_light_state?`](#tardis_interior_light_state) | No | - |  |
+
+Inherited from [`tardis_interior_light_state`](#tardis_interior_light_state):
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `enabled` | `boolean?` | No | - |  |
+| `color` | `Color?` | No | - |  |
+| `pos` | `Vector?` | No | - |  |
+| `brightness` | `number?` | No | - |  |
+| `falloff` | `number?` | No | - |  |
+| `warn_color` | `Color?` | No | - |  |
+| `warn_pos` | `Vector?` | No | - |  |
+| `warn_brightness` | `number?` | No | - |  |
+| `warn_falloff` | `number?` | No | - |  |
+| `nopower` | `boolean?` | No | - |  |
+| `off_color` | `Color?` | No | - |  |
+| `off_pos` | `Vector?` | No | - |  |
+| `off_brightness` | `number?` | No | - |  |
+| `off_falloff` | `number?` | No | - |  |
+| `off_warn_color` | `Color?` | No | - |  |
+| `off_warn_pos` | `Vector?` | No | - |  |
+| `off_warn_brightness` | `number?` | No | - |  |
+| `off_warn_falloff` | `number?` | No | - |  |
+| `states` | `table?` | No | - |  |
 
 ## `tardis_sound_damage`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `Crash` | `string?` |  |  |
-| `BigCrash` | `string?` |  |  |
-| `Explosion` | `string?` |  |  |
-| `Death` | `string?` |  |  |
-| `Artron` | `string?` |  |  |
+Used in [`tardis_interior_sound_metadata`](#tardis_interior_sound_metadata).
 
-## `tardis_sound_teleport`
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `Crash` | `string?` | No | `"jeredek/tardis/damage_collision.wav"` |  |
+| `BigCrash` | `string?` | No | `"jeredek/tardis/damage_bigcollision.wav"` |  |
+| `Explosion` | `string?` | No | `"jeredek/tardis/damage_explode.wav"` |  |
+| `Death` | `string?` | No | `"jeredek/tardis/damage_death.wav"` |  |
+| `Artron` | `string?` | No | `"p00gie/tardis/force_artron.wav"` |  |
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `demat` | `string?` |  |  |
-| `demat_damaged` | `string?` |  |  |
-| `demat_fast` | `string?` |  |  |
-| `demat_hads` | `string?` |  |  |
-| `demat_fail` | `string?` |  |  |
-| `demat_fail_loop` | `string?` |  |  |
-| `demat_fail_loop_stop` | `string?` |  |  |
-| `mat` | `string?` |  |  |
-| `mat_damaged` | `string?` |  |  |
-| `mat_fail` | `string?` |  |  |
-| `mat_fast` | `string?` |  |  |
-| `mat_damaged_fast` | `string?` |  |  |
-| `fullflight` | `string?` |  |  |
-| `fullflight_damaged` | `string?` |  |  |
-| `interrupt` | `string?` |  |  |
+## `tardis_interior_sound_teleport`
+
+Used in [`tardis_interior_sound_metadata`](#tardis_interior_sound_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `demat` | `string?` | No | - |  |
+| `demat_damaged` | `string?` | No | - |  |
+| `demat_fast` | `string?` | No | - |  |
+| `demat_hads` | `string?` | No | - |  |
+| `demat_fail` | `string?` | No | - |  |
+| `demat_fail_loop` | `string?` | No | - |  |
+| `demat_fail_loop_stop` | `string?` | No | - |  |
+| `mat` | `string?` | No | - |  |
+| `mat_damaged` | `string?` | No | - |  |
+| `mat_fail` | `string?` | No | - |  |
+| `mat_fast` | `string?` | No | - |  |
+| `mat_damaged_fast` | `string?` | No | - |  |
+| `fullflight` | `string?` | No | - |  |
+| `fullflight_damaged` | `string?` | No | - |  |
+| `interrupt` | `string?` | No | - |  |
 
 ## `tardis_sound_power`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `On` | `string?` |  |  |
-| `Off` | `string?` |  |  |
+Used in [`tardis_interior_sound_metadata`](#tardis_interior_sound_metadata).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `On` | `string?` | No | `"drmatt/tardis/power_on.wav"` |  |
+| `Off` | `string?` | No | `"drmatt/tardis/power_off.wav"` |  |
+
+## `tardis_interior_light_state`
+
+Used in [`tardis_interior_light`](#tardis_interior_light).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `enabled` | `boolean?` | No | - |  |
+| `color` | `Color?` | No | - |  |
+| `pos` | `Vector?` | No | - |  |
+| `brightness` | `number?` | No | - |  |
+| `falloff` | `number?` | No | - |  |
+| `warn_color` | `Color?` | No | - |  |
+| `warn_pos` | `Vector?` | No | - |  |
+| `warn_brightness` | `number?` | No | - |  |
+| `warn_falloff` | `number?` | No | - |  |
+| `nopower` | `boolean?` | No | - |  |
+| `off_color` | `Color?` | No | - |  |
+| `off_pos` | `Vector?` | No | - |  |
+| `off_brightness` | `number?` | No | - |  |
+| `off_falloff` | `number?` | No | - |  |
+| `off_warn_color` | `Color?` | No | - |  |
+| `off_warn_pos` | `Vector?` | No | - |  |
+| `off_warn_brightness` | `number?` | No | - |  |
+| `off_warn_falloff` | `number?` | No | - |  |
+| `states` | `table?` | No | - |  |
 <!-- END GENERATED API REFERENCE -->

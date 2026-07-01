@@ -9,10 +9,10 @@ Reference for the options table passed to `ENT:AddScreen()`. Screen files live i
 
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `id` | `string?` |  |  |
-| `text` | `string?` |  |  |
-| `menu` | `boolean?` |  |  |
-| `order` | `number?` |  |  |
-| `popuponly` | `boolean?` |  |  |
-| `intonly` | `boolean?` |  |  |
+| `id` | `string?` | No |  |
+| `text` | `string?` | No |  |
+| `menu` | `boolean?` | No |  |
+| `order` | `number?` | No |  |
+| `popuponly` | `boolean?` | No |  |
+| `intonly` | `boolean?` | No |  |
 <!-- END GENERATED API REFERENCE -->

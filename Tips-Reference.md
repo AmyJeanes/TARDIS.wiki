@@ -9,39 +9,43 @@ Reference for the tip-style table used by the interior tip system. For how to pl
 
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `text` | `string?` |  |  |
-| `colors` | [`tardis_tip_colors`](#tardis_tip_colors) | yes |  |
-| `control` | `string?` |  |  |
-| `part` | `string?` |  |  |
-| `pos` | `Vector?` |  |  |
-| `font` | `string?` |  |  |
-| `padding` | `number?` |  |  |
-| `offset` | `number?` |  |  |
-| `fr_width` | `number?` |  |  |
-| `down` | `boolean?` |  |  |
-| `right` | `boolean?` |  |  |
-| `randtext` | `string?` |  |  |
-| `highlighted` | `boolean?` |  |  |
-| `view_range_min` | `number` | yes |  |
-| `view_range_max` | `number` | yes |  |
-| `style_id` | `string?` |  |  |
-| `style_name` | `string?` |  |  |
-| `SetHighlight` | `fun(self: tardis_tip, on: boolean)` | yes |  |
-| `GetHighlight` | `fun(self: tardis_tip) -> boolean` | yes |  |
+| `text` | `string?` | No |  |
+| `colors` | [`tardis_tip_colors`](#tardis_tip_colors) | Yes |  |
+| `control` | `string?` | No |  |
+| `part` | `string?` | No |  |
+| `pos` | `Vector?` | No |  |
+| `font` | `string?` | No |  |
+| `padding` | `number?` | No |  |
+| `offset` | `number?` | No |  |
+| `fr_width` | `number?` | No |  |
+| `down` | `boolean?` | No |  |
+| `right` | `boolean?` | No |  |
+| `randtext` | `string?` | No |  |
+| `highlighted` | `boolean?` | No |  |
+| `view_range_min` | `number` | Yes |  |
+| `view_range_max` | `number` | Yes |  |
+| `style_id` | `string?` | No |  |
+| `style_name` | `string?` | No |  |
+| `SetHighlight` | `fun(self: tardis_tip, on: boolean)` | Yes |  |
+| `GetHighlight` | `fun(self: tardis_tip) -> boolean` | Yes |  |
 
 ## `tardis_tip_colors`
 
+Used in [`tardis_tip`](#tardis_tip).
+
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `normal` | [`tardis_tip_colorset`](#tardis_tip_colorset) | yes |  |
-| `current` | [`tardis_tip_colorset`](#tardis_tip_colorset) | yes |  |
-| `highlighted` | [`tardis_tip_colorset?`](#tardis_tip_colorset) |  |  |
+| `normal` | [`tardis_tip_colorset`](#tardis_tip_colorset) | Yes |  |
+| `current` | [`tardis_tip_colorset`](#tardis_tip_colorset) | Yes |  |
+| `highlighted` | [`tardis_tip_colorset?`](#tardis_tip_colorset) | No |  |
 
 ## `tardis_tip_colorset`
 
+Used in [`tardis_tip_colors`](#tardis_tip_colors).
+
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `background` | `Color` | yes |  |
-| `frame` | `Color` | yes |  |
-| `text` | `Color` | yes |  |
+| `background` | `Color` | Yes |  |
+| `frame` | `Color` | Yes |  |
+| `text` | `Color` | Yes |  |
 <!-- END GENERATED API REFERENCE -->
