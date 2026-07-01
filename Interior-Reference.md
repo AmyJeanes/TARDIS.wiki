@@ -36,14 +36,14 @@ Used in [`tardis_metadata`](#tardis_metadata).
 |-|-|-|-|-|
 | `Model` | `string?` | No | `"models/drmatt/tardis/interior.mdl"` |  |
 | `ExitDistance` | `number?` | No | `600` |  |
-| `Size` | [`tardis_box`](#tardis_box) | No | [`{...}`](#tardis_box) |  |
+| `Size` | [`tardis_box`](#tardis_box) | No | `{}` |  |
 | `Portal` | [`tardis_interior_portal`](#tardis_interior_portal) | No | [`{...}`](#tardis_interior_portal) |  |
 | `Fallback` | [`tardis_interior_fallback`](#tardis_interior_fallback) | No | [`{...}`](#tardis_interior_fallback) |  |
 | `Sounds` | [`tardis_interior_sound_metadata`](#tardis_interior_sound_metadata) | No | [`{...}`](#tardis_interior_sound_metadata) |  |
 | `IdleSound` | `table?` | No | - |  |
-| `Tips` | `table` | No | `{...}` |  |
-| `CustomTips` | `table` | No | `{...}` |  |
-| `PartTips` | `table` | No | `{...}` |  |
+| `Tips` | `table` | No | `{}` |  |
+| `CustomTips` | `table` | No | `{}` |  |
+| `PartTips` | `table` | No | `{}` |  |
 | `TipSettings` | [`tardis_tip_settings`](#tardis_tip_settings) | No | [`{...}`](#tardis_tip_settings) |  |
 | `LightOverride` | [`tardis_light_override`](#tardis_light_override) | No | [`{...}`](#tardis_light_override) |  |
 | `Light` | [`tardis_interior_light?`](#tardis_interior_light) | No | - |  |
@@ -123,7 +123,7 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
 | `Damage` | [`tardis_sound_damage`](#tardis_sound_damage) | No | [`{...}`](#tardis_sound_damage) |  |
-| `Teleport` | [`tardis_interior_sound_teleport`](#tardis_interior_sound_teleport) | No | [`{...}`](#tardis_interior_sound_teleport) |  |
+| `Teleport` | [`tardis_interior_sound_teleport`](#tardis_interior_sound_teleport) | No | `{}` |  |
 | `Power` | [`tardis_sound_power`](#tardis_sound_power) | No | [`{...}`](#tardis_sound_power) |  |
 | `SequenceOK` | `string?` | No | `"drmatt/tardis/seq_ok.wav"` |  |
 | `SequenceFail` | `string?` | No | `"drmatt/tardis/seq_bad.wav"` |  |

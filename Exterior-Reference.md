@@ -13,7 +13,7 @@ Used in [`tardis_metadata`](Interior-Reference#tardis_metadata).
 |-|-|-|-|-|
 | `Model` | `string?` | No | `"models/drmatt/tardis/exterior/exterior.mdl"` |  |
 | `Mass` | `number?` | No | `5000` |  |
-| `ExcludedSkins` | `table?` | No | `{...}` |  |
+| `ExcludedSkins` | `table?` | No | `{}` |  |
 | `WinterSkins` | `table?` | No | - |  |
 | `DoorAnimationTime` | `number` | No | `0.5` |  |
 | `ScannerOffset` | `Vector` | No | `Vector(22, 0, 50)` |  |
@@ -25,7 +25,7 @@ Used in [`tardis_metadata`](Interior-Reference#tardis_metadata).
 | `Sounds` | [`tardis_exterior_sound_metadata`](#tardis_exterior_sound_metadata) | No | [`{...}`](#tardis_exterior_sound_metadata) |  |
 | `Chameleon` | [`tardis_chameleon`](#tardis_chameleon) | No | [`{...}`](#tardis_chameleon) |  |
 | `LockedDoor` | [`tardis_locked_door`](#tardis_locked_door) | No | [`{...}`](#tardis_locked_door) |  |
-| `Parts` | `table<string,(table\|false)>` | No | `{...}` |  |
+| `Parts` | `table<string,(table\|false)>` | No | [`{...}`](#parts-default) |  |
 | `Controls` | `table?` | No | - |  |
 | `Teleport` | [`tardis_teleport`](#tardis_teleport) | No | [`{...}`](#tardis_teleport) |  |
 | `TextureSets` | `table` | Yes | - |  |
@@ -36,6 +36,19 @@ Used in [`tardis_metadata`](Interior-Reference#tardis_metadata).
 | `Base` | `(boolean\|string)?` | No | - |  |
 | `Name` | `string?` | No | - |  |
 | `Category` | `string?` | No | - |  |
+
+#### `Parts` default
+
+```lua
+{
+    vortex = {
+        ang = Angle(0, 0, 0),
+        model = "models/doctorwho1200/toyota/2013timevortex.mdl",
+        pos = Vector(0, 0, 50),
+        scale = 10,
+    },
+}
+```
 
 ## `tardis_exterior_portal`
 
@@ -48,9 +61,18 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 | `width` | `number` | No | `44` |  |
 | `height` | `number` | No | `91` |  |
 | `model` | `string?` | No | `""` |  |
-| `model_offset` | `table` | No | `{...}` |  |
+| `model_offset` | `table` | No | [`{...}`](#model_offset-default) |  |
 | `thickness` | `number?` | No | - |  |
 | `inverted` | `boolean?` | No | - |  |
+
+#### `model_offset` default
+
+```lua
+{
+    ang = Angle(0, 0, 0),
+    pos = Vector(0, 0, 0),
+}
+```
 
 ## `tardis_exterior_fallback`
 
@@ -109,7 +131,7 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 | `FlightLoopBroken` | `string?` | No | `"p00gie/tardis/flight_loop_broken.wav"` |  |
 | `FlightLand` | `string?` | No | `"p00gie/tardis/base/tardis_landing.wav"` |  |
 | `FlightFall` | `string?` | No | `"p00gie/tardis/fall.wav"` |  |
-| `BrokenFlightTurn` | `table?` | No | `[...]` |  |
+| `BrokenFlightTurn` | `table?` | No | [`[...]`](#brokenflightturn-default) |  |
 | `BrokenFlightExplosion` | `string?` | No | `"p00gie/tardis/flight_turn_explosion.wav"` |  |
 | `BrokenFlightEnable` | `string?` | No | `"p00gie/tardis/flight_broken_start.wav"` |  |
 | `BrokenFlightDisable` | `string?` | No | `"p00gie/tardis/flight_broken_stop.wav"` |  |
@@ -117,6 +139,16 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 | `CloakOff` | `string?` | No | `"drmatt/tardis/phase_disable.wav"` |  |
 | `Chameleon` | `string?` | No | `"drmatt/tardis/chameleon_circuit.wav"` |  |
 | `Hum` | `table?` | No | - |  |
+
+#### `BrokenFlightTurn` default
+
+```lua
+{
+    "p00gie/tardis/flight_turn_1.wav",
+    "p00gie/tardis/flight_turn_2.wav",
+    "p00gie/tardis/flight_turn_3.wav",
+}
+```
 
 ## `tardis_chameleon`
 

@@ -7,15 +7,49 @@ Reference for the GUI-theme table - built with `TARDIS:NewGUITheme()` and regist
 
 ## `tardis_gui_theme`
 
-| Field | Type | Required | Description |
-|-|-|-|-|
-| `id` | `string` | Yes |  |
-| `name` | `string` | Yes |  |
-| `base_id` | `string?` | No |  |
-| `bgcolor` | `Color?` | No |  |
-| `folder` | `string?` | No |  |
-| `frames` | `table<string,string>?` | No |  |
-| `backgrounds` | `table<string,string>?` | No |  |
-| `text_icons_off` | `table<string,string>?` | No |  |
-| `text_icons_on` | `table<string,string>?` | No |  |
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `id` | `string` | Yes | - |  |
+| `name` | `string` | Yes | - |  |
+| `base_id` | `string?` | No | - |  |
+| `bgcolor` | `Color?` | No | `Color(1, 1, 1, 150)` |  |
+| `folder` | `string?` | No | - |  |
+| `frames` | `table<string,string>?` | No | [`{...}`](#frames-default) |  |
+| `backgrounds` | `table<string,string>?` | No | [`{...}`](#backgrounds-default) |  |
+| `text_icons_off` | `table<string,string>?` | No | [`{...}`](#text_icons_off-default) |  |
+| `text_icons_on` | `table<string,string>?` | No | [`{...}`](#text_icons_on-default) |  |
+
+#### `frames` default
+
+```lua
+{
+    default = "frame.png",
+    off = "frame_off.png",
+    on = "frame_on.png",
+}
+```
+
+#### `backgrounds` default
+
+```lua
+{
+    default = "background.png",
+}
+```
+
+#### `text_icons_off` default
+
+```lua
+{
+    default = "empty.png",
+}
+```
+
+#### `text_icons_on` default
+
+```lua
+{
+    default = "empty.png",
+}
+```
 <!-- END GENERATED API REFERENCE -->
