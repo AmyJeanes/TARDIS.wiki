@@ -13,7 +13,7 @@ Reference for the tip-style table used by the interior tip system. For how to pl
 | `colors` | [`tardis_tip_colors`](#tardis_tip_colors) | Yes |  |
 | `control` | `string?` | No |  |
 | `part` | `string?` | No |  |
-| `pos` | `Vector?` | No |  |
+| `pos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No |  |
 | `font` | `string?` | No |  |
 | `padding` | `number?` | No |  |
 | `offset` | `number?` | No |  |
@@ -45,7 +45,7 @@ Used in [`tardis_tip_colors`](#tardis_tip_colors).
 
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `background` | `Color` | Yes |  |
-| `frame` | `Color` | Yes |  |
-| `text` | `Color` | Yes |  |
+| `background` | [`Color`](https://wiki.facepunch.com/gmod/Color) | Yes |  |
+| `frame` | [`Color`](https://wiki.facepunch.com/gmod/Color) | Yes |  |
+| `text` | [`Color`](https://wiki.facepunch.com/gmod/Color) | Yes |  |
 <!-- END GENERATED API REFERENCE -->

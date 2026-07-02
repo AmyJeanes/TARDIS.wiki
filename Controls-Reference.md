@@ -10,8 +10,8 @@ Reference for the control definition table - built with `TARDIS:NewControl()` an
 | Field | Type | Required | Description |
 |-|-|-|-|
 | `id` | `string` | Yes |  |
-| `ext_func` | `(fun(self: gmod_tardis, ply: Player, part: `[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)`?, complete: fun(ent: gmod_tardis)) -> boolean?)?` | No |  |
-| `int_func` | `(fun(self: gmod_tardis_interior, ply: Player, part: `[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)`?, complete: fun(ent: gmod_tardis_interior)) -> boolean?)?` | No |  |
+| `ext_func` | `(fun(self: gmod_tardis, ply: `[`Player`](https://wiki.facepunch.com/gmod/Player)`, part: `[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)`?, complete: fun(ent: gmod_tardis)) -> boolean?)?` | No |  |
+| `int_func` | `(fun(self: gmod_tardis_interior, ply: `[`Player`](https://wiki.facepunch.com/gmod/Player)`, part: `[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)`?, complete: fun(ent: gmod_tardis_interior)) -> boolean?)?` | No |  |
 | `serveronly` | `boolean?` | No |  |
 | `clientonly` | `boolean?` | No |  |
 | `power_independent` | `boolean` | Yes |  |

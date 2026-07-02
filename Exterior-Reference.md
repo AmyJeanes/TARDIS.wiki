@@ -16,7 +16,7 @@ Used in [`tardis_metadata`](Interior-Reference#tardis_metadata).
 | `ExcludedSkins` | `integer[]?` | No | `{}` |  |
 | `WinterSkins` | `integer[]?` | No | - |  |
 | `DoorAnimationTime` | `number` | No | `0.5` |  |
-| `ScannerOffset` | `Vector` | No | `Vector(22, 0, 50)` |  |
+| `ScannerOffset` | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | No | `Vector(22, 0, 50)` |  |
 | `PhaseMaterial` | `string?` | No | `"models/drmatt/tardis/exterior/phase_noise.vmt"` |  |
 | `Portal` | [`tardis_exterior_portal`](#tardis_exterior_portal) | No | [`{...}`](#tardis_exterior_portal) |  |
 | `Fallback` | [`tardis_exterior_fallback`](#tardis_exterior_fallback) | No | [`{...}`](#tardis_exterior_fallback) |  |
@@ -56,8 +56,8 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
-| `pos` | `Vector` | No | `Vector(26, 0, 51.65)` |  |
-| `ang` | `Angle` | No | `Angle(0, 0, 0)` |  |
+| `pos` | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | No | `Vector(26, 0, 51.65)` |  |
+| `ang` | [`Angle`](https://wiki.facepunch.com/gmod/Angle) | No | `Angle(0, 0, 0)` |  |
 | `width` | `number` | No | `44` |  |
 | `height` | `number` | No | `91` |  |
 | `model` | `string?` | No | `""` |  |
@@ -71,8 +71,8 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
-| `pos` | `Vector` | No | `Vector(60, 0, 5)` |  |
-| `ang` | `Angle` | No | `Angle(0, 0, 0)` |  |
+| `pos` | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | No | `Vector(60, 0, 5)` |  |
+| `ang` | [`Angle`](https://wiki.facepunch.com/gmod/Angle) | No | `Angle(0, 0, 0)` |  |
 
 ## `tardis_exterior_light`
 
@@ -81,9 +81,9 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
 | `enabled` | `boolean?` | No | `true` |  |
-| `pos` | `Vector?` | No | `Vector(0, 0, 122)` |  |
-| `color` | `Color?` | No | `Color(255, 255, 255)` |  |
-| `dynamicpos` | `Vector?` | No | `Vector(0, 0, 130)` |  |
+| `pos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | `Vector(0, 0, 122)` |  |
+| `color` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | `Color(255, 255, 255)` |  |
+| `dynamicpos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | `Vector(0, 0, 130)` |  |
 | `dynamicbrightness` | `number?` | No | `2` |  |
 | `dynamicsize` | `number` | No | `300` |  |
 
@@ -95,11 +95,11 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 |-|-|-|-|-|
 | `brightness` | `number?` | No | `0.1` |  |
 | `farz` | `number?` | No | `750` |  |
-| `offset` | `Vector?` | No | `Vector(-21, 0, 51.1)` |  |
+| `offset` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | `Vector(-21, 0, 51.1)` |  |
 | `texture` | `string?` | No | `"effects/flashlight/square"` |  |
 | `baselightmix` | `number` | No | `0` |  |
-| `color` | `Color?` | No | - |  |
-| `warncolor` | `Color?` | No | - |  |
+| `color` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
+| `warncolor` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
 | `vertfov` | `number?` | No | - |  |
 | `horizfov` | `number?` | No | - |  |
 
@@ -191,8 +191,8 @@ Used in [`tardis_exterior_portal`](#tardis_exterior_portal).
 
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
-| `pos` | `Vector` | No | `Vector(0, 0, 0)` |  |
-| `ang` | `Angle` | No | `Angle(0, 0, 0)` |  |
+| `pos` | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | No | `Vector(0, 0, 0)` |  |
+| `ang` | [`Angle`](https://wiki.facepunch.com/gmod/Angle) | No | `Angle(0, 0, 0)` |  |
 
 ## `tardis_exterior_sound_teleport`
 

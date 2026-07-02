@@ -7,7 +7,7 @@ Reference for the `PART` table you register with `TARDIS:AddPart()`. Part files 
 
 ## `gmod_tardis_part`
 
-Extends `Entity`.
+Extends [`Entity`](https://wiki.facepunch.com/gmod/Entity).
 
 Used in [`tardis_part_original`](#tardis_part_original), [`tardis_control`](Controls-Reference#tardis_control), [`tardis_sequence_step`](Control-Sequences-Reference#tardis_sequence_step).
 
@@ -46,7 +46,7 @@ Used in [`tardis_part_original`](#tardis_part_original), [`tardis_control`](Cont
 | `SoundLoop` | `string?` | No |  |
 | `SoundLoopVolume` | `number?` | No |  |
 | `SoundStop` | `string?` | No |  |
-| `SoundPos` | `Vector?` | No |  |
+| `SoundPos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No |  |
 | `PowerOffSound` | `boolean?` | No |  |
 | `ClientThinkOverride` | `boolean?` | No |  |
 | `ClientDrawOverride` | `boolean?` | No |  |
@@ -67,18 +67,18 @@ Used in [`tardis_part_original`](#tardis_part_original), [`tardis_control`](Cont
 | `DrawThroughPortal` | `boolean?` | No |  |
 | `ShadowCollision` | `boolean?` | No |  |
 | `ShadowPending` | `boolean?` | No |  |
-| `ShadowLocalPos` | `Vector?` | No |  |
-| `ShadowLocalAng` | `Angle?` | No |  |
-| `LastShadowTarget` | `Vector?` | No |  |
+| `ShadowLocalPos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No |  |
+| `ShadowLocalAng` | [`Angle?`](https://wiki.facepunch.com/gmod/Angle) | No |  |
+| `LastShadowTarget` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No |  |
 | `exterior` | `gmod_tardis` | Yes |  |
 | `interior` | `gmod_tardis_interior` | Yes |  |
 | `parent` | `(gmod_tardis\|gmod_tardis_interior)` | Yes |  |
 | `o` | [`tardis_part_original`](#tardis_part_original) | Yes |  |
 | `Control` | `string` | Yes |  |
-| `pos` | `Vector` | Yes |  |
-| `ang` | `Angle` | Yes |  |
+| `pos` | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | Yes |  |
+| `ang` | [`Angle`](https://wiki.facepunch.com/gmod/Angle) | Yes |  |
 | `static` | `boolean?` | No |  |
-| `UseBasic` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, activator: Player))?` | No |  |
+| `UseBasic` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, activator: `[`Player`](https://wiki.facepunch.com/gmod/Player)`))?` | No |  |
 | `PreDraw` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`))?` | No |  |
 | `PostDraw` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`))?` | No |  |
 
@@ -133,5 +133,5 @@ Used in [`gmod_tardis_part`](#gmod_tardis_part).
 | `Initialize` | `fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`)` | Yes |  |
 | `Think` | `fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`)` | Yes |  |
 | `Draw` | `fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, flags: number?)` | Yes |  |
-| `Use` | `fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, activator: Entity, caller: Entity?, useType: number?, value: number?)` | Yes |  |
+| `Use` | `fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, activator: `[`Entity`](https://wiki.facepunch.com/gmod/Entity)`, caller: `[`Entity`](https://wiki.facepunch.com/gmod/Entity)`?, useType: number?, value: number?)` | Yes |  |
 <!-- END GENERATED API REFERENCE -->

@@ -12,7 +12,7 @@ Reference for the GUI-theme table - built with `TARDIS:NewGUITheme()` and regist
 | `id` | `string` | Yes | - |  |
 | `name` | `string` | Yes | - |  |
 | `base_id` | `string?` | No | - |  |
-| `bgcolor` | `Color?` | No | `Color(1, 1, 1, 150)` |  |
+| `bgcolor` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | `Color(1, 1, 1, 150)` |  |
 | `folder` | `string?` | No | - |  |
 | `frames` | `table<string,string>?` | No | [`{...}`](#frames-default) |  |
 | `backgrounds` | `table<string,string>?` | No | [`{...}`](#backgrounds-default) |  |

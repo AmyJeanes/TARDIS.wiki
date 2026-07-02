@@ -19,7 +19,7 @@ Used in [`tardis_sequence`](#tardis_sequence).
 | Field | Type | Required | Description |
 |-|-|-|-|
 | `Controls` | `string[]` | Yes |  |
-| `OnFinish` | `fun(int: gmod_tardis_interior, ply: Player, step: integer, part: `[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)`)` | Yes |  |
-| `OnFail` | `(fun(int: gmod_tardis_interior, ply: Player, step: integer, part: `[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)`))?` | No |  |
+| `OnFinish` | `fun(int: gmod_tardis_interior, ply: `[`Player`](https://wiki.facepunch.com/gmod/Player)`, step: integer, part: `[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)`)` | Yes |  |
+| `OnFail` | `(fun(int: gmod_tardis_interior, ply: `[`Player`](https://wiki.facepunch.com/gmod/Player)`, step: integer, part: `[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)`))?` | No |  |
 | `Condition` | `(fun(self: gmod_tardis_interior) -> boolean)?` | No |  |
 <!-- END GENERATED API REFERENCE -->
