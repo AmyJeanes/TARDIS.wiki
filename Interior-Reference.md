@@ -16,7 +16,7 @@ Reference for the interior definition table - the `T` you build with `TARDIS:New
 | `Name` | `string?` | No | - |  |
 | `Base` | `(boolean\|string)` | Yes | - |  |
 | `BaseMerged` | `boolean?` | No | - |  |
-| `Templates` | `table<string,`[`tardis_interior_template`](#tardis_interior_template)`>?` | No | - |  |
+| `Templates` | `table<string,(`[`tardis_interior_template`](#tardis_interior_template)`\|false)>?` | No | - |  |
 | `TemplatesMergeOrder` | `string[]?` | No | - |  |
 | `Timings` | [`tardis_timings`](#tardis_timings) | No | [`{...}`](#tardis_timings) |  |
 | `Versions` | [`tardis_versions?`](#tardis_versions) | No | - |  |
@@ -80,7 +80,7 @@ Used in [`tardis_metadata`](#tardis_metadata).
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
 | `override` | `boolean?` | No | - |  |
-| `condition` | `function` | Yes | - |  |
+| `condition` | `(function)?` | No | - |  |
 
 ## `tardis_timings`
 
@@ -100,8 +100,8 @@ Used in [`tardis_metadata`](#tardis_metadata).
 
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
-| `main` | `{ id: string }?` | No | - |  |
-| `other` | `{ id: string, name: string }[]?` | No | - |  |
+| `main` | [`tardis_version_entry?`](#tardis_version_entry) | No | - |  |
+| `other` | [`tardis_version_entry`](#tardis_version_entry)`[]?` | No | - |  |
 | `randomize` | `boolean?` | No | - |  |
 | `custom` | `table<string,table>?` | No | - |  |
 | `list_all` | `table?` | No | - |  |
@@ -387,6 +387,17 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 |-|-|-|-|-|
 | `pos` | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | Yes | - |  |
 | `ang` | [`Angle`](https://wiki.facepunch.com/gmod/Angle) | Yes | - |  |
+
+## `tardis_version_entry`
+
+Used in [`tardis_versions`](#tardis_versions).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `id` | `string` | Yes | - |  |
+| `name` | `string?` | No | - |  |
+| `classic_doors_id` | `string?` | No | - |  |
+| `double_doors_id` | `string?` | No | - |  |
 
 ## `tardis_sound_damage`
 
