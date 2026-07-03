@@ -18,6 +18,7 @@
 - [[Icon Packs Reference]]
 - [[GUI Themes Reference]]
 - [[Screens Reference]]
+- [[Hooks Reference]]
 <!-- END GENERATED API REFERENCE -->
 
 ### To clean up

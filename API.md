@@ -15,4 +15,5 @@ The pages below are a type reference for the tables used as part of authoring ex
 - [[Icon Packs Reference]]
 - [[GUI Themes Reference]]
 - [[Screens Reference]]
+- [[Hooks Reference]]
 <!-- END GENERATED API REFERENCE -->
