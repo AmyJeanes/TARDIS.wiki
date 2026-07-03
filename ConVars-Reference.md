@@ -9,17 +9,17 @@ _Write an intro for this page above the generated block._
 
 | ConVar | Default | Flags | Realm | Description |
 |-|-|-|-|-|
-| `tardis2_admin_security_bypass` | `false` | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Admins bypass security (1 enables, 0 disables) |
-| `tardis2_artron_energy` | `true` | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Whether artron energy is enabled |
-| `tardis2_artron_energy_charge_frequency` | `5` (2-10) | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - How often does the charging of artron energy happen without handbrake |
-| `tardis2_artron_energy_max` | `100` (25-400) | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Max amount of artron energy |
-| `tardis2_artron_energy_start` | `0.25` | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Initial amount of artron energy |
-| `tardis2_boost_speed` | `2.5` (1-8) | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Boost Speed |
-| `tardis2_damage` | `true` | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Damage enabled (1 enables, 0 disables) |
+| [`tardis2_admin_security_bypass`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/settings/sh_global_settings.lua) | `false` | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Admins bypass security (1 enables, 0 disables) |
+| [`tardis2_artron_energy`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/settings/sh_global_settings.lua) | `true` | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Whether artron energy is enabled |
+| [`tardis2_artron_energy_charge_frequency`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/settings/sh_global_settings.lua) | `5` (2-10) | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - How often does the charging of artron energy happen without handbrake |
+| [`tardis2_artron_energy_max`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/settings/sh_global_settings.lua) | `100` (25-400) | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Max amount of artron energy |
+| [`tardis2_artron_energy_start`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/settings/sh_global_settings.lua) | `0.25` | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Initial amount of artron energy |
+| [`tardis2_boost_speed`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/settings/sh_global_settings.lua) | `2.5` (1-8) | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Boost Speed |
+| [`tardis2_damage`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/settings/sh_global_settings.lua) | `true` | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Damage enabled (1 enables, 0 disables) |
 | [`tardis2_enteronmat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_matonents.lua#L2) | `1` (0-1) | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Move players inside when materialized on top of |
-| `tardis2_health_to_shields_ratio` | `0.2` (0.05-0.95) | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - the ratio of max health to max shields |
-| `tardis2_long_repair` | `true` | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Whether max repair time is 60 seconds instead of 15 |
-| `tardis2_maxhealth` | `3000` (1-30000) | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Maximum health |
+| [`tardis2_health_to_shields_ratio`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/settings/sh_global_settings.lua) | `0.2` (0.05-0.95) | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - the ratio of max health to max shields |
+| [`tardis2_long_repair`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/settings/sh_global_settings.lua) | `true` | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Whether max repair time is 60 seconds instead of 15 |
+| [`tardis2_maxhealth`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/settings/sh_global_settings.lua) | `3000` (1-30000) | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | TARDIS - Maximum health |
 | [`tardis2_selected_interior`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_metadata.lua#L3) | _(empty)_ | `FCVAR_REPLICATED` | Shared | TARDIS - selected interior to spawn when not using the spawnmenu |
 
 ## Console Commands
@@ -39,13 +39,13 @@ _Developer-facing debug convars and commands._
 
 | ConVar | Default | Flags | Realm | Description |
 |-|-|-|-|-|
-| `tardis2_debug` | `0` | `FCVAR_ARCHIVE` `FCVAR_REPLICATED` | Shared | TARDIS - debug enabled |
-| `tardis2_debug_chat` | `0` | `FCVAR_ARCHIVE` `FCVAR_REPLICATED` | Shared | TARDIS - print debug to chat as well |
+| [`tardis2_debug`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_debug.lua) | `0` | `FCVAR_ARCHIVE` `FCVAR_REPLICATED` | Shared | TARDIS - debug enabled |
+| [`tardis2_debug_chat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_debug.lua) | `0` | `FCVAR_ARCHIVE` `FCVAR_REPLICATED` | Shared | TARDIS - print debug to chat as well |
 | [`tardis2_debug_lamps`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/lighting/sh_debug_lamps.lua#L1) | `0` | `FCVAR_ARCHIVE` | Shared | TARDIS - enable debugging interior lamps |
 | [`tardis2_debug_projectedlight`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/cl_debug_projectedlight.lua#L3) | `0` | `FCVAR_ARCHIVE` | Client | Draw the exterior projected light details for debugging |
-| `tardis2_debug_textures` | `0` | `FCVAR_ARCHIVE` `FCVAR_REPLICATED` | Shared | TARDIS - print the texture list in TextureSet format |
-| `tardis2_debug_tips` | `0` | `FCVAR_ARCHIVE` `FCVAR_REPLICATED` | Shared | TARDIS - generate tip code when using the part |
-| `tardis2_debug_tips_show_all` | `0` | `FCVAR_ARCHIVE` `FCVAR_REPLICATED` | Shared | TARDIS - show all existing tips (not depending on their text) |
+| [`tardis2_debug_textures`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_debug.lua) | `0` | `FCVAR_ARCHIVE` `FCVAR_REPLICATED` | Shared | TARDIS - print the texture list in TextureSet format |
+| [`tardis2_debug_tips`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_debug.lua) | `0` | `FCVAR_ARCHIVE` `FCVAR_REPLICATED` | Shared | TARDIS - generate tip code when using the part |
+| [`tardis2_debug_tips_show_all`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_debug.lua) | `0` | `FCVAR_ARCHIVE` `FCVAR_REPLICATED` | Shared | TARDIS - show all existing tips (not depending on their text) |
 
 ### Debug commands
 
