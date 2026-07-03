@@ -54,8 +54,8 @@ Used in [`tardis_metadata`](#tardis_metadata).
 | `Parts` | `table<string,(table\|false)>` | Yes | - |  |
 | `Controls` | `table<string,string>?` | No | - |  |
 | `TextureSets` | `table<string,`[`tardis_texture_set`](#tardis_texture_set)`>` | Yes | - |  |
-| `CustomPortals` | `table<string,DoorCustomPortal>?` | No | - |  |
-| `FalseWorlds` | `table<string,wp.FalseWorld>?` | No | - |  |
+| `CustomPortals` | `table<string,`[`doors_custom_portal`](https://github.com/AmyJeanes/Doors/wiki/Portals-Reference#doors_custom_portal)`>?` | No | - |  |
+| `FalseWorlds` | `table<string,`[`worldportals_false_world`](https://github.com/AmyJeanes/world-portals/wiki/False-Worlds-Reference#worldportals_false_world)`>?` | No | - |  |
 | `FalseWorldWindows` | `table<string,`[`tardis_false_world_window`](#tardis_false_world_window)`>?` | No | - |  |
 | `ExitBox` | [`tardis_box?`](#tardis_box) | No | - |  |
 | `UI_Theme` | `string?` | No | - |  |
@@ -328,7 +328,7 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata), [`tardis_exteri
 
 ## `tardis_false_world_window`
 
-Extends `DoorPortalSide`.
+Extends [`doors_portal_side`](https://github.com/AmyJeanes/Doors/wiki/Portals-Reference#doors_portal_side).
 
 Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 
