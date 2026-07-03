@@ -16,4 +16,5 @@ The pages below are a type reference for the tables used as part of authoring ex
 - [[GUI Themes Reference]]
 - [[Screens Reference]]
 - [[Hooks Reference]]
+- [[ConVars Reference]]
 <!-- END GENERATED API REFERENCE -->

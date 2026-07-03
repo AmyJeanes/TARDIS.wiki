@@ -19,6 +19,7 @@
 - [[GUI Themes Reference]]
 - [[Screens Reference]]
 - [[Hooks Reference]]
+- [[ConVars Reference]]
 <!-- END GENERATED API REFERENCE -->
 
 ### To clean up
