@@ -9,5 +9,5 @@ _Write an intro for this page above the generated block._
 |-|-|
 | [`TARDIS:AddPart`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_parts.lua#L556)(`e`: _unknown_) | - |
 | [`TARDIS:Control`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_control.lua#L106)(`control_id`: `string`, `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `part`: [`gmod_tardis_part?`](Parts-Reference#gmod_tardis_part)) | - |
-| [`TARDIS:GetInteriorEnt`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_entities.lua#L70)(`ply`: [`Player?`](https://wiki.facepunch.com/gmod/Player)) -> `gmod_tardis_interior?` | - |
+| [`TARDIS:GetInteriorEnt`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_entities.lua#L70)(`ply`: [`Player?`](https://wiki.facepunch.com/gmod/Player)) -> [`gmod_tardis_interior?`](gmod_tardis_interior) | - |
 <!-- END GENERATED API REFERENCE -->
