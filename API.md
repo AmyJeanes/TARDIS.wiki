@@ -17,4 +17,6 @@ The pages below are a type reference for the tables used as part of authoring ex
 - [[Screens Reference]]
 - [[Hooks Reference]]
 - [[ConVars Reference]]
+- [[Settings Catalogue]]
+- [[Keybinds]]
 <!-- END GENERATED API REFERENCE -->

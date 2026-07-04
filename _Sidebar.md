@@ -20,6 +20,8 @@
 - [[Screens Reference]]
 - [[Hooks Reference]]
 - [[ConVars Reference]]
+- [[Settings Catalogue]]
+- [[Keybinds]]
 <!-- END GENERATED API REFERENCE -->
 
 ### To clean up
