@@ -18,6 +18,7 @@
 - [[Icon Packs Reference]]
 - [[GUI Themes Reference]]
 - [[Screens Reference]]
+- [[Functions Reference]]
 - [[Hooks Reference]]
 - [[ConVars Reference]]
 - [[Settings Catalogue]]

@@ -15,6 +15,7 @@ The pages below are a type reference for the tables used as part of authoring ex
 - [[Icon Packs Reference]]
 - [[GUI Themes Reference]]
 - [[Screens Reference]]
+- [[Functions Reference]]
 - [[Hooks Reference]]
 - [[ConVars Reference]]
 - [[Settings Catalogue]]
