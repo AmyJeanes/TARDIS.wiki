@@ -26,16 +26,6 @@ Roboto size 24
 Roboto size 20
 
 ## Functions
-#### ENT:AddScreen
-`ENT:AddScreen(string name, function callback)`
-
-This function is used to add a screen to the array of buttons presented to the user when they open the menu. The callback has 3 arguments: `entity self, panel frame, panel screen`. `self` is the exterior entity, `frame` is the frame which you should parent your derma items to, and `screen` is the entire screen panel.
-
-#### ENT:GetScreens
-`ENT:GetScreens()`
-
-Returns all screens that were registered with `ENT:AddScreen` as a table.
-
 #### ENT:ScreenActive
 `ENT:ScreenActive(string name)`
 
