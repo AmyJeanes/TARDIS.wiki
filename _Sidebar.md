@@ -19,6 +19,8 @@
 - [[GUI Themes Reference]]
 - [[Screens Reference]]
 - [[Functions Reference]]
+- [[gmod_tardis]]
+- [[gmod_tardis_interior]]
 - [[Hooks Reference]]
 - [[ConVars Reference]]
 - [[Settings Catalogue]]

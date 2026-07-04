@@ -16,6 +16,8 @@ The pages below are a type reference for the tables used as part of authoring ex
 - [[GUI Themes Reference]]
 - [[Screens Reference]]
 - [[Functions Reference]]
+- [[gmod_tardis]]
+- [[gmod_tardis_interior]]
 - [[Hooks Reference]]
 - [[ConVars Reference]]
 - [[Settings Catalogue]]

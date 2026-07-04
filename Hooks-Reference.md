@@ -17,7 +17,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`CanChangeDestination`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L238)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle`](https://wiki.facepunch.com/gmod/Angle)) | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`CanChangeExterior`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_chameleon.lua#L173)(`id`: `boolean`, `retry`: _unknown_) | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`CanChangePilot`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_flight.lua#L186)(`ply`: _unknown_) | Shared | `gmod_tardis` |
-| [`CanDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L100)(`force`: _unknown_, `false`) | Shared | `gmod_tardis` |
+| [`CanDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_hads.lua#L31)(`true`, `true`) | Shared | `gmod_tardis` |
 | [`CanEnableScreens`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_interior_screens.lua#L25)() | Shared | `gmod_tardis_interior` |
 | [`CanIncreaseArtron`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_artronenergy.lua#L201)() | Shared | `gmod_tardis` |
 | [`CanLock`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_lock.lua#L27)() | Shared | `gmod_tardis` |
@@ -58,21 +58,21 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`DematFailed`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L6)() | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`DematFailStopped`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L19)() | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`DematInterrupted`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_interrupt.lua#L75)() | Shared | `gmod_tardis` / `gmod_tardis_interior` |
-| [`DematStart`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L138)() | Shared | `gmod_tardis` / `gmod_tardis_interior` |
+| [`DematStart`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L143)() | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`Destination`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L290)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `enabled`: _unknown_) | Shared | `gmod_tardis` |
 | [`DestinationChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L249)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle`](https://wiki.facepunch.com/gmod/Angle)) | Shared | `gmod_tardis` / `gmod_tardis_interior` |
-| [`DestinationOverride`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L125)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle`](https://wiki.facepunch.com/gmod/Angle)) | Shared | `gmod_tardis` / `gmod_tardis_interior` |
+| [`DestinationOverride`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L130)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle)) | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`DoorLockToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_lock.lua#L21)(`locked`: _unknown_) | Shared | `gmod_tardis` |
 | [`ExteriorChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_chameleon.lua#L325)(`id`: `boolean`) | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`FailedPhyslockEnable`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_physlock.lua#L39)() | Shared | `gmod_tardis` |
-| [`FastDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L160)() | Shared | `gmod_tardis` |
+| [`FastDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L165)() | Shared | `gmod_tardis` |
 | [`FastRematToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_vortex.lua#L31)(`on`: _unknown_) | Shared | `gmod_tardis` |
 | [`FastReturnTriggered`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sv_tp_fastreturn.lua#L23)() | Server | `gmod_tardis` |
 | [`FlightControl`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_flight.lua#L252)() | Shared | `gmod_tardis` |
 | [`FlightInterrupted`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_flight.lua#L123)() | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`FlightToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_flight.lua#L142)(`on`: _unknown_) | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`FloatToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_float.lua#L72)(`on`: _unknown_) | Shared | `gmod_tardis` / `gmod_tardis_interior` |
-| [`ForceDematStart`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L139)() | Shared | `gmod_tardis` |
+| [`ForceDematStart`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L144)() | Shared | `gmod_tardis` |
 | [`HadsToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_hads.lua#L9)(`on`: _unknown_) | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`HADSTrigger`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_hads.lua#L48)() | Shared | `gmod_tardis` |
 | [`HandbrakeControlToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L20)(`on`: _unknown_) | Shared | `gmod_tardis_interior` |
@@ -87,7 +87,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`LockedUse`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/parts/door.lua#L73)(`a`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Shared | `gmod_tardis` |
 | [`MatFailed`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L52)() | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`MatFailStopped`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L66)() | Shared | `gmod_tardis` / `gmod_tardis_interior` |
-| [`MatStart`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L210)() | Shared | `gmod_tardis` |
+| [`MatStart`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L217)() | Shared | `gmod_tardis` |
 | [`MigrateData`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_redecorate.lua#L178)(`parent`: _unknown_, `saved_data`: _unknown_) | Shared | `gmod_tardis` |
 | [`NewVersion`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_version.lua#L13)(`newVersion`: `tardis_version`, `newVersionStr`: `string`, `oldVersion`: `tardis_version`, `oldVersionStr`: `string`) | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`OnHealthChange`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_health.lua#L87)(`new_health`: `number`, `old_health`: _unknown_) | Shared | `gmod_tardis` / `gmod_tardis_interior` |
@@ -107,10 +107,10 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`PostScannersToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L15)(`state`: `boolean`) | Shared | _Unknown (missing type info)_ |
 | [`PowerToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_power.lua#L42)(`on`: _unknown_) | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`PreDrawPart`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_parts.lua#L165)(`self`: _unknown_) | Shared | _Unknown (missing type info)_ |
-| [`PreMatStart`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L191)() | Shared | `gmod_tardis` / `gmod_tardis_interior` |
+| [`PreMatStart`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L198)() | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`PreMetadataInitialize`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/init.lua#L37)(`self.metadataID`: `string`) | Server | `gmod_tardis` |
 | [`PreScannerRender`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/cl_scanner.lua#L36)() | Client | `gmod_tardis_interior` |
-| [`PreTeleportPositionChange`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L165)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle`](https://wiki.facepunch.com/gmod/Angle), `phys_enable`: _unknown_) | Shared | `gmod_tardis` |
+| [`PreTeleportPositionChange`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L170)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle`](https://wiki.facepunch.com/gmod/Angle), `phys_enable`: _unknown_) | Shared | `gmod_tardis` |
 | [`RandomDestinationSet`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L264)(`randomLocation`: [`Vector`](https://wiki.facepunch.com/gmod/Vector)) | Shared | `gmod_tardis` |
 | [`RandomizeTips`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/cl_tips.lua#L206)() | Client | `gmod_tardis` / `gmod_tardis_interior` |
 | [`RedecorateToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_redecorate.lua#L48)(`on`: _unknown_) | Shared | `gmod_tardis` |
@@ -140,16 +140,16 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldEmitDoorSound`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_doors.lua#L331)() | Shared | _Unknown (missing type info)_ |
 | [`ShouldFailDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L129)(`false`) | Shared | `gmod_tardis` |
 | [`ShouldFailMat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L24)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle`](https://wiki.facepunch.com/gmod/Angle)) | Shared | `gmod_tardis` |
-| [`ShouldForceDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L98)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle`](https://wiki.facepunch.com/gmod/Angle)) | Shared | `gmod_tardis` / `gmod_tardis_interior` |
+| [`ShouldForceDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L103)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle)) | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`ShouldNotAllowFalling`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_falling.lua#L31)() | Shared | `gmod_tardis` |
 | [`ShouldNotDrawProjectedLight`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/cl_projectedlight.lua#L136)() | Client | `gmod_tardis` |
 | [`ShouldNotDrawScreen`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_screen_ui.lua#L856)(`self.id`: _unknown_) | Shared | _Unknown (missing type info)_ |
 | [`ShouldNotPlayLandingSound`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_falling.lua#L17)() | Shared | `gmod_tardis` |
 | [`ShouldNotPulseLight`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_exterior_light.lua#L56)() | Shared | `gmod_tardis` |
 | [`ShouldNotRenderPortal`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_portals.lua#L18)(`self`: `gmod_tardis_interior`, `portal`: _unknown_, `exit`: _unknown_, `origin`: _unknown_) | Shared | `gmod_tardis_interior` / `gmod_tardis` |
-| [`ShouldPlayDematSound`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L299)(`false`) | Shared | `gmod_tardis` |
+| [`ShouldPlayDematSound`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L306)(`false`) | Shared | `gmod_tardis` |
 | [`ShouldPlayLandingSound`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_falling.lua#L17)() | Shared | `gmod_tardis` |
-| [`ShouldPlayMatSound`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L377)(`false`) | Shared | `gmod_tardis` |
+| [`ShouldPlayMatSound`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L384)(`false`) | Shared | `gmod_tardis` |
 | [`ShouldPulseLight`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_exterior_light.lua#L55)() | Shared | `gmod_tardis` |
 | [`ShouldRegenShields`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_shields.lua#L68)() | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`ShouldStartFire`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_effects.lua#L95)() | Shared | `gmod_tardis` |
@@ -171,11 +171,11 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldVortexIgnoreZ`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/cl_alpha.lua#L62)() | Shared | `gmod_tardis` |
 | [`ShouldWarningBeEnabled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_warning.lua#L20)() | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`SpinChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_spin.lua#L34)(`self:GetSpinDir()`: _unknown_) | Shared | `gmod_tardis` |
-| [`StopDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L242)() | Shared | `gmod_tardis` |
-| [`StopMat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L252)() | Shared | `gmod_tardis` |
+| [`StopDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L249)() | Shared | `gmod_tardis` |
+| [`StopMat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L259)() | Shared | `gmod_tardis` |
 | [`TardisControlUsed`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_control.lua#L148)(`control_id`: `string`, `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `part`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)) | Shared | `gmod_tardis` / `gmod_tardis_interior` |
 | [`TeleportControlToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L25)(`on`: _unknown_) | Shared | `gmod_tardis_interior` |
-| [`TeleportPositionChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L170)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle`](https://wiki.facepunch.com/gmod/Angle), `phys_enable`: _unknown_) | Shared | `gmod_tardis` |
+| [`TeleportPositionChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L175)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle`](https://wiki.facepunch.com/gmod/Angle), `phys_enable`: _unknown_) | Shared | `gmod_tardis` |
 | [`ThirdPerson`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_thirdperson.lua#L58)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `enabled`: _unknown_) | Shared | `gmod_tardis` |
 | [`ToggleDoor`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_doors.lua#L42)(`true`) | Shared | `gmod_tardis` |
 | [`ToggleDoorReal`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_doors.lua#L37)(`doorstate`: `boolean`) | Shared | `gmod_tardis` |
