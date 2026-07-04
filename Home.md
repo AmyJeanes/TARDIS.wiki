@@ -12,7 +12,7 @@ Facepunch thread: **http://facepunch.com/showthread.php?t=1300340**
 
 Credits:
 ---
-Code by [Matt](https://steamcommunity.com/profiles/76561198009927934), [Win](https://steamcommunity.com/profiles/76561198094645232), [Artiom (ParAr020100)](https://steamcommunity.com/profiles/76561198140924428), [Briann](http://steamcommunity.com/profiles/76561198288286039) and [Artixc](https://steamcommunity.com/profiles/76561198170964461)
+Code by [Divided](https://steamcommunity.com/profiles/76561198009927934), [Win](https://steamcommunity.com/profiles/76561198094645232), [Artiom (ParAr020100)](https://steamcommunity.com/profiles/76561198140924428), [Briann](http://steamcommunity.com/profiles/76561198288286039) and [Artixc](https://steamcommunity.com/profiles/76561198170964461)
 
 Interior model by [MOLDA](https://steamcommunity.com/id/molda76), [Cem](https://steamcommunity.com/id/Cem111333), [Uriel](https://steamcommunity.com/id/UrielND4), [Artiom (ParAr020100)](https://steamcommunity.com/id/parar020100).
 
