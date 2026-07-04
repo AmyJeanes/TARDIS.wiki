@@ -123,16 +123,16 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ScreensToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_interior_screens.lua#L29)(`on`: _unknown_) | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`SecurityToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_security.lua#L16)(`on`: _unknown_) | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`SettingChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_settings.lua#L475)(`id`: _unknown_, `value`: _unknown_, `old_value`: _unknown_, `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
-| [`SetupMMenuButtons`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_screen_ui.lua#L690)(`screen`: `TardisScreen`, `frame`: _unknown_, `layout`: `HexagonalLayout`) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
+| [`SetupMMenuButtons`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_screen_ui.lua#L687)(`screen`: `TardisScreen`, `frame`: _unknown_, `layout`: `HexagonalLayout`) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`SetupVirtualConsole`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/screens/cl_screen_virtualconsole.lua#L66)(`screen`: _unknown_, `frame`: _unknown_, `layout`: `HexagonalLayout`) | Client | _Unknown (missing type info)_ |
 | [`ShieldsToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_shields.lua#L67)(`on`: _unknown_) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldAllowFalling`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_falling.lua#L31)() | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldDraw`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_parts.lua#L119)() | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
-| [`ShouldDrawBlackScreen`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_screen_ui.lua#L864)(`self.id`: _unknown_) | Shared | _Unknown (missing type info)_ |
+| [`ShouldDrawBlackScreen`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_screen_ui.lua#L861)(`self.id`: _unknown_) | Shared | _Unknown (missing type info)_ |
 | [`ShouldDrawLight`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/lighting/cl_render.lua#L40)(`nil`, `lt`: _unknown_) | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldDrawPart`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_parts.lua#L164)(`self`: _unknown_) | Shared | _Unknown (missing type info)_ |
 | [`ShouldDrawPhaseAnimation`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/cl_phase_animation.lua#L4)() | Client | _Unknown (missing type info)_ |
-| [`ShouldDrawProjectedLight`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/cl_projectedlight.lua#L135)() | Client | [`gmod_tardis`](gmod_tardis) |
+| [`ShouldDrawProjectedLight`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/cl_projectedlight.lua#L126)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldDrawScanner`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/cl_scanner.lua#L18)(`k`: _unknown_) | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldDrawScanners`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/cl_scanner.lua#L15)() | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldDrawShadow`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_cloak.lua#L98)() | Shared | [`gmod_tardis`](gmod_tardis) |
@@ -142,8 +142,8 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldFailMat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L24)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle`](https://wiki.facepunch.com/gmod/Angle)) | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldForceDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L104)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle)) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldNotAllowFalling`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_falling.lua#L31)() | Shared | [`gmod_tardis`](gmod_tardis) |
-| [`ShouldNotDrawProjectedLight`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/cl_projectedlight.lua#L136)() | Client | [`gmod_tardis`](gmod_tardis) |
-| [`ShouldNotDrawScreen`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_screen_ui.lua#L863)(`self.id`: _unknown_) | Shared | _Unknown (missing type info)_ |
+| [`ShouldNotDrawProjectedLight`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/cl_projectedlight.lua#L127)() | Client | [`gmod_tardis`](gmod_tardis) |
+| [`ShouldNotDrawScreen`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_screen_ui.lua#L860)(`self.id`: _unknown_) | Shared | _Unknown (missing type info)_ |
 | [`ShouldNotPlayLandingSound`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_falling.lua#L17)() | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldNotPulseLight`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_exterior_light.lua#L60)() | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldNotRenderPortal`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_portals.lua#L18)(`self`: [`gmod_tardis_interior`](gmod_tardis_interior), `portal`: _unknown_, `exit`: _unknown_, `origin`: _unknown_) | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) / [`gmod_tardis`](gmod_tardis) |

@@ -76,7 +76,7 @@ _Write an intro for this page above the generated block._
 | [`ENT:GetTeleportInterruptedTimeRemaining`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_interrupt.lua#L9)(`round`: _unknown_) -> `number` | - |
 | [`ENT:GetThirdPersonPos`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_thirdperson.lua#L25)(`ply`: _unknown_, `ang`: _unknown_) | - |
 | [`ENT:GetThirdPersonTrace`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_thirdperson.lua#L37)(`ply`: _unknown_, `ang`: _unknown_) | - |
-| [`ENT:GetTimer`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_timer.lua#L20)(`id`: _unknown_) -> `table` | - |
+| [`ENT:GetTimer`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_timer.lua#L16)(`id`: _unknown_) -> `table` | - |
 | [`ENT:GetTracking`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_tracking.lua#L48)() | - |
 | [`ENT:GetTrackRotation`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_tracking.lua#L188)() | - |
 | [`ENT:GetWarning`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_warning.lua#L2)() | - |

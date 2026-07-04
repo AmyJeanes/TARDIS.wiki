@@ -37,7 +37,7 @@ _Write an intro for this page above the generated block._
 | [`ENT:GetSequencesEnabled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_controlsequences.lua#L46)() | - |
 | [`ENT:GetSphere`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_sphere.lua#L4)() -> `(unknown,unknown)` | - |
 | [`ENT:GetTeleportControlEnabled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L12)() | - |
-| [`ENT:GetTimer`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_timer.lua#L20)(`id`: _unknown_) -> `table` | - |
+| [`ENT:GetTimer`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_timer.lua#L16)(`id`: _unknown_) -> `table` | - |
 | [`ENT:IsAprilFoolsEvent`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_events.lua#L4)() | - |
 | [`ENT:IsChristmasEvent`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_events.lua#L14)() | - |
 | [`ENT:IsHalloweenEvent`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_events.lua#L9)() | - |
