@@ -7,6 +7,6 @@ _Write an intro for this page above the generated block._
 
 | Function | Description |
 |-|-|
-| [`gmod_tardis_interior:GetPart`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_parts.lua#L19)(`id`: `string`) | - |
-| [`gmod_tardis_interior:TogglePower`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_power.lua#L16)() | - |
+| [`ENT:GetPart`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_parts.lua#L19)(`id`: `string`) | - |
+| [`ENT:TogglePower`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_power.lua#L16)() | - |
 <!-- END GENERATED API REFERENCE -->
