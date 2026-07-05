@@ -24,6 +24,7 @@ Reference for the interior definition table - the `T` you build with `TARDIS:New
 | `CustomHooks` | `table<string,`[`tardis_custom_hook`](#tardis_custom_hook)`>?` | No | - |  |
 | `CustomControls` | `table<string,`[`tardis_custom_control`](#tardis_custom_control)`>?` | No | - |  |
 | `CustomSettings` | `table<string,`[`tardis_custom_setting`](#tardis_custom_setting)`>?` | No | - |  |
+| `CustomMessages` | `table<string,function>?` | No | - |  |
 | `SyncExteriorBodygroupToDoors` | `boolean?` | No | `true` |  |
 | `EnableClassicDoors` | `boolean?` | No | - |  |
 | `Hidden` | `boolean?` | No | - |  |
