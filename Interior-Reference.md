@@ -41,7 +41,7 @@ Used in [`tardis_metadata`](#tardis_metadata).
 | `Fallback` | [`tardis_interior_fallback`](#tardis_interior_fallback) | No | [`{...}`](#tardis_interior_fallback) |  |
 | `Sounds` | [`tardis_interior_sound_metadata`](#tardis_interior_sound_metadata) | No | [`{...}`](#tardis_interior_sound_metadata) |  |
 | `IdleSound` | [`tardis_sound_entry`](#tardis_sound_entry)`[]?` | No | - |  |
-| `Tips` | `table[]?` | No | `{}` |  |
+| `Tips` | `table[]` | No | `{}` |  |
 | `CustomTips` | [`tardis_custom_tip`](#tardis_custom_tip)`[]?` | No | `{}` |  |
 | `PartTips` | `table<string,`[`tardis_part_tip`](#tardis_part_tip)`>?` | No | `{}` |  |
 | `TipSettings` | [`tardis_tip_settings`](#tardis_tip_settings) | No | [`{...}`](#tardis_tip_settings) |  |

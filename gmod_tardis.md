@@ -9,40 +9,40 @@ _Write an intro for this page above the generated block._
 |-|-|
 | [`ENT:AddArtron`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_artronenergy.lua#L55)(`value`: `number`) | - |
 | [`ENT:AddHealth`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_health.lua#L67)(`value`: `number`) | - |
-| [`ENT:AddHook`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/shared.lua#L37)(`name`: `string`, `id`: `string`, `func`: `fun(self: ``gmod_tardis``, ...)`) | Hook system for modules |
+| [`ENT:AddHook`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/shared.lua#L38)(`name`: `string`, `id`: `string`, `func`: `fun(self: ``gmod_tardis``, ...)`) | Hook system for modules |
 | [`ENT:AddShieldsLevel`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_shields.lua#L54)(`value`: `number`, `force`: `boolean?`) | - |
 | [`ENT:AddWireInput`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/libraries/sv_wiremod.lua#L14)(`name`: `string`, `desc`: `string?`, `type`: `string?`) | - |
 | [`ENT:AddWireOutput`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/libraries/sv_wiremod.lua#L28)(`name`: `string`, `desc`: `string?`, `type`: `string?`) | - |
 | [`ENT:ApplyTextureSet`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_textures.lua#L3)(`set_id`: `string`) | - |
-| [`ENT:AutoDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L98)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle), `callback`: `(fun(success: boolean))?`) | - |
-| [`ENT:CallClientCommonHook`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/shared.lua#L168)(`name`: `string`, `...`) | - |
-| [`ENT:CallClientHook`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/shared.lua#L163)(`name`: `string`, `...`) | - |
-| [`ENT:CallCommonHook`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/shared.lua#L67)(`name`: `string`, `...`) | - |
-| [`ENT:CallHook`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/shared.lua#L85)(`name`: `string`, `...`) | - |
+| [`ENT:AutoDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L104)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle), `callback`: `(fun(success: boolean))?`) | - |
+| [`ENT:CallClientCommonHook`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/shared.lua#L170)(`name`: `string`, `...`) | - |
+| [`ENT:CallClientHook`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/shared.lua#L165)(`name`: `string`, `...`) | - |
+| [`ENT:CallCommonHook`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/shared.lua#L69)(`name`: `string`, `...`) | - |
+| [`ENT:CallHook`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/shared.lua#L87)(`name`: `string`, `...`) | - |
 | [`ENT:CancelTimer`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_timer.lua#L15)(`id`: `string`) | - |
-| [`ENT:ChangeExterior`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_chameleon.lua#L168)(`id`: `(string\|false)?`, `animate`: `boolean`, `ply`: [`Player?`](https://wiki.facepunch.com/gmod/Player), `retry`: `boolean?`) | - |
-| [`ENT:ChangeHealth`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_health.lua#L86)(`new_health`: `number`) | - |
+| [`ENT:ChangeExterior`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_chameleon.lua#L169)(`id`: `(string\|false)?`, `animate`: `boolean`, `ply`: [`Player?`](https://wiki.facepunch.com/gmod/Player), `retry`: `boolean?`) | - |
+| [`ENT:ChangeHealth`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_health.lua#L87)(`new_health`: `number`) | - |
 | [`ENT:ChangeTexture`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_textures.lua#L28)(`part_id`: `string`, `value`: `(string\|number)`, `material`: `string?`, `prefix`: `string?`) | Usage examples:         self:ChangeTexture(id, <submaterial_no>, <material>)         self:ChangeTexture(id, <material>)         self:ChangeTexture(id, <skin_no>) |
 | [`ENT:CheckSecurity`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_security.lua#L11)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) -> `boolean` | - |
 | [`ENT:CloseDoor`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_doors.lua#L75)(`callback`: `(fun(state: boolean))?`) -> `boolean` | - |
 | [`ENT:CycleSpinDir`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_spin.lua#L62)() | - |
-| [`ENT:Demat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L101)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle), `callback`: `(fun(success: boolean))?`, `force`: `boolean?`) | - |
+| [`ENT:Demat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L105)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle), `callback`: `(fun(success: boolean))?`, `force`: `boolean?`) | - |
 | [`ENT:DoorMoving`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_doors.lua#L317)() -> `boolean` | - |
 | [`ENT:DoorOpen`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_doors.lua#L307)(`real`: `boolean?`) -> `boolean` | - |
 | [`ENT:DoorOpen`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_doors.lua#L90)(`real`: `boolean?`) | - |
 | [`ENT:Explode`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_effects.lua#L6)(`magnitude`: `number?`) | - |
 | [`ENT:ExteriorSparks`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_effects.lua#L195)(`power`: `number`) | - |
-| [`ENT:FastDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L158)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle), `callback`: `(fun(success: boolean))?`) | - |
+| [`ENT:FastDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L162)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle), `callback`: `(fun(success: boolean))?`) | - |
 | [`ENT:FastReturn`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sv_tp_fastreturn.lua#L5)(`callback`: `(fun(success: boolean))?`) | - |
 | [`ENT:FlashLight`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_exterior_light.lua#L11)(`time`: `number`) | - |
 | [`ENT:ForceDematState`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L54)() | - |
 | [`ENT:GetAlpha`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/cl_alpha.lua#L7)() -> `number` | - |
 | [`ENT:GetArtron`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_artronenergy.lua#L377)() | - |
 | [`ENT:GetCloak`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_cloak.lua#L30)() | - |
-| [`ENT:GetData`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/libraries/sh_data.lua#L77)(`key`: `string`, `default`: `T?`) -> `T` | - |
-| [`ENT:GetDestination`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L666)() | - |
-| [`ENT:GetDestinationAng`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L680)(`auto`: `boolean?`) -> [`Angle?`](https://wiki.facepunch.com/gmod/Angle) | - |
-| [`ENT:GetDestinationPos`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L673)(`auto`: `boolean?`) -> [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | - |
+| [`ENT:GetData`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/libraries/sh_data.lua#L78)(`key`: `string`, `default`: `T?`) -> `T` | - |
+| [`ENT:GetDestination`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L672)() | - |
+| [`ENT:GetDestinationAng`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L686)(`auto`: `boolean?`) -> [`Angle?`](https://wiki.facepunch.com/gmod/Angle) | - |
+| [`ENT:GetDestinationPos`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L679)(`auto`: `boolean?`) -> [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | - |
 | [`ENT:GetEvent`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_events.lua#L20)() -> `integer?` | - |
 | [`ENT:GetFastRemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_vortex.lua#L4)() | - |
 | [`ENT:GetFlashLight`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_exterior_light.lua#L4)() | - |
@@ -57,12 +57,12 @@ _Write an intro for this page above the generated block._
 | [`ENT:GetParts`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_parts.lua#L20)() -> `table<string,`[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)`>` | - |
 | [`ENT:GetPhyslock`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_physlock.lua#L17)() | - |
 | [`ENT:GetPower`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_power.lua#L24)() | - |
-| [`ENT:GetRandomLocation`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L942)(`grounded`: `boolean`) -> [`Vector`](https://wiki.facepunch.com/gmod/Vector) | - |
+| [`ENT:GetRandomLocation`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L956)(`grounded`: `boolean`) -> [`Vector`](https://wiki.facepunch.com/gmod/Vector) | - |
 | [`ENT:GetRepairing`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_repair.lua#L7)() | - |
 | [`ENT:GetRepairPrimed`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_repair.lua#L2)() | - |
 | [`ENT:GetRepairTime`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_repair.lua#L12)() -> `number` | - |
 | [`ENT:GetSecurity`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_security.lua#L4)() | - |
-| [`ENT:GetSequenceProgress`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L589)() -> `number` | returns the progress of the current sequence on a scale from 0 to 1 |
+| [`ENT:GetSequenceProgress`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L596)() -> `number` | returns the progress of the current sequence on a scale from 0 to 1 |
 | [`ENT:GetShields`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_shields.lua#L27)() -> `(false\|number)` | - |
 | [`ENT:GetShieldsLevel`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_shields.lua#L9)() -> `number` | - |
 | [`ENT:GetShieldsMax`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_shields.lua#L2)() -> `integer` | - |
@@ -71,7 +71,7 @@ _Write an intro for this page above the generated block._
 | [`ENT:GetSpin`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_spin.lua#L4)() | - |
 | [`ENT:GetSpinDir`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_spin.lua#L11)(`ignore_enabled`: `boolean?`) -> `integer` | - |
 | [`ENT:GetSpinDirText`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_spin.lua#L17)(`ignore_enabled`: `boolean?`) | - |
-| [`ENT:GetState`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_state.lua#L76)() -> `string?` | - |
+| [`ENT:GetState`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_state.lua#L77)() -> `string?` | - |
 | [`ENT:GetTeleportInterrupted`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_interrupt.lua#L4)() | - |
 | [`ENT:GetTeleportInterruptedTimeRemaining`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_interrupt.lua#L10)(`round`: `boolean`) -> `number` | - |
 | [`ENT:GetThirdPersonPos`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_thirdperson.lua#L28)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `ang`: [`Angle`](https://wiki.facepunch.com/gmod/Angle)) -> [`Vector`](https://wiki.facepunch.com/gmod/Vector), [`Angle`](https://wiki.facepunch.com/gmod/Angle) | - |
@@ -88,32 +88,32 @@ _Write an intro for this page above the generated block._
 | [`ENT:IsAlive`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_health.lua#L25)() -> `boolean` | - |
 | [`ENT:IsAprilFoolsEvent`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_events.lua#L4)() | - |
 | [`ENT:IsBroken`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_health.lua#L35)() -> `boolean` | - |
-| [`ENT:IsChameleonActive`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_chameleon.lua#L418)() -> `boolean` | - |
+| [`ENT:IsChameleonActive`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_chameleon.lua#L420)() -> `boolean` | - |
 | [`ENT:IsChristmasEvent`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_events.lua#L14)() | - |
 | [`ENT:IsDamaged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_health.lua#L30)() -> `boolean` | - |
 | [`ENT:IsDead`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_health.lua#L45)() -> `boolean` | - |
 | [`ENT:IsHalloweenEvent`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_events.lua#L9)() | - |
-| [`ENT:IsInVortex`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L468)() | - |
+| [`ENT:IsInVortex`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L475)() | - |
 | [`ENT:IsLowHealth`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_health.lua#L40)() -> `boolean` | - |
-| [`ENT:IsTeleporting`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L463)() | - |
-| [`ENT:IsTravelling`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_state.lua#L132)() -> `boolean?` | - |
+| [`ENT:IsTeleporting`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L470)() | - |
+| [`ENT:IsTravelling`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_state.lua#L133)() -> `boolean?` | - |
 | [`ENT:IsVortexEnabled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_vortex.lua#L19)(`pilot`: [`Player?`](https://wiki.facepunch.com/gmod/Player)) -> `boolean` | - |
-| [`ENT:LoadFolder`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/shared.lua#L129)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
+| [`ENT:LoadFolder`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/shared.lua#L131)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
 | [`ENT:Locked`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_lock.lua#L4)() -> `boolean` | - |
 | [`ENT:Locking`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_lock.lua#L9)() -> `boolean` | - |
-| [`ENT:Mat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L188)(`callback`: `(fun(success: boolean))?`) | - |
+| [`ENT:Mat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L195)(`callback`: `(fun(success: boolean))?`) | - |
 | [`ENT:NotifyEvent`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_events.lua#L27)(`force`: `boolean?`, `all`: `boolean?`) | - |
 | [`ENT:OnMessage`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/libraries/sh_message.lua#L39)(`name`: `string`, `func`: `fun(self: ``gmod_tardis``, data: any, ply: `[`Player`](https://wiki.facepunch.com/gmod/Player)`)`) | - |
 | [`ENT:OpenDoor`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_doors.lua#L64)(`callback`: `(fun(state: boolean))?`) -> `boolean` | - |
 | [`ENT:PlayerThirdPerson`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_thirdperson.lua#L60)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `enabled`: `boolean`, `careful`: `boolean?`) | - |
 | [`ENT:PlayMusic`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_music.lua#L6)(`url`: _unknown_, `ply`: [`Player?`](https://wiki.facepunch.com/gmod/Player)) -> `boolean?` | - |
-| [`ENT:PlayMusic`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_music.lua#L69)(`url`: _unknown_, `resolved`: `boolean?`) | - |
-| [`ENT:RemoveHook`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/shared.lua#L47)(`name`: `string`, `id`: `string`) | - |
+| [`ENT:PlayMusic`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_music.lua#L70)(`url`: _unknown_, `resolved`: `boolean?`) | - |
+| [`ENT:RemoveHook`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/shared.lua#L48)(`name`: `string`, `id`: `string`) | - |
 | [`ENT:SelectDestination`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L283)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `enabled`: `boolean`) -> `boolean` | - |
 | [`ENT:SendMessage`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/libraries/sh_message.lua#L11)(`name`: `string`, `data`: `any`, `ply`: [`Player?`](https://wiki.facepunch.com/gmod/Player)) | - |
 | [`ENT:SetArtron`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_artronenergy.lua#L44)(`value`: `number`) | - |
 | [`ENT:SetCloak`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_cloak.lua#L37)(`on`: `boolean`) -> `boolean` | - |
-| [`ENT:SetData`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/libraries/sh_data.lua#L56)(`key`: `string`, `value`: `T`, `network`: `boolean?`) -> `T` | - |
+| [`ENT:SetData`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/libraries/sh_data.lua#L57)(`key`: `string`, `value`: `T`, `network`: `boolean?`) -> `T` | - |
 | [`ENT:SetDestination`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L240)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle)) -> `boolean` | - |
 | [`ENT:SetDestinationAng`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L264)(`ang`: [`Angle`](https://wiki.facepunch.com/gmod/Angle)) -> `boolean` | - |
 | [`ENT:SetDestinationPos`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L258)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector)) -> `boolean` | - |
@@ -124,7 +124,7 @@ _Write an intro for this page above the generated block._
 | [`ENT:SetFloat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_float.lua#L70)(`on`: `boolean`) -> `boolean?` | - |
 | [`ENT:SetHADS`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_hads.lua#L11)(`on`: `boolean`) -> `boolean` | - |
 | [`ENT:SetHandbrake`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_handbrake.lua#L21)(`on`: `boolean`) -> `boolean` | - |
-| [`ENT:SetLocked`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_lock.lua#L37)(`locked`: `boolean`, `callback`: `(fun(state: boolean))?`, `silent`: `boolean?`, `force`: `boolean?`) -> `boolean` | - |
+| [`ENT:SetLocked`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_lock.lua#L40)(`locked`: `boolean`, `callback`: `(fun(state: boolean))?`, `silent`: `boolean?`, `force`: `boolean?`) -> `boolean` | - |
 | [`ENT:SetOutsideView`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_outside.lua#L7)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `enabled`: `boolean`) -> `boolean` | - |
 | [`ENT:SetPartInvisible`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_parts.lua#L43)(`id`: `string`, `invisible`: `boolean?`, `nofade`: `boolean?`) | - |
 | [`ENT:SetPhyslock`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_physlock.lua#L37)(`on`: `boolean`) -> `boolean` | - |
