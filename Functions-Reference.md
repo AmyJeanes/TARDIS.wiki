@@ -12,7 +12,7 @@ _Write an intro for this page above the generated block._
 | [`TARDIS:AddControlSequence`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_csequences.lua#L23)(`cseq`: [`tardis_sequence`](Control-Sequences-Reference#tardis_sequence)) | - |
 | [`TARDIS:AddCustomMusic`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/screens/cl_screen_music.lua#L52)(`name`: `string`, `url`: `string`) | - |
 | [`TARDIS:AddCustomVersion`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/metadata/sh_versions.lua#L145)(`main_id`: `string`, `version_id`: `string`, `version`: `table`) | - |
-| [`TARDIS:AddExterior`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/metadata/sh_exteriors.lua#L33)(`exterior`: `table`) | - |
+| [`TARDIS:AddExterior`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/metadata/sh_exteriors.lua#L33)(`exterior`: [`tardis_exterior_metadata`](Exterior-Reference#tardis_exterior_metadata)) | - |
 | [`TARDIS:AddGUITheme`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_visgui_themes.lua#L26)(`theme`: [`tardis_gui_theme`](GUI-Themes-Reference#tardis_gui_theme)) | - |
 | [`TARDIS:AddIconPack`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/sh_icons.lua#L156)(`iconpack`: [`tardis_icon_pack`](Icon-Packs-Reference#tardis_icon_pack)) | - |
 | [`TARDIS:AddInterior`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_metadata.lua#L611)(`interior`: [`tardis_metadata`](Interior-Reference#tardis_metadata)) | - |
