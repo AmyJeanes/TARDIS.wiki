@@ -122,7 +122,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ScannerToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L42)(`k`: _unknown_, `on`: `boolean`) | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ScreensToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/sh_interior_screens.lua#L30)(`on`: `boolean`) | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`SecurityToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_security.lua#L19)(`on`: `boolean`) | Shared | [`gmod_tardis`](gmod_tardis) |
-| [`SettingChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_settings.lua#L494)(`id`: `string`, `value`: _unknown_, `old_value`: _unknown_, `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
+| [`SettingChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_settings.lua#L495)(`id`: `string`, `value`: _unknown_, `old_value`: _unknown_, `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`SetupMMenuButtons`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_screen_ui.lua#L704)(`screen`: `TardisScreen`, `frame`: [`Panel`](https://wiki.facepunch.com/gmod/Panel), `layout`: `HexagonalLayout`) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`SetupVirtualConsole`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/screens/cl_screen_virtualconsole.lua#L66)(`screen`: _unknown_, `frame`: _unknown_, `layout`: `HexagonalLayout`) | Client | _Unknown (missing type info)_ |
 | [`ShieldsToggled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_shields.lua#L74)(`on`: `boolean`) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
@@ -190,7 +190,7 @@ Listen with `hook.Add(name, id, func)`.
 |-|-|
 | [`CanTool`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_helper.lua#L84)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `pp_trace`: _unknown_, `""`) | Shared |
 | [`TARDIS_LanguageChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/sh_localization.lua#L216)(`langCode`: _unknown_, `oldLangCode`: _unknown_) | Shared |
-| [`TARDIS_MetadataLoaded`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_metadata.lua#L445)() | Shared |
-| [`TARDIS_PostMetadataLoaded`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_metadata.lua#L446)() | Shared |
-| [`TARDIS_SettingChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_settings.lua#L491)(`id`: `string`, `value`: _unknown_, `old_value`: _unknown_, `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Shared |
+| [`TARDIS_MetadataLoaded`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_metadata.lua#L451)() | Shared |
+| [`TARDIS_PostMetadataLoaded`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_metadata.lua#L452)() | Shared |
+| [`TARDIS_SettingChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_settings.lua#L492)(`id`: `string`, `value`: _unknown_, `old_value`: _unknown_, `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Shared |
 <!-- END GENERATED API REFERENCE -->

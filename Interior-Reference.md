@@ -81,6 +81,12 @@ Used in [`tardis_metadata`](#tardis_metadata).
 |-|-|-|-|-|
 | `override` | `boolean?` | No | - |  |
 | `condition` | `(function)?` | No | - |  |
+| `ignore_missing` | `boolean?` | No | - |  |
+| `fail_msg` | `string?` | No | - |  |
+| `fail` | `(function)?` | No | - |  |
+| `realID` | `string?` | No | - |  |
+| `parts_rotation` | [`Angle?`](https://wiki.facepunch.com/gmod/Angle) | No | - |  |
+| `parts_offset` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | - |  |
 
 ## `tardis_timings`
 
