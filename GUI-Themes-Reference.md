@@ -14,10 +14,10 @@ Reference for the GUI-theme table - built with `TARDIS:NewGUITheme()` and regist
 | `base_id` | `string?` | No | - |  |
 | `bgcolor` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | `Color(1, 1, 1, 150)` |  |
 | `folder` | `string?` | No | - |  |
-| `frames` | `table<string,string>?` | No | [`{...}`](#frames-default) |  |
-| `backgrounds` | `table<string,string>?` | No | [`{...}`](#backgrounds-default) |  |
-| `text_icons_off` | `table<string,string>?` | No | [`{...}`](#text_icons_off-default) |  |
-| `text_icons_on` | `table<string,string>?` | No | [`{...}`](#text_icons_on-default) |  |
+| `frames` | `table<string,string?>?` | No | [`{...}`](#frames-default) |  |
+| `backgrounds` | `table<string,string?>?` | No | [`{...}`](#backgrounds-default) |  |
+| `text_icons_off` | `table<string,string?>?` | No | [`{...}`](#text_icons_off-default) |  |
+| `text_icons_on` | `table<string,string?>?` | No | [`{...}`](#text_icons_on-default) |  |
 
 #### `frames` default
 

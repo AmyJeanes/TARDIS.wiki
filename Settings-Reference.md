@@ -10,7 +10,7 @@ Reference for the setting table you register with `TARDIS:AddSetting()`. For an 
 | Field | Type | Required | Description |
 |-|-|-|-|
 | `id` | `string` | Yes |  |
-| `name` | `string` | Yes |  |
+| `name` | `string?` | No |  |
 | `type` | `string?` | No |  |
 | `value` | `any` | Yes |  |
 | `section` | `string?` | No |  |
