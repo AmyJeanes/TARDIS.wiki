@@ -72,7 +72,7 @@ _Write an intro for this page above the generated block._
 | [Toggle Handbrake](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_flight.lua#L17) | `J` | exterior (server) | - |
 | [Toggle Physlock](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_physlock.lua#L3) | `G` | exterior (server) | Make the TARDIS constant and unmovable in space |
 | [Toggle Power](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_power.lua#L3) | `P` | exterior (server) | - |
-| [Open Screen](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_screen_ui.lua#L152) | `Mouse 3` | exterior (client) | Toggles the HUD screen |
+| [Open Screen](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_screen_ui.lua#L157) | `Mouse 3` | exterior (client) | Toggles the HUD screen |
 | [Toggle Door](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_thirdperson.lua#L3) | `F` | exterior (server) | - |
 | [Toggle Vortex](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_vortex.lua#L3) | `[` | exterior (server) | - |
 <!-- END GENERATED API REFERENCE -->

@@ -236,8 +236,8 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
-| `basebrightness` | `number?` | No | `0.3` |  |
-| `nopowerbrightness` | `number?` | No | `0.05` |  |
+| `basebrightness` | `number` | No | `0.3` |  |
+| `nopowerbrightness` | `number` | No | `0.05` |  |
 | `transitionspeed` | `number` | No | `1` |  |
 | `basebrightnessRGB` | `(`[`Vector`](https://wiki.facepunch.com/gmod/Vector)`\|number[])?` | No | - |  |
 
