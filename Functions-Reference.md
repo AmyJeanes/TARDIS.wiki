@@ -8,14 +8,14 @@ _Write an intro for this page above the generated block._
 | Function | Description |
 |-|-|
 | [`TARDIS:AddButtonOption`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_buttonoptions.lua#L12)(`data`: `table`) | - |
-| [`TARDIS:AddControl`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_control.lua#L45)(`control`: `table`) | - |
-| [`TARDIS:AddControlSequence`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_csequences.lua#L23)(`cseq`: `table`) | - |
+| [`TARDIS:AddControl`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_control.lua#L45)(`control`: [`tardis_control`](Controls-Reference#tardis_control)) | - |
+| [`TARDIS:AddControlSequence`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_csequences.lua#L23)(`cseq`: [`tardis_sequence`](Control-Sequences-Reference#tardis_sequence)) | - |
 | [`TARDIS:AddCustomMusic`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/screens/cl_screen_music.lua#L52)(`name`: `string`, `url`: `string`) | - |
 | [`TARDIS:AddCustomVersion`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/metadata/sh_versions.lua#L145)(`main_id`: `string`, `version_id`: `string`, `version`: `table`) | - |
 | [`TARDIS:AddExterior`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/metadata/sh_exteriors.lua#L33)(`exterior`: `table`) | - |
 | [`TARDIS:AddGUITheme`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_visgui_themes.lua#L26)(`theme`: `table`) | - |
 | [`TARDIS:AddIconPack`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/sh_icons.lua#L156)(`iconpack`: `table`) | - |
-| [`TARDIS:AddInterior`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_metadata.lua#L611)(`interior`: `table`) | - |
+| [`TARDIS:AddInterior`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_metadata.lua#L611)(`interior`: [`tardis_metadata`](Interior-Reference#tardis_metadata)) | - |
 | [`TARDIS:AddInteriorTemplate`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/metadata/sh_templates.lua#L229)(`id`: `string`, `template`: `table`) | - |
 | [`TARDIS:AddKeyBind`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_keybind.lua#L32)(`id`: `string`, `data`: `table`) | - |
 | [`TARDIS:AddKeyBind`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_keybind.lua#L208)(`id`: `string`, `data`: `table`) | - |
