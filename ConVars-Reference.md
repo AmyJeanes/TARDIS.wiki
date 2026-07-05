@@ -29,7 +29,7 @@ _Write an intro for this page above the generated block._
 | [`reloadtardisskin`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/cl_dermaskin.lua#L322) | Client | - |
 | [`tardis_getlocal`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_helper.lua#L25) | Shared | - |
 | [`tardis2_spawn`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/metadata/sh_spawn_tardis.lua#L117) | Server | - |
-| [`tardis2_toggleui`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_screen_ui.lua#L388) | Client | - |
+| [`tardis2_toggleui`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_screen_ui.lua#L390) | Client | - |
 
 ## Debug
 
