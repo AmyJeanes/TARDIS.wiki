@@ -124,7 +124,7 @@ Used in [`tardis_metadata`](#tardis_metadata).
 |-|-|-|-|-|
 | `inthooks` | `table<string,boolean>?` | No | - |  |
 | `exthooks` | `table<string,boolean>?` | No | - |  |
-| `func` | `function` | Yes | - |  |
+| `func` | `fun(ext: `[`gmod_tardis`](gmod_tardis)`, int: `[`gmod_tardis_interior`](gmod_tardis_interior)`, ...) -> any` | Yes | - |  |
 
 ## `tardis_custom_control`
 
@@ -270,6 +270,7 @@ Inherited from [`tardis_interior_light_state`](#tardis_interior_light_state):
 | `brightness` | `number?` | No | - |  |
 | `falloff` | `number?` | No | - |  |
 | `warn_color` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
+| `warncolor` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
 | `warn_pos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | - |  |
 | `warn_brightness` | `number?` | No | - |  |
 | `warn_falloff` | `number?` | No | - |  |
@@ -296,6 +297,7 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata), [`tardis_interi
 | `brightness` | `number?` | No | - |  |
 | `falloff` | `number?` | No | - |  |
 | `warn_color` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
+| `warncolor` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
 | `warn_pos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | - |  |
 | `warn_brightness` | `number?` | No | - |  |
 | `warn_falloff` | `number?` | No | - |  |
@@ -353,6 +355,15 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 | `Color2` | [`Color`](https://wiki.facepunch.com/gmod/Color) | Yes | - |  |
 | `Color3` | [`Color`](https://wiki.facepunch.com/gmod/Color) | Yes | - |  |
 | `VortexColor` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
+| `name` | `string` | Yes | - |  |
+| `ResultTo` | `string` | Yes | - |  |
+| `on_var` | `string?` | No | - |  |
+| `off_var` | `string?` | No | - |  |
+| `LastValue` | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | Yes | - |  |
+| `TransitionSpeedOn` | `number` | Yes | - |  |
+| `TransitionSpeedOff` | `number` | Yes | - |  |
+| `last_var` | `string?` | No | - |  |
+| `last_value` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | - |  |
 
 ## `tardis_scanner`
 
@@ -381,6 +392,11 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 | `brightness` | `number?` | No | - |  |
 | `ang` | [`Angle?`](https://wiki.facepunch.com/gmod/Angle) | No | - |  |
 | `shadows` | `boolean?` | No | - |  |
+| `shadowfilter` | `number?` | No | - |  |
+| `sprite` | `boolean?` | No | - |  |
+| `sprite_brightness` | `number?` | No | - |  |
+| `enabled` | `boolean?` | No | - |  |
+| `nopower` | `boolean?` | No | - |  |
 | `states` | `table<string,`[`tardis_lamp`](#tardis_lamp)`>?` | No | - |  |
 | `warn` | [`tardis_lamp?`](#tardis_lamp) | No | - |  |
 | `off` | [`tardis_lamp?`](#tardis_lamp) | No | - |  |

@@ -28,6 +28,7 @@ Reference for the tip-style table used by the interior tip system. For how to pl
 | `style_name` | `string?` | No |  |
 | `SetHighlight` | `fun(self: `[`tardis_tip`](#tardis_tip)`, on: boolean)` | Yes |  |
 | `GetHighlight` | `fun(self: `[`tardis_tip`](#tardis_tip)`) -> boolean` | Yes |  |
+| `ToggleHighlight` | `fun(self: `[`tardis_tip`](#tardis_tip)`)` | Yes |  |
 
 ## `tardis_tip_colors`
 
