@@ -78,6 +78,7 @@ Used in [`tardis_part_original`](#tardis_part_original), [`tardis_control`](Cont
 | `pos` | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | Yes |  |
 | `ang` | [`Angle`](https://wiki.facepunch.com/gmod/Angle) | Yes |  |
 | `static` | `boolean?` | No |  |
+| `Use` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, activator: `[`Player`](https://wiki.facepunch.com/gmod/Player)`, caller: `[`Entity`](https://wiki.facepunch.com/gmod/Entity)`?, useType: number?, value: number?))?` | No |  |
 | `UseBasic` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, activator: `[`Player`](https://wiki.facepunch.com/gmod/Player)`))?` | No |  |
 | `PreDraw` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`))?` | No |  |
 | `PostDraw` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`))?` | No |  |
