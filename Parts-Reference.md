@@ -7,23 +7,12 @@ Reference for the `PART` table you register with `TARDIS:AddPart()`. Part files 
 
 ## `gmod_tardis_part`
 
-Extends [`ENT`](https://wiki.facepunch.com/gmod/Structures/ENT), [`Entity`](https://wiki.facepunch.com/gmod/Entity), [`ENT`](https://wiki.facepunch.com/gmod/Structures/ENT), [`Entity`](https://wiki.facepunch.com/gmod/Entity), [`ENT`](https://wiki.facepunch.com/gmod/Structures/ENT), [`Entity`](https://wiki.facepunch.com/gmod/Entity), [`Entity`](https://wiki.facepunch.com/gmod/Entity), `base_wire_entity`.
+Extends [`Entity`](https://wiki.facepunch.com/gmod/Entity), `base_wire_entity`.
 
 Used in [`tardis_part_original`](#tardis_part_original), [`tardis_control`](Controls-Reference#tardis_control), [`tardis_sequence_step`](Control-Sequences-Reference#tardis_sequence_step).
 
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `Type` | `string` | Yes |  |
-| `Base` | `string` | Yes |  |
-| `PrintName` | `string` | Yes |  |
-| `Spawnable` | `boolean` | Yes |  |
-| `AdminSpawnable` | `boolean` | Yes |  |
-| `Category` | `string` | Yes |  |
-| `RenderGroup` | `integer` | Yes |  |
-| `TardisPart` | `boolean` | Yes |  |
-| `AllowedProperties` | `{ skin = true, bodygroups = true }` | Yes |  |
-| `SetOn` | `fun(value: boolean)` | Yes |  |
-| `GetOn` | `fun() -> boolean` | Yes |  |
 | `ID` | `string?` | No |  |
 | `Name` | `string?` | No |  |
 | `Model` | `string?` | No |  |
@@ -93,7 +82,6 @@ Used in [`tardis_part_original`](#tardis_part_original), [`tardis_control`](Cont
 | `UseBasic` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, activator: `[`Player`](https://wiki.facepunch.com/gmod/Player)`))?` | No |  |
 | `PreDraw` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`))?` | No |  |
 | `PostDraw` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`))?` | No |  |
-| `[("Draw"|"Initialize"|"OnRemove"|"Think"|"Use")]` | `(fun(self)\|fun(self, a, ...)\|fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`)\|fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, a: `[`Entity`](https://wiki.facepunch.com/gmod/Entity)`, ...)\|fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, override: boolean?))` | No |  |
 
 ## `tardis_part_animation`
 
