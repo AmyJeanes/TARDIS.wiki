@@ -12,7 +12,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | Hook | Realm | Fired on |
 |-|-|-|
 | [`AllowInteriorPos`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/init.lua#L41)(`nil`, `saved_pos`: `T`, `td.mins`: _unknown_, `td.maxs`: _unknown_) | Server | [`gmod_tardis_interior`](gmod_tardis_interior) |
-| [`AlphaTranslucentChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/cl_alpha.lua#L114)(`true`) | Client | [`gmod_tardis`](gmod_tardis) |
+| [`AlphaTranslucentChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/cl_alpha.lua#L115)(`true`) | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ArtronDepleted`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_artronenergy.lua#L49)() | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`CanChangeDestination`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L241)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle)) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`CanChangeExterior`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/mcp/functions/sv_tardis.lua#L813)(`target`: `false`, `false`) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
@@ -168,7 +168,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldTurnOnLight`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_exterior_light.lua#L63)() | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldTurnOnRotorwash`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_effects.lua#L129)() | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldUpdateArtron`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_artronenergy.lua#L92)() | Shared | [`gmod_tardis`](gmod_tardis) |
-| [`ShouldVortexIgnoreZ`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/cl_alpha.lua#L69)() | Shared | [`gmod_tardis`](gmod_tardis) |
+| [`ShouldVortexIgnoreZ`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/cl_alpha.lua#L70)() | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldWarningBeEnabled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_warning.lua#L25)() | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`SpinChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_spin.lua#L42)(`self:GetSpinDir()`: _unknown_) | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`StopDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L265)() | Shared | [`gmod_tardis`](gmod_tardis) |
