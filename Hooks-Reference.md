@@ -129,7 +129,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldAllowFalling`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_falling.lua#L32)() | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldDraw`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_parts.lua#L121)() | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) / [`gmod_tardis`](gmod_tardis) |
 | [`ShouldDrawBlackScreen`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_screen_ui.lua#L887)(`self.id`: `("pop"\|string)`) | Shared | _Unknown (missing type info)_ |
-| [`ShouldDrawLight`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/lighting/cl_render.lua#L40)(`nil`, `lt`: `tardis_interior_light_state_complete`) | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
+| [`ShouldDrawLight`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/lighting/cl_render.lua#L41)(`nil`, `lt`: `tardis_interior_light_state_complete`) | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldDrawPart`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_parts.lua#L169)(`self`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)) | Shared | `(`[`gmod_tardis`](gmod_tardis) |
 | [`ShouldDrawPhaseAnimation`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/cl_phase_animation.lua#L6)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldDrawProjectedLight`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/cl_projectedlight.lua#L126)() | Client | [`gmod_tardis`](gmod_tardis) |
