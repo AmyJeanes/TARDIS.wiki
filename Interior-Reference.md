@@ -16,7 +16,7 @@ Reference for the interior definition table - the `T` you build with `TARDIS:New
 | `Name` | `string?` | No | - |  |
 | `Base` | `(boolean\|string)` | Yes | - |  |
 | `BaseMerged` | `boolean?` | No | - |  |
-| `Templates` | `table<string,(`[`tardis_interior_template`](#tardis_interior_template)`\|false)>?` | No | - |  |
+| `Templates` | `table<string,(false\|`[`tardis_interior_template`](#tardis_interior_template)`)>?` | No | - |  |
 | `TemplatesMergeOrder` | `string[]?` | No | - |  |
 | `Timings` | [`tardis_timings`](#tardis_timings) | No | [`{...}`](#tardis_timings) |  |
 | `Versions` | [`tardis_versions?`](#tardis_versions) | No | - |  |
@@ -52,7 +52,7 @@ Used in [`tardis_metadata`](#tardis_metadata).
 | `ScreensEnabled` | `boolean?` | No | `true` |  |
 | `UseFullName` | `boolean` | No | `true` |  |
 | `Screens` | [`tardis_screen`](#tardis_screen)`[]?` | No | - |  |
-| `Parts` | `table<string,(table\|false)>` | Yes | - |  |
+| `Parts` | `table<string,(false\|table)>` | Yes | - |  |
 | `Controls` | `table<string,string>?` | No | - |  |
 | `TextureSets` | `table<string,`[`tardis_texture_set`](#tardis_texture_set)`>` | Yes | - |  |
 | `CustomPortals` | `table<string,`[`doors_custom_portal`](https://github.com/AmyJeanes/Doors/wiki/Portals-Reference#doors_custom_portal)`>?` | No | - |  |
@@ -63,7 +63,7 @@ Used in [`tardis_metadata`](#tardis_metadata).
 | `MatProxy` | [`tardis_matproxy?`](#tardis_matproxy) | No | - |  |
 | `FloorLevel` | `number?` | No | - |  |
 | `IntDoorAnimationTime` | `number?` | No | - |  |
-| `CustomHooks` | `{ [1]: (string\|table<...>), [2]: function }[]?` | No | - |  |
+| `CustomHooks` | `{...}[]?` | No | - |  |
 | `RequireLightOverride` | `boolean?` | No | - |  |
 | `RequireHighModelDetail` | `boolean?` | No | - |  |
 | `BreakdownEffectPos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | - |  |
@@ -351,10 +351,6 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
-| `Color1` | [`Color`](https://wiki.facepunch.com/gmod/Color) | Yes | - |  |
-| `Color2` | [`Color`](https://wiki.facepunch.com/gmod/Color) | Yes | - |  |
-| `Color3` | [`Color`](https://wiki.facepunch.com/gmod/Color) | Yes | - |  |
-| `VortexColor` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
 | `name` | `string` | Yes | - |  |
 | `ResultTo` | `string` | Yes | - |  |
 | `on_var` | `string?` | No | - |  |
@@ -364,6 +360,10 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 | `TransitionSpeedOff` | `number` | Yes | - |  |
 | `last_var` | `string?` | No | - |  |
 | `last_value` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | - |  |
+| `Color1` | [`Color`](https://wiki.facepunch.com/gmod/Color) | Yes | - |  |
+| `Color2` | [`Color`](https://wiki.facepunch.com/gmod/Color) | Yes | - |  |
+| `Color3` | [`Color`](https://wiki.facepunch.com/gmod/Color) | Yes | - |  |
+| `VortexColor` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
 
 ## `tardis_scanner`
 

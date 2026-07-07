@@ -10,16 +10,16 @@ Reference for the control definition table - built with `TARDIS:NewControl()` an
 | Field | Type | Required | Description |
 |-|-|-|-|
 | `id` | `string` | Yes |  |
-| `ext_func` | `(fun(self: `[`gmod_tardis`](gmod_tardis)`, ply: `[`Player`](https://wiki.facepunch.com/gmod/Player)`, part: `[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)`?, complete: fun(ent: `[`gmod_tardis`](gmod_tardis)`)) -> boolean?)?` | No |  |
-| `int_func` | `(fun(self: `[`gmod_tardis_interior`](gmod_tardis_interior)`, ply: `[`Player`](https://wiki.facepunch.com/gmod/Player)`, part: `[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)`?, complete: fun(ent: `[`gmod_tardis_interior`](gmod_tardis_interior)`)) -> boolean?)?` | No |  |
+| `ext_func` | `(fun(self: `[`gmod_tardis`](gmod_tardis)`, ply: `[`Player`](https://wiki.facepunch.com/gmod/Player)`, part: `[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)`?, complete: fun(...) -> ...) -> boolean?)?` | No |  |
+| `int_func` | `(fun(self: `[`gmod_tardis_interior`](gmod_tardis_interior)`, ply: `[`Player`](https://wiki.facepunch.com/gmod/Player)`, part: `[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)`?, complete: fun(...) -> ...) -> boolean?)?` | No |  |
 | `serveronly` | `boolean?` | No |  |
 | `clientonly` | `boolean?` | No |  |
 | `power_independent` | `boolean` | Yes |  |
 | `bypass_isomorphic` | `boolean?` | No |  |
 | `bypass_console_toggle` | `boolean?` | No |  |
 | `tip_text` | `string?` | No |  |
-| `moves` | `table<string,(true\|fun(...) -> ...)>?` | No |  |
-| `screen_button` | `(`[`tardis_screen_button`](#tardis_screen_button)`\|false)?` | No |  |
+| `moves` | `table<string,(fun(...) -> ...\|true)>?` | No |  |
+| `screen_button` | `(false\|`[`tardis_screen_button`](#tardis_screen_button)`)?` | No |  |
 
 ## `tardis_screen_button`
 

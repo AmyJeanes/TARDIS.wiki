@@ -25,11 +25,11 @@ Used in [`tardis_metadata`](Interior-Reference#tardis_metadata).
 | `Sounds` | [`tardis_exterior_sound_metadata`](#tardis_exterior_sound_metadata) | No | [`{...}`](#tardis_exterior_sound_metadata) |  |
 | `Chameleon` | [`tardis_chameleon`](#tardis_chameleon) | No | [`{...}`](#tardis_chameleon) |  |
 | `LockedDoor` | [`tardis_locked_door`](#tardis_locked_door) | No | [`{...}`](#tardis_locked_door) |  |
-| `Parts` | `table<string,(table\|false)>` | No | [`{...}`](#parts-default) |  |
+| `Parts` | `table<string,(false\|table)>` | No | [`{...}`](#parts-default) |  |
 | `Controls` | `table<string,string>?` | No | - |  |
 | `Teleport` | [`tardis_teleport`](#tardis_teleport) | No | [`{...}`](#tardis_teleport) |  |
 | `TextureSets` | `table<string,`[`tardis_texture_set`](Interior-Reference#tardis_texture_set)`>` | Yes | - |  |
-| `CustomHooks` | `{ [1]: (string\|table<...>), [2]: function }[]?` | No | - |  |
+| `CustomHooks` | `{...}[]?` | No | - |  |
 | `UseLegacyDoors` | `boolean?` | No | - |  |
 | `PortalNoCollide` | `boolean?` | No | - |  |
 | `ID` | `string?` | No | - |  |
