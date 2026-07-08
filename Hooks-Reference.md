@@ -170,7 +170,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldUpdateArtron`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_artronenergy.lua#L92)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldVortexIgnoreZ`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/cl_alpha.lua#L70)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldWarningBeEnabled`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_warning.lua#L25)() | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
-| [`SpinChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_spin.lua#L42)(`self:GetSpinDir()`: _unknown_) | Server | [`gmod_tardis`](gmod_tardis) |
+| [`SpinChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_spin.lua#L42)(`self:GetSpinDir()`: `integer`) | Server | [`gmod_tardis`](gmod_tardis) |
 | [`StopDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L265)() | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`StopMat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L275)() | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`TardisControlUsed`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_control.lua#L162)(`control_id`: `string`, `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `part`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
