@@ -110,7 +110,7 @@ _Write an intro for this page above the generated block._
 | [`ENT:PlayMusic`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_music.lua#L7)(`url`: `string?`, `ply`: [`Player?`](https://wiki.facepunch.com/gmod/Player)) -> `boolean?` | - |
 | [`ENT:RemoveHook`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/shared.lua#L196)(`name`: `string`, `id`: `string`) | - |
 | [`ENT:SelectDestination`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_destination.lua#L283)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `enabled`: `boolean`) -> `boolean` | - |
-| [`ENT:SendMessage`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/libraries/sh_message.lua#L11)(`name`: `string`, `data`: _unknown_, `ply`: [`Player?`](https://wiki.facepunch.com/gmod/Player)) | - |
+| [`ENT:SendMessage`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/libraries/sh_message.lua#L11)(`name`: `string`, `data`: `any?`, `ply`: [`Player?`](https://wiki.facepunch.com/gmod/Player)) | - |
 | [`ENT:SetArtron`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_artronenergy.lua#L44)(`value`: `number`) | - |
 | [`ENT:SetCloak`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_cloak.lua#L37)(`on`: `boolean`) -> `boolean` | - |
 | [`ENT:SetData`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/libraries/sh_data.lua#L57)(`key`: `string`, `value`: `T`, `network`: `boolean?`) -> `T` | - |
