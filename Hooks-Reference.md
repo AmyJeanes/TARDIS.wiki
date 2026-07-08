@@ -138,7 +138,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldDrawShadow`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_cloak.lua#L99)() | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldDrawTips`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/cl_tips.lua#L187)() | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldEmitDoorSound`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_doors.lua#L346)() | Shared | [`gmod_tardis`](gmod_tardis) |
-| [`ShouldFailDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L117)(`force`: `boolean`) | Shared | [`gmod_tardis`](gmod_tardis) |
+| [`ShouldFailDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L117)(`force`: `boolean?`) | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldFailMat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L27)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle)) | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldForceDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L111)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle)) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldNotAllowFalling`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_falling.lua#L32)() | Shared | [`gmod_tardis`](gmod_tardis) |
