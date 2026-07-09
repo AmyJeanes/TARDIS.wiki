@@ -70,7 +70,7 @@ _Write an intro for this page above the generated block._
 | [`TARDIS:GetPhrase`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/sh_localization.lua#L26)(`phrase`: `string?`, `...`) -> `string` | - |
 | [`TARDIS:GetPhraseIfExists`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/sh_localization.lua#L67)(`phrase`: `string?`, `...`) -> `string?` | - |
 | [`TARDIS:GetScreenFont`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/sh_screen_ui.lua#L103)(`screen`: `TardisScreen`, `name`: `string`) -> `string` | - |
-| [`TARDIS:GetSetting`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_settings.lua#L163)(`id`: `string`, `src`: [`Entity?`](https://wiki.facepunch.com/gmod/Entity), `no_default`: `boolean?`) | - |
+| [`TARDIS:GetSetting`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_settings.lua#L178)(`id`: `string`, `src`: [`Entity?`](https://wiki.facepunch.com/gmod/Entity), `no_default`: `boolean?`) | - |
 | [`TARDIS:GetSettingData`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_settings.lua#L74)(`id`: `string`) -> [`tardis_setting`](Settings-Reference#tardis_setting) | - |
 | [`TARDIS:GetSettingsData`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/libraries/sh_settings.lua#L79)() -> `table<string,`[`tardis_setting`](Settings-Reference#tardis_setting)`>` | - |
 | [`TARDIS:GetSpawnIcon`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/sh_icons.lua#L377)(`id`: `string`, `config_override`: `table?`) -> `string?` | - |
