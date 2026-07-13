@@ -87,8 +87,8 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`LanguageChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/libraries/sh_localization.lua#L232)(`langCode`: `any`, `oldLangCode`: `string`) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`LightStateChanged`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/lighting/sh_lights.lua#L231)(`state`: `string`) | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`LockedUse`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/parts/door.lua#L73)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Shared | [`gmod_tardis`](gmod_tardis) |
-| [`MatFailed`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L55)() | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
-| [`MatFailStopped`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L69)() | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
+| [`MatFailed`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L59)() | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
+| [`MatFailStopped`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L73)() | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`MatStart`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L233)() | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`MigrateData`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_redecorate.lua#L181)(`parent`: `T`, `saved_data`: `T`) | Server | [`gmod_tardis`](gmod_tardis) |
 | [`MigrateData`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_redecorate.lua#L247)(`parent`: `T`) | Client | [`gmod_tardis`](gmod_tardis) |
@@ -141,7 +141,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldDrawShadow`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_cloak.lua#L99)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldDrawTips`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/cl_tips.lua#L187)() | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldEmitDoorSound`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_doors.lua#L368)() | Client | [`gmod_tardis`](gmod_tardis) |
-| [`ShouldFailDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L117)(`force`: `boolean?`) | Server | [`gmod_tardis`](gmod_tardis) |
+| [`ShouldFailDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L121)(`force`: `boolean?`) | Server | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldFailMat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L27)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle)) | Server | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldForceDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L111)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle)) | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldNotAllowFalling`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_falling.lua#L32)() | Server | [`gmod_tardis`](gmod_tardis) |
