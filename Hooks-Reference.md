@@ -140,7 +140,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldDrawScanners`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/tardis/cl_scanner.lua#L15)() | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldDrawShadow`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_cloak.lua#L99)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldDrawTips`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis_interior/modules/cl_tips.lua#L187)() | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
-| [`ShouldEmitDoorSound`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_doors.lua#L354)() | Client | [`gmod_tardis`](gmod_tardis) |
+| [`ShouldEmitDoorSound`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/sh_doors.lua#L368)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldFailDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L117)(`force`: `boolean?`) | Server | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldFailMat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L27)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle)) | Server | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldForceDemat`](https://github.com/AmyJeanes/TARDIS/blob/dev/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L111)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle)) | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
