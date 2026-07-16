@@ -22,7 +22,8 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`CanIncreaseArtron`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_artronenergy.lua#L206)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`CanLock`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_lock.lua#L41)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`CanMat`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L28)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle), `true`) | Server | [`gmod_tardis`](gmod_tardis) |
-| [`CanPlayerEnterDoor`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sv_interior.lua#L5)(`a`: `any`) | Server | [`gmod_tardis`](gmod_tardis) |
+| [`CanPlayerEnterDoor`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/parts/door.lua#L93)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Server | [`gmod_tardis`](gmod_tardis) |
+| [`CanPlayerExitDoor`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/parts/door.lua#L95)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Server | [`gmod_tardis`](gmod_tardis) |
 | [`CanRepair`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_redecorate.lua#L25)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`CanStartControlSequence`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_controlsequences.lua#L79)(`id`: `string?`) | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`CanToggleCloak`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L38)() | Server | [`gmod_tardis`](gmod_tardis) |
