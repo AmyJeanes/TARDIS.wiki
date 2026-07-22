@@ -26,7 +26,9 @@ Reference for the interior definition table - the `T` you build with `TARDIS:New
 | `CustomSettings` | `table<string,`[`tardis_custom_setting`](#tardis_custom_setting)`>?` | No | - |  |
 | `CustomMessages` | `table<string,function>?` | No | - |  |
 | `SyncExteriorBodygroupToDoors` | `boolean?` | No | `true` |  |
+| `SyncDoorBodygroups` | `boolean?` | No | - |  |
 | `EnableClassicDoors` | `boolean?` | No | - |  |
+| `NoSoundOnEnter` | `boolean?` | No | - |  |
 | `Hidden` | `boolean?` | No | - |  |
 
 ## `tardis_interior_metadata`
@@ -169,6 +171,8 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 | `height` | `number` | No | `91` |  |
 | `thickness` | `number?` | No | - |  |
 | `inverted` | `boolean?` | No | - |  |
+| `exit_point_offset` | [`tardis_portal_point?`](#tardis_portal_point) | No | - |  |
+| `exit_point` | [`tardis_portal_point?`](#tardis_portal_point) | No | - |  |
 
 ## `tardis_interior_fallback`
 
@@ -195,6 +199,13 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 | `Unlock` | `string?` | No | `"p00gie/tardis/base/door_unlock.wav"` |  |
 | `Idle` | [`tardis_sound_entry`](#tardis_sound_entry)`[]?` | No | - |  |
 | `Hum` | `string?` | No | - |  |
+| `Door` | [`tardis_sound_door?`](#tardis_sound_door) | No | - |  |
+| `Chameleon` | `string?` | No | - |  |
+| `FlightLoop` | `string?` | No | - |  |
+| `FlightLoopDamaged` | `string?` | No | - |  |
+| `FlightLoopBroken` | `string?` | No | - |  |
+| `FlightLand` | `string?` | No | - |  |
+| `FlightFall` | `string?` | No | - |  |
 
 ## `tardis_sound_entry`
 
@@ -247,6 +258,9 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 | `nopowerbrightness` | `number` | No | `0.05` |  |
 | `transitionspeed` | `number` | No | `1` |  |
 | `basebrightnessRGB` | `(`[`Vector`](https://wiki.facepunch.com/gmod/Vector)`\|number[])?` | No | - |  |
+| `nopowerbrightnessRGB` | `(`[`Vector`](https://wiki.facepunch.com/gmod/Vector)`\|number[])?` | No | - |  |
+| `parts` | `table<string,number>?` | No | - |  |
+| `parts_nopower` | `table<string,number>?` | No | - |  |
 
 ## `tardis_interior_light`
 
@@ -422,6 +436,15 @@ Used in [`tardis_versions`](#tardis_versions).
 | `classic_doors_id` | `string?` | No | - |  |
 | `double_doors_id` | `string?` | No | - |  |
 
+## `tardis_portal_point`
+
+Used in [`tardis_interior_portal`](#tardis_interior_portal), [`tardis_exterior_portal`](Exterior-Reference#tardis_exterior_portal).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `pos` | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | Yes | - |  |
+| `ang` | [`Angle`](https://wiki.facepunch.com/gmod/Angle) | Yes | - |  |
+
 ## `tardis_sound_damage`
 
 Used in [`tardis_interior_sound_metadata`](#tardis_interior_sound_metadata).
@@ -464,4 +487,17 @@ Used in [`tardis_interior_sound_metadata`](#tardis_interior_sound_metadata).
 |-|-|-|-|-|
 | `On` | `string?` | No | `"drmatt/tardis/power_on.wav"` |  |
 | `Off` | `string?` | No | `"drmatt/tardis/power_off.wav"` |  |
+
+## `tardis_sound_door`
+
+Used in [`tardis_interior_sound_metadata`](#tardis_interior_sound_metadata), [`tardis_exterior_sound_metadata`](Exterior-Reference#tardis_exterior_sound_metadata).
+
+Used in multiple places with different defaults, so its default values are listed at each usage rather than here.
+
+| Field | Type | Required | Description |
+|-|-|-|-|
+| `enabled` | `boolean?` | No |  |
+| `open` | `string?` | No |  |
+| `close` | `string?` | No |  |
+| `locked` | `string?` | No |  |
 <!-- END GENERATED API REFERENCE -->

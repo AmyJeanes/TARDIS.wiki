@@ -20,6 +20,10 @@ Reference for the setting table you register with `TARDIS:AddSetting()`. For an 
 | `convar` | [`tardis_setting_convar?`](#tardis_setting_convar) | No |  |
 | `min` | `number?` | No |  |
 | `max` | `number?` | No |  |
+| `round_func` | `(fun(value: number) -> number)?` | No |  |
+| `get_values_func` | `(fun() -> table[])?` | No |  |
+| `sort` | `boolean?` | No |  |
+| `func` | `(fun(self: TARDIS))?` | No |  |
 
 ## `tardis_setting_convar`
 

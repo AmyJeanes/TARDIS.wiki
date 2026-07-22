@@ -22,8 +22,8 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`CanIncreaseArtron`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_artronenergy.lua#L206)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`CanLock`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_lock.lua#L41)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`CanMat`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L28)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle), `true`) | Server | [`gmod_tardis`](gmod_tardis) |
-| [`CanPlayerEnterDoor`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/parts/door.lua#L93)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Server | [`gmod_tardis`](gmod_tardis) |
-| [`CanPlayerExitDoor`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/parts/door.lua#L95)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Server | [`gmod_tardis`](gmod_tardis) |
+| [`CanPlayerEnterDoor`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/parts/door.lua#L96)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Server | [`gmod_tardis`](gmod_tardis) |
+| [`CanPlayerExitDoor`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/parts/door.lua#L98)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Server | [`gmod_tardis`](gmod_tardis) |
 | [`CanRepair`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_redecorate.lua#L25)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`CanStartControlSequence`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_controlsequences.lua#L79)(`id`: `string?`) | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`CanToggleCloak`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L38)() | Server | [`gmod_tardis`](gmod_tardis) |
@@ -47,7 +47,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`CanTurnOnPhyslock`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_physlock.lua#L41)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`CanTurnOnScanner`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L56)(`id`: `integer`) | Server | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`CanTurnOnScanners`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L38)() | Server | [`gmod_tardis_interior`](gmod_tardis_interior) |
-| [`CanUsePart`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L447)(`self`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part), `a`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
+| [`CanUsePart`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L495)(`self`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part), `a`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`CanUseTardisControl`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_control.lua#L128)(`control`: [`tardis_control`](Controls-Reference#tardis_control), `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `part`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ChameleonAnimationFinished`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_chameleon.lua#L94)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ChameleonAnimationStarted`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_chameleon.lua#L71)() | Client | [`gmod_tardis`](gmod_tardis) |
@@ -87,7 +87,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`IsTravelling`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_state.lua#L135)() | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`LanguageChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_localization.lua#L232)(`langCode`: `any`, `oldLangCode`: `string`) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`LightStateChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/lighting/sh_lights.lua#L231)(`state`: `string`) | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
-| [`LockedUse`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/parts/door.lua#L73)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Shared | [`gmod_tardis`](gmod_tardis) |
+| [`LockedUse`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/parts/door.lua#L76)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`MatFailed`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L59)() | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`MatFailStopped`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L73)() | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`MatStart`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L234)() | Shared | [`gmod_tardis`](gmod_tardis) |
@@ -102,15 +102,15 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`Outside-PosAng`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_outside.lua#L164)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle`](https://wiki.facepunch.com/gmod/Angle)) | Client | [`gmod_tardis`](gmod_tardis) |
 | [`Outside-StartCommand`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_outside.lua#L85)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `cmd`: [`CUserCmd`](https://wiki.facepunch.com/gmod/CUserCmd)) | Client | [`gmod_tardis`](gmod_tardis) |
 | [`PartBodygroupChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_part/shared.lua#L72)(`ent`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part), `bodygroup`: `number`, `value`: `number`) | Shared | `(`[`gmod_tardis`](gmod_tardis) |
-| [`PartUsed`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L509)(`self`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part), `a`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
+| [`PartUsed`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L557)(`self`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part), `a`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`PhysicsCollide`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/init.lua#L50)(`colData`: [`CollisionData`](https://wiki.facepunch.com/gmod/Structures/CollisionData), `collider`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server | [`gmod_tardis`](gmod_tardis) |
 | [`PhyslockToggled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_physlock.lua#L58)(`on`: `boolean`) | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`PilotChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L195)(`nil`, `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Shared | [`gmod_tardis`](gmod_tardis) |
-| [`PostDrawPart`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L191)(`self`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)) | Shared | `(`[`gmod_tardis`](gmod_tardis) |
+| [`PostDrawPart`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L239)(`self`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)) | Shared | `(`[`gmod_tardis`](gmod_tardis) |
 | [`PostScannerRender`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/cl_scanner.lua#L54)() | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`PostScannersToggled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L16)(`state`: `boolean`) | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`PowerToggled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_power.lua#L47)(`on`: `boolean`) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
-| [`PreDrawPart`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L170)(`self`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)) | Shared | `(`[`gmod_tardis`](gmod_tardis) |
+| [`PreDrawPart`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L218)(`self`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)) | Shared | `(`[`gmod_tardis`](gmod_tardis) |
 | [`PreMatStart`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L215)() | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`PreMetadataInitialize`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/init.lua#L38)(`self.metadataID`: `string`) | Server | [`gmod_tardis`](gmod_tardis) |
 | [`PreScannerRender`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/cl_scanner.lua#L36)() | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
@@ -126,7 +126,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ScannerToggled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L43)(`k`: `integer`, `on`: `boolean`) | Server | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ScreensToggled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_interior_screens.lua#L30)(`on`: `boolean`) | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`SecurityToggled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_security.lua#L19)(`on`: `boolean`) | Server | [`gmod_tardis`](gmod_tardis) |
-| [`SettingChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_settings.lua#L511)(`id`: `string`, `value`: `any`, `old_value`: `any`, `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
+| [`SettingChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_settings.lua#L515)(`id`: `string`, `value`: `any`, `old_value`: `any`, `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`SetupMMenuButtons`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_screen_ui.lua#L707)(`screen`: `TardisScreen`, `frame`: [`Panel`](https://wiki.facepunch.com/gmod/Panel), `layout`: `HexagonalLayout`) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`SetupVirtualConsole`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/screens/cl_screen_virtualconsole.lua#L71)(`screen`: `TardisScreen`, `frame`: `tardis_screen_frame`, `layout`: `HexagonalLayout`) | Client | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShieldsToggled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_shields.lua#L74)(`on`: `boolean`) | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
@@ -134,7 +134,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldDraw`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_interior_screens.lua#L110)() | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) / [`gmod_tardis`](gmod_tardis) |
 | [`ShouldDrawBlackScreen`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_screen_ui.lua#L888)(`self.id`: `("pop"\|string)`) | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldDrawLight`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/lighting/cl_render.lua#L23)(`nil`, `lt`: `tardis_interior_light_state_complete`) | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
-| [`ShouldDrawPart`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L169)(`self`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)) | Shared | `(`[`gmod_tardis`](gmod_tardis) |
+| [`ShouldDrawPart`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L217)(`self`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)) | Shared | `(`[`gmod_tardis`](gmod_tardis) |
 | [`ShouldDrawPhaseAnimation`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/cl_phase_animation.lua#L6)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldDrawProjectedLight`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/cl_projectedlight.lua#L126)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldDrawScanner`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/cl_scanner.lua#L18)(`k`: `integer`) | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
@@ -161,7 +161,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldStopFire`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_effects.lua#L97)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldStopSmoke`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_effects.lua#L20)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldTakeDamage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/init.lua#L85)(`dmginfo`: [`CTakeDamageInfo`](https://wiki.facepunch.com/gmod/CTakeDamageInfo)) | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) / `(`[`gmod_tardis`](gmod_tardis) |
-| [`ShouldThink`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L403)() | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
+| [`ShouldThink`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L451)() | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldTurnOffCloisters`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_cloisterbells.lua#L28)() | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldTurnOffFlightPhysics`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L241)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldTurnOffFlightSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/cl_flight.lua#L46)() | Client | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
@@ -194,7 +194,7 @@ Listen with `hook.Add(name, id, func)`.
 |-|-|
 | [`CanTool`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_helper.lua#L84)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `pp_trace`: [`TraceResult`](https://wiki.facepunch.com/gmod/Structures/TraceResult), `""`) | Shared |
 | [`TARDIS_LanguageChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_localization.lua#L230)(`langCode`: `any`, `oldLangCode`: `string`) | Shared |
-| [`TARDIS_MetadataLoaded`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L515)() | Shared |
-| [`TARDIS_PostMetadataLoaded`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L516)() | Shared |
-| [`TARDIS_SettingChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_settings.lua#L508)(`id`: `string`, `value`: `any`, `old_value`: `any`, `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Shared |
+| [`TARDIS_MetadataLoaded`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L537)() | Shared |
+| [`TARDIS_PostMetadataLoaded`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L538)() | Shared |
+| [`TARDIS_SettingChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_settings.lua#L512)(`id`: `string`, `value`: `any`, `old_value`: `any`, `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Shared |
 <!-- END GENERATED API REFERENCE -->

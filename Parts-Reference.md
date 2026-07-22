@@ -75,13 +75,20 @@ Used in [`tardis_part_original`](#tardis_part_original), [`tardis_control`](Cont
 | `parent` | `(`[`gmod_tardis`](gmod_tardis)`\|`[`gmod_tardis_interior`](gmod_tardis_interior)`)` | Yes |  |
 | `o` | [`tardis_part_original`](#tardis_part_original) | Yes |  |
 | `Control` | `string` | Yes |  |
-| `pos` | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | Yes |  |
-| `ang` | [`Angle`](https://wiki.facepunch.com/gmod/Angle) | Yes |  |
+| `Pos` | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | Yes |  |
+| `Ang` | [`Angle`](https://wiki.facepunch.com/gmod/Angle) | Yes |  |
 | `static` | `boolean?` | No |  |
+| `Invisible` | `boolean?` | No |  |
+| `Enabled` | `boolean?` | No |  |
+| `MatrixScale` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No |  |
+| `Exteriors` | `table<string,table>?` | No |  |
+| `Interiors` | `table<string,table>?` | No |  |
+| `UseTransparencyFix` | `boolean?` | No |  |
 | `Use` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, activator: `[`Player`](https://wiki.facepunch.com/gmod/Player)`, caller: `[`Entity`](https://wiki.facepunch.com/gmod/Entity)`?, useType: number?, value: number?))?` | No |  |
 | `UseBasic` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, activator: `[`Player`](https://wiki.facepunch.com/gmod/Player)`))?` | No |  |
 | `PreDraw` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`))?` | No |  |
 | `PostDraw` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`))?` | No |  |
+| `OnBodygroupChanged` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, bodygroup: number, value: number))?` | No |  |
 
 ## `tardis_part_animation`
 

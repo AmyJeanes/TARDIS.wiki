@@ -64,6 +64,8 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 | `model_offset` | [`tardis_model_offset`](#tardis_model_offset) | No | [`{...}`](#tardis_model_offset) |  |
 | `thickness` | `number?` | No | - |  |
 | `inverted` | `boolean?` | No | - |  |
+| `exit_point_offset` | [`tardis_portal_point?`](Interior-Reference#tardis_portal_point) | No | - |  |
+| `exit_point` | [`tardis_portal_point?`](Interior-Reference#tardis_portal_point) | No | - |  |
 
 ## `tardis_exterior_fallback`
 
@@ -83,6 +85,7 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 | `enabled` | `boolean?` | No | `true` |  |
 | `pos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | `Vector(0, 0, 122)` |  |
 | `color` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | `Color(255, 255, 255)` |  |
+| `warncolor` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
 | `dynamicpos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | `Vector(0, 0, 130)` |  |
 | `dynamicbrightness` | `number?` | No | `2` |  |
 | `dynamicsize` | `number` | No | `300` |  |
@@ -110,7 +113,7 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
 | `Teleport` | [`tardis_exterior_sound_teleport`](#tardis_exterior_sound_teleport) | No | [`{...}`](#tardis_exterior_sound_teleport) |  |
-| `Door` | [`tardis_sound_door`](#tardis_sound_door) | No | [`{...}`](#tardis_sound_door) |  |
+| `Door` | [`tardis_sound_door`](Interior-Reference#tardis_sound_door) | No | [`{...}`](#door-default) |  |
 | `RepairFinish` | `string?` | No | `"p00gie/tardis/base/repairfinish.wav"` |  |
 | `RepairLoop` | `string?` | No | - |  |
 | `Lock` | `string?` | No | `"drmatt/tardis/lock.wav"` |  |
@@ -130,6 +133,17 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 | `CloakOff` | `string?` | No | `"drmatt/tardis/phase_disable.wav"` |  |
 | `Chameleon` | `string?` | No | `"drmatt/tardis/chameleon_circuit.wav"` |  |
 | `Hum` | [`tardis_sound_entry?`](Interior-Reference#tardis_sound_entry) | No | - |  |
+
+#### `Door` default
+
+```lua
+{
+    close = "drmatt/tardis/door_close.wav",
+    enabled = true,
+    locked = "drmatt/tardis/door_locked.wav",
+    open = "drmatt/tardis/door_open.wav",
+}
+```
 
 #### `BrokenFlightTurn` default
 
@@ -158,6 +172,7 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 |-|-|-|-|-|
 | `AnimPos` | `number` | No | `0.06` |  |
 | `AnimTime` | `number` | No | `0.1` |  |
+| `AnimEnabled` | `boolean?` | No | - |  |
 
 ## `tardis_teleport`
 
@@ -215,15 +230,4 @@ Used in [`tardis_exterior_sound_metadata`](#tardis_exterior_sound_metadata).
 | `fullflight` | `string?` | No | `"p00gie/tardis/base/full.wav"` |  |
 | `fullflight_damaged` | `string?` | No | `"drmatt/tardis/full_damaged.wav"` |  |
 | `interrupt` | `string?` | No | `"p00gie/tardis/base/repairfinish.wav"` |  |
-
-## `tardis_sound_door`
-
-Used in [`tardis_exterior_sound_metadata`](#tardis_exterior_sound_metadata).
-
-| Field | Type | Required | Default | Description |
-|-|-|-|-|-|
-| `enabled` | `boolean?` | No | `true` |  |
-| `open` | `string?` | No | `"drmatt/tardis/door_open.wav"` |  |
-| `close` | `string?` | No | `"drmatt/tardis/door_close.wav"` |  |
-| `locked` | `string?` | No | `"drmatt/tardis/door_locked.wav"` |  |
 <!-- END GENERATED API REFERENCE -->
