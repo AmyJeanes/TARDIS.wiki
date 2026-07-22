@@ -84,7 +84,7 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 |-|-|-|-|-|
 | `enabled` | `boolean?` | No | `true` |  |
 | `pos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | `Vector(0, 0, 122)` |  |
-| `color` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | `Color(255, 255, 255)` |  |
+| `color` | [`Color`](https://wiki.facepunch.com/gmod/Color) | No | `Color(255, 255, 255)` |  |
 | `warncolor` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
 | `dynamicpos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | `Vector(0, 0, 130)` |  |
 | `dynamicbrightness` | `number?` | No | `2` |  |
@@ -180,11 +180,11 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
-| `SequenceSpeed` | `(number\|{ Demat: number, Mat: number })` | No | `0.77` |  |
-| `SequenceSpeedWarning` | `(number\|{ Demat: number, Mat: number })` | No | `0.6` |  |
-| `SequenceSpeedFast` | `(number\|{ Demat: number, Mat: number })` | No | `0.935` |  |
-| `SequenceSpeedHads` | `(number\|{ Demat: number, Mat: number })` | No | `1.8` |  |
-| `SequenceSpeedWarnFast` | `(number\|{ Demat: number, Mat: number })` | No | `0.97` |  |
+| `SequenceSpeed` | `tardis_sequence_speed` | No | `0.77` |  |
+| `SequenceSpeedWarning` | `tardis_sequence_speed` | No | `0.6` |  |
+| `SequenceSpeedFast` | `tardis_sequence_speed` | No | `0.935` |  |
+| `SequenceSpeedHads` | `tardis_sequence_speed` | No | `1.8` |  |
+| `SequenceSpeedWarnFast` | `tardis_sequence_speed` | No | `0.97` |  |
 | `DematInterruptSpeed` | `number` | No | `5` |  |
 | `PrematDelayFast` | `number` | No | `1.9` |  |
 | `PrematDelay` | `number` | No | `8.5` |  |

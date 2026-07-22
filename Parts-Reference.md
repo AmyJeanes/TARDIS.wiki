@@ -84,8 +84,8 @@ Used in [`tardis_part_original`](#tardis_part_original), [`tardis_control`](Cont
 | `Exteriors` | `table<string,table>?` | No |  |
 | `Interiors` | `table<string,table>?` | No |  |
 | `UseTransparencyFix` | `boolean?` | No |  |
-| `Use` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, activator: `[`Player`](https://wiki.facepunch.com/gmod/Player)`, caller: `[`Entity`](https://wiki.facepunch.com/gmod/Entity)`?, useType: number?, value: number?))?` | No |  |
-| `UseBasic` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, activator: `[`Player`](https://wiki.facepunch.com/gmod/Player)`))?` | No |  |
+| `Use` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, activator: Player, caller: `[`Entity`](https://wiki.facepunch.com/gmod/Entity)`?, useType: number?, value: number?))?` | No |  |
+| `UseBasic` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, activator: Player))?` | No |  |
 | `PreDraw` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`))?` | No |  |
 | `PostDraw` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`))?` | No |  |
 | `OnBodygroupChanged` | `(fun(self: `[`gmod_tardis_part`](#gmod_tardis_part)`, bodygroup: number, value: number))?` | No |  |

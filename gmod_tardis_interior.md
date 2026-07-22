@@ -16,7 +16,7 @@ _Write an intro for this page above the generated block._
 | [`ENT:CallHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L157)(`name`: `string`, `...`) | - |
 | [`ENT:CancelTimer`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_timer.lua#L15)(`id`: `string`) | - |
 | [`ENT:ChangeTexture`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_textures.lua#L28)(`part_id`: `string`, `value`: `(integer\|string)`, `material`: `string?`, `prefix`: `string?`) | Usage examples:         self:ChangeTexture(id, <submaterial_no>, <material>)         self:ChangeTexture(id, <material>)         self:ChangeTexture(id, <skin_no>) |
-| [`ENT:CheckSecurity`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_security.lua#L11)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) -> `boolean` | - |
+| [`ENT:CheckSecurity`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_security.lua#L11)(`ply`: `Player`) -> `boolean` | - |
 | [`ENT:DoorOpen`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_doors.lua#L23)(`real`: `boolean?`) -> `boolean?` | - |
 | [`ENT:Explode`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sv_health.lua#L9)(`magnitude`: `number?`) | - |
 | [`ENT:GetBaseLightColor`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/lighting/sh_baselight.lua#L57)() -> [`Color`](https://wiki.facepunch.com/gmod/Color) | - |
@@ -43,9 +43,9 @@ _Write an intro for this page above the generated block._
 | [`ENT:IsHalloweenEvent`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_events.lua#L9)() -> `boolean` | - |
 | [`ENT:LoadFolder`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L201)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
 | [`ENT:NotifyEvent`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_events.lua#L27)(`force`: `boolean?`, `all`: `boolean?`) | - |
-| [`ENT:OnMessage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/libraries/sh_message.lua#L39)(`name`: `string`, `func`: `fun(self: ``gmod_tardis_interior``, data: any, ply: `[`Player`](https://wiki.facepunch.com/gmod/Player)`)`) | - |
+| [`ENT:OnMessage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/libraries/sh_message.lua#L39)(`name`: `string`, `func`: `fun(self: ``gmod_tardis_interior``, data: any, ply: Player)`) | - |
 | [`ENT:RemoveHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L130)(`name`: `string`, `id`: `string`) | - |
-| [`ENT:SendMessage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/libraries/sh_message.lua#L11)(`name`: `string`, `data`: `table?`, `ply`: [`Player?`](https://wiki.facepunch.com/gmod/Player)) | - |
+| [`ENT:SendMessage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/libraries/sh_message.lua#L11)(`name`: `string`, `data`: `table?`, `ply`: `Player?`) | - |
 | [`ENT:SetCloisters`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_cloisterbells.lua#L49)(`on`: `boolean`) | - |
 | [`ENT:SetConsoleEnabled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L20)(`on`: `boolean`) -> `boolean` | - |
 | [`ENT:SetCustomBaseLightBrightness`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/lighting/sh_baselight.lua#L46)(`brightness`: `number`) | - |
