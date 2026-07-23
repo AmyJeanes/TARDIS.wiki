@@ -26,6 +26,7 @@ Reference for the tip-style table used by the interior tip system. For how to pl
 | `view_range_max` | `number` | Yes |  |
 | `style_id` | `string?` | No |  |
 | `style_name` | `string?` | No |  |
+| `worldpos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | per-tip cached world anchor, dropped when the interior moves |
 | `SetHighlight` | `fun(self: `[`tardis_tip`](#tardis_tip)`, on: boolean)` | Yes |  |
 | `GetHighlight` | `fun(self: `[`tardis_tip`](#tardis_tip)`) -> boolean` | Yes |  |
 | `ToggleHighlight` | `fun(self: `[`tardis_tip`](#tardis_tip)`)` | Yes |  |
