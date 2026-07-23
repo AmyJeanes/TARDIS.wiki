@@ -58,7 +58,7 @@ _Write an intro for this page above the generated block._
 | [`ENT:GetParts`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_parts.lua#L20)() -> `table<string,`[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)`>` | - |
 | [`ENT:GetPhyslock`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_physlock.lua#L17)() -> `boolean` | - |
 | [`ENT:GetPower`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_power.lua#L24)() -> `boolean` | - |
-| [`ENT:GetRandomLocation`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_destination.lua#L953)(`grounded`: `boolean`) -> [`Vector`](https://wiki.facepunch.com/gmod/Vector) | - |
+| [`ENT:GetRandomLocation`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_destination.lua#L952)(`grounded`: `boolean`) -> [`Vector`](https://wiki.facepunch.com/gmod/Vector) | - |
 | [`ENT:GetRepairing`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_repair.lua#L7)() -> `boolean` | - |
 | [`ENT:GetRepairPrimed`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_repair.lua#L2)() -> `boolean` | - |
 | [`ENT:GetRepairTime`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_repair.lua#L12)() -> `number` | - |
