@@ -50,7 +50,7 @@ Used in [`tardis_metadata`](#tardis_metadata).
 | `TipSettings` | [`tardis_tip_settings`](#tardis_tip_settings) | No | [`{...}`](#tardis_tip_settings) |  |
 | `LightOverride` | [`tardis_light_override`](#tardis_light_override) | No | [`{...}`](#tardis_light_override) |  |
 | `Light` | [`tardis_interior_light?`](#tardis_interior_light) | No | - |  |
-| `Lights` | `table<string,`[`tardis_interior_light_state`](#tardis_interior_light_state)`>?` | No | - |  |
+| `Lights` | `table<string,`[`tardis_interior_light`](#tardis_interior_light)`>?` | No | - |  |
 | `ScreensEnabled` | `boolean?` | No | `true` |  |
 | `UseFullName` | `boolean` | No | `true` |  |
 | `Screens` | [`tardis_screen`](#tardis_screen)`[]?` | No | - |  |
@@ -83,7 +83,7 @@ Used in [`tardis_metadata`](#tardis_metadata).
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
 | `override` | `boolean?` | No | - |  |
-| `condition` | `(function)?` | No | - |  |
+| `condition` | `(fun(id: string, ply: Player, ent: (`[`gmod_tardis`](gmod_tardis)`\|`[`gmod_tardis_interior`](gmod_tardis_interior)`)) -> boolean?)?` | No | - |  |
 | `ignore_missing` | `boolean?` | No | - |  |
 | `fail_msg` | `string?` | No | - |  |
 | `fail` | `(function)?` | No | - |  |
@@ -299,33 +299,6 @@ Inherited from [`tardis_interior_light_state`](#tardis_interior_light_state):
 | `off_warn_falloff` | `number?` | No | - |  |
 | `states` | `table<string,`[`tardis_interior_light_state`](#tardis_interior_light_state)`>?` | No | - |  |
 
-## `tardis_interior_light_state`
-
-Used in [`tardis_interior_metadata`](#tardis_interior_metadata), [`tardis_interior_light`](#tardis_interior_light).
-
-| Field | Type | Required | Default | Description |
-|-|-|-|-|-|
-| `enabled` | `boolean?` | No | - |  |
-| `color` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
-| `pos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | - |  |
-| `brightness` | `number?` | No | - |  |
-| `falloff` | `number?` | No | - |  |
-| `warn_color` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
-| `warncolor` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
-| `warn_pos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | - |  |
-| `warn_brightness` | `number?` | No | - |  |
-| `warn_falloff` | `number?` | No | - |  |
-| `nopower` | `boolean?` | No | - |  |
-| `off_color` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
-| `off_pos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | - |  |
-| `off_brightness` | `number?` | No | - |  |
-| `off_falloff` | `number?` | No | - |  |
-| `off_warn_color` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
-| `off_warn_pos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | - |  |
-| `off_warn_brightness` | `number?` | No | - |  |
-| `off_warn_falloff` | `number?` | No | - |  |
-| `states` | `table<string,`[`tardis_interior_light_state`](#tardis_interior_light_state)`>?` | No | - |  |
-
 ## `tardis_screen`
 
 Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
@@ -500,4 +473,31 @@ Used in multiple places with different defaults, so its default values are liste
 | `open` | `string?` | No |  |
 | `close` | `string?` | No |  |
 | `locked` | `string?` | No |  |
+
+## `tardis_interior_light_state`
+
+Used in [`tardis_interior_light`](#tardis_interior_light).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `enabled` | `boolean?` | No | - |  |
+| `color` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
+| `pos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | - |  |
+| `brightness` | `number?` | No | - |  |
+| `falloff` | `number?` | No | - |  |
+| `warn_color` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
+| `warncolor` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
+| `warn_pos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | - |  |
+| `warn_brightness` | `number?` | No | - |  |
+| `warn_falloff` | `number?` | No | - |  |
+| `nopower` | `boolean?` | No | - |  |
+| `off_color` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
+| `off_pos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | - |  |
+| `off_brightness` | `number?` | No | - |  |
+| `off_falloff` | `number?` | No | - |  |
+| `off_warn_color` | [`Color?`](https://wiki.facepunch.com/gmod/Color) | No | - |  |
+| `off_warn_pos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | - |  |
+| `off_warn_brightness` | `number?` | No | - |  |
+| `off_warn_falloff` | `number?` | No | - |  |
+| `states` | `table<string,`[`tardis_interior_light_state`](#tardis_interior_light_state)`>?` | No | - |  |
 <!-- END GENERATED API REFERENCE -->

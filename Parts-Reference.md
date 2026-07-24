@@ -7,7 +7,7 @@ Reference for the `PART` table you register with `TARDIS:AddPart()`. Part files 
 
 ## `gmod_tardis_part`
 
-Extends [`Entity`](https://wiki.facepunch.com/gmod/Entity), `base_wire_entity`.
+Extends [`Entity`](https://wiki.facepunch.com/gmod/Entity), `base_wire_entity`, [`base_gmodentity`](https://wiki.facepunch.com/gmod/base_gmodentity).
 
 Used in [`tardis_part_original`](#tardis_part_original), [`tardis_control`](Controls-Reference#tardis_control), [`tardis_sequence_step`](Control-Sequences-Reference#tardis_sequence_step).
 
