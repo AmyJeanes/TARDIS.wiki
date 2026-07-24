@@ -56,14 +56,14 @@ _Developer-facing debug convars and commands._
 | [`tardis2_debug_health`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L210) | Shared | - |
 | [`tardis2_debug_minmax`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L240) | Shared | - |
 | [`tardis2_debug_ply_pos`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L233) | Shared | - |
-| [`tardis2_debug_pointer`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_debug_pointer/shared.lua#L42) | Shared | - |
-| [`tardis2_debug_pointer_clear`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_debug_pointer/shared.lua#L30) | Shared | - |
-| [`tardis2_debug_pointer_color`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_debug_pointer/shared.lua#L36) | Shared | - |
+| [`tardis2_debug_pointer`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_debug_pointer/shared.lua#L38) | Shared | - |
+| [`tardis2_debug_pointer_clear`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_debug_pointer/shared.lua#L26) | Shared | - |
+| [`tardis2_debug_pointer_color`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_debug_pointer/shared.lua#L32) | Shared | - |
 | [`tardis2_debug_portals`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug_portals.lua#L419) | Shared | - |
 | [`tardis2_debug_power`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L226) | Shared | - |
 | [`tardis2_debug_shields`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L218) | Shared | - |
 | [`tardis2_debug_tips_print`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L95) | Shared | - |
 | [`tardis2_debug_tips_reset`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L102) | Shared | - |
 | [`tardis2_debug_warning`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L176) | Shared | - |
-| [`tardis2_pointer_debug`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_debug_pointer/shared.lua#L492) | Shared | - |
+| [`tardis2_pointer_debug`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_debug_pointer/shared.lua#L488) | Shared | - |
 <!-- END GENERATED API REFERENCE -->
