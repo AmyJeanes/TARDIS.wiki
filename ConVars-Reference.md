@@ -26,7 +26,7 @@ _Write an intro for this page above the generated block._
 
 | Command | Realm | Description |
 |-|-|-|
-| [`reloadtardisskin`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/cl_dermaskin.lua#L322) | Client | - |
+| [`reloadtardisskin`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/cl_dermaskin.lua#L324) | Client | - |
 | [`tardis_getlocal`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_helper.lua#L27) | Shared | - |
 | [`tardis2_spawn`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_spawn_tardis.lua#L117) | Server | - |
 | [`tardis2_toggleui`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_screen_ui.lua#L412) | Client | - |
