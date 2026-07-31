@@ -338,15 +338,6 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
-| `name` | `string` | Yes | - |  |
-| `ResultTo` | `string` | Yes | - |  |
-| `on_var` | `string?` | No | - |  |
-| `off_var` | `string?` | No | - |  |
-| `LastValue` | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | Yes | - |  |
-| `TransitionSpeedOn` | `number` | Yes | - |  |
-| `TransitionSpeedOff` | `number` | Yes | - |  |
-| `last_var` | `string?` | No | - |  |
-| `last_value` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | - |  |
 | `Color1` | [`Color`](https://wiki.facepunch.com/gmod/Color) | Yes | - |  |
 | `Color2` | [`Color`](https://wiki.facepunch.com/gmod/Color) | Yes | - |  |
 | `Color3` | [`Color`](https://wiki.facepunch.com/gmod/Color) | Yes | - |  |
