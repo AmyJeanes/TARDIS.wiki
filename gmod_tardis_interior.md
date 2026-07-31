@@ -44,9 +44,10 @@ _Write an intro for this page above the generated block._
 | [`ENT:LoadFolder`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L246)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
 | [`ENT:NotifyEvent`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_events.lua#L27)(`force`: `boolean?`, `all`: `boolean?`) | - |
 | [`ENT:OnMessage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/libraries/sh_message.lua#L39)(`name`: `string`, `func`: `fun(self: ``gmod_tardis_interior``, data: any, ply: Player)`) | - |
+| [`ENT:PlaySound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/libraries/sh_sound.lua#L6)(`opts`: `doors_sound_opts`) -> `doors_managed_sound?` | - |
 | [`ENT:RemoveHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L172)(`name`: `string`, `id`: `string`) | - |
 | [`ENT:SendMessage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/libraries/sh_message.lua#L11)(`name`: `string`, `data`: `table?`, `ply`: `Player?`) | - |
-| [`ENT:SetCloisters`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_cloisterbells.lua#L49)(`on`: `boolean`) | - |
+| [`ENT:SetCloisters`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_cloisterbells.lua#L46)(`on`: `boolean`) | - |
 | [`ENT:SetConsoleEnabled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L20)(`on`: `boolean`) -> `boolean` | - |
 | [`ENT:SetCustomBaseLightBrightness`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/lighting/sh_baselight.lua#L46)(`brightness`: `number`) | - |
 | [`ENT:SetCustomBaseLightColor`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/lighting/sh_baselight.lua#L40)(`color`: [`Color`](https://wiki.facepunch.com/gmod/Color)) | - |
@@ -60,8 +61,9 @@ _Write an intro for this page above the generated block._
 | [`ENT:SetScreensOn`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_interior_screens.lua#L27)(`on`: `boolean`) -> `boolean` | - |
 | [`ENT:SetSecurity`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_security.lua#L18)(`on`: `boolean`) -> `boolean` | - |
 | [`ENT:SetTeleportControlEnabled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L36)(`on`: `boolean`) -> `boolean` | - |
+| [`ENT:StopSounds`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/libraries/sh_sound.lua#L14)(`tag`: `string?`) | - |
 | [`ENT:Timer`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_timer.lua#L9)(`id`: `string`, `delay`: `number`, `action`: `function`) | - |
-| [`ENT:ToggleCloisters`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_cloisterbells.lua#L54)() | - |
+| [`ENT:ToggleCloisters`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_cloisterbells.lua#L51)() | - |
 | [`ENT:ToggleConsole`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L43)() -> `boolean` | - |
 | [`ENT:ToggleCustomBaseLightEnabled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/lighting/sh_baselight.lua#L34)() | - |
 | [`ENT:ToggleHandbrakeControl`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L49)() -> `boolean` | - |

@@ -198,12 +198,11 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 | `Lock` | `string?` | No | `"drmatt/tardis/lock_int.wav"` |  |
 | `Unlock` | `string?` | No | `"p00gie/tardis/base/door_unlock.wav"` |  |
 | `Idle` | [`tardis_sound_entry`](#tardis_sound_entry)`[]?` | No | - |  |
-| `Hum` | `string?` | No | - |  |
 | `Door` | [`tardis_sound_door?`](#tardis_sound_door) | No | - |  |
 | `Chameleon` | `string?` | No | - |  |
-| `FlightLoop` | `string?` | No | - |  |
-| `FlightLoopDamaged` | `string?` | No | - |  |
-| `FlightLoopBroken` | `string?` | No | - |  |
+| `FlightLoop` | `(string\|`[`tardis_sound_entry`](#tardis_sound_entry)`)?` | No | - |  |
+| `FlightLoopDamaged` | `(string\|`[`tardis_sound_entry`](#tardis_sound_entry)`)?` | No | - |  |
+| `FlightLoopBroken` | `(string\|`[`tardis_sound_entry`](#tardis_sound_entry)`)?` | No | - |  |
 | `FlightLand` | `string?` | No | - |  |
 | `FlightFall` | `string?` | No | - |  |
 
@@ -215,6 +214,7 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata), [`tardis_interi
 |-|-|-|-|-|
 | `path` | `string` | Yes | - |  |
 | `volume` | `number?` | No | - |  |
+| `through_doors` | `number?` | No | - |  |
 
 ## `tardis_custom_tip`
 
@@ -424,11 +424,11 @@ Used in [`tardis_interior_sound_metadata`](#tardis_interior_sound_metadata).
 
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
-| `Crash` | `string?` | No | `"jeredek/tardis/damage_collision.wav"` |  |
-| `BigCrash` | `string?` | No | `"jeredek/tardis/damage_bigcollision.wav"` |  |
-| `Explosion` | `string?` | No | `"jeredek/tardis/damage_explode.wav"` |  |
-| `Death` | `string?` | No | `"jeredek/tardis/damage_death.wav"` |  |
-| `Artron` | `string?` | No | `"p00gie/tardis/force_artron.wav"` |  |
+| `Crash` | `string` | No | `"jeredek/tardis/damage_collision.wav"` |  |
+| `BigCrash` | `string` | No | `"jeredek/tardis/damage_bigcollision.wav"` |  |
+| `Explosion` | `string` | No | `"jeredek/tardis/damage_explode.wav"` |  |
+| `Death` | `string` | No | `"jeredek/tardis/damage_death.wav"` |  |
+| `Artron` | `string` | No | `"p00gie/tardis/force_artron.wav"` |  |
 
 ## `tardis_interior_sound_teleport`
 
@@ -458,8 +458,8 @@ Used in [`tardis_interior_sound_metadata`](#tardis_interior_sound_metadata).
 
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
-| `On` | `string?` | No | `"drmatt/tardis/power_on.wav"` |  |
-| `Off` | `string?` | No | `"drmatt/tardis/power_off.wav"` |  |
+| `On` | `string` | No | `"drmatt/tardis/power_on.wav"` |  |
+| `Off` | `string` | No | `"drmatt/tardis/power_off.wav"` |  |
 
 ## `tardis_sound_door`
 
@@ -470,9 +470,9 @@ Used in multiple places with different defaults, so its default values are liste
 | Field | Type | Required | Description |
 |-|-|-|-|
 | `enabled` | `boolean?` | No |  |
-| `open` | `string?` | No |  |
-| `close` | `string?` | No |  |
-| `locked` | `string?` | No |  |
+| `open` | `string` | No |  |
+| `close` | `string` | No |  |
+| `locked` | `string` | No |  |
 
 ## `tardis_interior_light_state`
 

@@ -114,25 +114,25 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 |-|-|-|-|-|
 | `Teleport` | [`tardis_exterior_sound_teleport`](#tardis_exterior_sound_teleport) | No | [`{...}`](#tardis_exterior_sound_teleport) |  |
 | `Door` | [`tardis_sound_door`](Interior-Reference#tardis_sound_door) | No | [`{...}`](#door-default) |  |
-| `RepairFinish` | `string?` | No | `"p00gie/tardis/base/repairfinish.wav"` |  |
+| `Idle` | [`tardis_sound_entry`](Interior-Reference#tardis_sound_entry)`[]?` | No | - |  |
+| `RepairFinish` | `string` | No | `"p00gie/tardis/base/repairfinish.wav"` |  |
 | `RepairLoop` | `string?` | No | - |  |
-| `Lock` | `string?` | No | `"drmatt/tardis/lock.wav"` |  |
-| `Unlock` | `string?` | No | `"p00gie/tardis/base/door_unlock_ext.wav"` |  |
-| `Spawn` | `string?` | No | `"p00gie/tardis/base/repairfinish.wav"` |  |
-| `Delete` | `string?` | No | `"p00gie/tardis/base/tardis_delete.wav"` |  |
-| `FlightLoop` | `string?` | No | `"drmatt/tardis/flight_loop.wav"` |  |
-| `FlightLoopDamaged` | `string?` | No | `"drmatt/tardis/flight_loop_damaged.wav"` |  |
-| `FlightLoopBroken` | `string?` | No | `"p00gie/tardis/flight_loop_broken.wav"` |  |
-| `FlightLand` | `string?` | No | `"p00gie/tardis/base/tardis_landing.wav"` |  |
-| `FlightFall` | `string?` | No | `"p00gie/tardis/fall.wav"` |  |
-| `BrokenFlightTurn` | `string[]?` | No | [`[...]`](#brokenflightturn-default) |  |
-| `BrokenFlightExplosion` | `string?` | No | `"p00gie/tardis/flight_turn_explosion.wav"` |  |
-| `BrokenFlightEnable` | `string?` | No | `"p00gie/tardis/flight_broken_start.wav"` |  |
-| `BrokenFlightDisable` | `string?` | No | `"p00gie/tardis/flight_broken_stop.wav"` |  |
-| `Cloak` | `string?` | No | `"drmatt/tardis/phase_enable.wav"` |  |
-| `CloakOff` | `string?` | No | `"drmatt/tardis/phase_disable.wav"` |  |
-| `Chameleon` | `string?` | No | `"drmatt/tardis/chameleon_circuit.wav"` |  |
-| `Hum` | [`tardis_sound_entry?`](Interior-Reference#tardis_sound_entry) | No | - |  |
+| `Lock` | `string` | No | `"drmatt/tardis/lock.wav"` |  |
+| `Unlock` | `string` | No | `"p00gie/tardis/base/door_unlock_ext.wav"` |  |
+| `Spawn` | `string` | No | `"p00gie/tardis/base/repairfinish.wav"` |  |
+| `Delete` | `string` | No | `"p00gie/tardis/base/tardis_delete.wav"` |  |
+| `FlightLoop` | `(string\|`[`tardis_sound_entry`](Interior-Reference#tardis_sound_entry)`)` | No | `"drmatt/tardis/flight_loop.wav"` |  |
+| `FlightLoopDamaged` | `(string\|`[`tardis_sound_entry`](Interior-Reference#tardis_sound_entry)`)` | No | `"drmatt/tardis/flight_loop_damaged.wav"` |  |
+| `FlightLoopBroken` | `(string\|`[`tardis_sound_entry`](Interior-Reference#tardis_sound_entry)`)` | No | `"p00gie/tardis/flight_loop_broken.wav"` |  |
+| `FlightLand` | `string` | No | `"p00gie/tardis/base/tardis_landing.wav"` |  |
+| `FlightFall` | `string` | No | `"p00gie/tardis/fall.wav"` |  |
+| `BrokenFlightTurn` | `string[]` | No | [`[...]`](#brokenflightturn-default) |  |
+| `BrokenFlightExplosion` | `string` | No | `"p00gie/tardis/flight_turn_explosion.wav"` |  |
+| `BrokenFlightEnable` | `string` | No | `"p00gie/tardis/flight_broken_start.wav"` |  |
+| `BrokenFlightDisable` | `string` | No | `"p00gie/tardis/flight_broken_stop.wav"` |  |
+| `Cloak` | `string` | No | `"drmatt/tardis/phase_enable.wav"` |  |
+| `CloakOff` | `string` | No | `"drmatt/tardis/phase_disable.wav"` |  |
+| `Chameleon` | `string` | No | `"drmatt/tardis/chameleon_circuit.wav"` |  |
 
 #### `Door` default
 
@@ -215,19 +215,19 @@ Used in [`tardis_exterior_sound_metadata`](#tardis_exterior_sound_metadata).
 
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
-| `demat` | `string?` | No | `"p00gie/tardis/base/demat.wav"` |  |
-| `demat_damaged` | `string?` | No | `"drmatt/tardis/demat_damaged.wav"` |  |
-| `demat_fast` | `string?` | No | `"p00gie/tardis/base/demat.wav"` |  |
-| `demat_hads` | `string?` | No | `"p00gie/tardis/base/demat_hads.wav"` |  |
-| `demat_fail` | `string?` | No | `"drmatt/tardis/demat_fail.wav"` |  |
+| `demat` | `string` | No | `"p00gie/tardis/base/demat.wav"` |  |
+| `demat_damaged` | `string` | No | `"drmatt/tardis/demat_damaged.wav"` |  |
+| `demat_fast` | `string` | No | `"p00gie/tardis/base/demat.wav"` |  |
+| `demat_hads` | `string` | No | `"p00gie/tardis/base/demat_hads.wav"` |  |
+| `demat_fail` | `string` | No | `"drmatt/tardis/demat_fail.wav"` |  |
 | `demat_fail_loop` | `string?` | No | - |  |
 | `demat_fail_loop_stop` | `string?` | No | - |  |
-| `mat` | `string?` | No | `"p00gie/tardis/base/mat.wav"` |  |
-| `mat_damaged` | `string?` | No | `"jeredek/tardis/mat_damaged.wav"` |  |
-| `mat_fail` | `string?` | No | `"p00gie/tardis/mat_fail.wav"` |  |
-| `mat_fast` | `string?` | No | `"p00gie/tardis/base/mat_fast.wav"` |  |
-| `mat_damaged_fast` | `string?` | No | `"p00gie/tardis/base/mat_damaged_fast.wav"` |  |
-| `fullflight` | `string?` | No | `"p00gie/tardis/base/full.wav"` |  |
-| `fullflight_damaged` | `string?` | No | `"drmatt/tardis/full_damaged.wav"` |  |
-| `interrupt` | `string?` | No | `"p00gie/tardis/base/repairfinish.wav"` |  |
+| `mat` | `string` | No | `"p00gie/tardis/base/mat.wav"` |  |
+| `mat_damaged` | `string` | No | `"jeredek/tardis/mat_damaged.wav"` |  |
+| `mat_fail` | `string` | No | `"p00gie/tardis/mat_fail.wav"` |  |
+| `mat_fast` | `string` | No | `"p00gie/tardis/base/mat_fast.wav"` |  |
+| `mat_damaged_fast` | `string` | No | `"p00gie/tardis/base/mat_damaged_fast.wav"` |  |
+| `fullflight` | `string` | No | `"p00gie/tardis/base/full.wav"` |  |
+| `fullflight_damaged` | `string` | No | `"drmatt/tardis/full_damaged.wav"` |  |
+| `interrupt` | `string` | No | `"p00gie/tardis/base/repairfinish.wav"` |  |
 <!-- END GENERATED API REFERENCE -->

@@ -118,27 +118,25 @@ May cause performance drops on lower end systems. |
 
 | Setting | Type | Default | Scope | Description |
 |-|-|-|-|-|
-| [Enabled](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L180) | bool | `true` | Per-player | Whether music is played through the screens or not |
-| [Stop on exit](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L214) | bool | `true` | Per-player | Whether music is stopped when leaving the TARDIS |
-| [Volume](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L193) | number | `100` (0-1500) | Per-player | The volume of the music played through the screens |
+| [Enabled](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L156) | bool | `true` | Per-player | Whether music is played through the screens or not |
+| [Stop on exit](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L190) | bool | `true` | Per-player | Whether music is stopped when leaving the TARDIS |
+| [Volume](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L169) | number | `100` (0-1500) | Per-player | The volume of the music played through the screens |
 
 ### Sounds
 
 | Setting | Type | Default | Scope | Description |
 |-|-|-|-|-|
-| [Cloak Sound](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L44) | bool | `true` | Client | Whether or not sounds play when TARDIS cloaking is toggled |
-| [Cloister bells](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L109) | bool | `true` | Client | Whether the warning bells can be heard on the interior or not |
-| [Door Sound](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L57) | bool | `true` | Client | Whether a sound is made when toggling the door or not |
-| [External Hum](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L31) | bool | `true` | Client | Whether the hum on the outside of the TARDIS can be heard if it exists |
-| [Flightmode External Sound](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L70) | bool | `true` | Client | Whether the flight sound can be heard on the outside or not |
-| [Flightmode Internal Sound](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L122) | bool | `true` | Client | Whether the flight sound can be heard on the inside or not |
-| [Idle Sounds](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L135) | bool | `true` | Client | Whether the idle sounds can be heard on the inside or not |
-| [Interior Hum Leakage](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L148) | bool | `true` | Client | Whether the interior humming sound can be heard from outside when doors are open |
-| [Interior Hum Leakage Volume](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L161) | number | `50` (0-100) | Client | The volume of the interior hum that leaks outside when doors are open |
-| [Lock Sound](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L83) | bool | `true` | Client | Whether a sound is made when toggling the lock or not |
+| [Cloak Sound](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L31) | bool | `true` | Client | Whether or not sounds play when TARDIS cloaking is toggled |
+| [Cloister bells](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L96) | bool | `true` | Client | Whether the warning bells can be heard on the interior or not |
+| [Door Sound](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L44) | bool | `true` | Client | Whether a sound is made when toggling the door or not |
+| [Flightmode External Sound](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L57) | bool | `true` | Client | Whether the flight sound can be heard on the outside or not |
+| [Flightmode Internal Sound](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L109) | bool | `true` | Client | Whether the flight sound can be heard on the inside or not |
+| [Idle Sounds](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L122) | bool | `true` | Client | Whether the idle sounds inside and outside the TARDIS can be heard or not |
+| [Lock Sound](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L70) | bool | `true` | Client | Whether a sound is made when toggling the lock or not |
 | [All Sounds](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L5) | bool | `true` | Client | Lets you easily mute all sounds |
+| [Sound Through Doors](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L135) | bool | `true` | Client | Whether sound carries through the TARDIS doors in both directions |
 | [Spawn/Delete Sound](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L18) | bool | `true` | Client | Whether a sound is made when spawning/deleting the TARDIS or not |
-| [Teleport Sound](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L96) | bool | `true` | Client | Whether the teleport sounds can be heard or not |
+| [Teleport Sound](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_sounds.lua#L83) | bool | `true` | Client | Whether the teleport sounds can be heard or not |
 
 ## UI
 
