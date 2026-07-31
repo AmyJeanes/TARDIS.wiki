@@ -34,7 +34,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`CanToggleRedecoration`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_redecorate.lua#L24)(`on`: `boolean`) | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`CanToggleScreens`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_interior_screens.lua#L37)() | Shared | `ToggleScreens()` |
 | [`CanToggleShields`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_shields.lua#L70)(`on`: `boolean`) | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
-| [`CanTrack`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_tracking.lua#L122)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)`\|Player\|`[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part), `ply`: `Player`) | Server | `SetTracking(ent:` |
+| [`CanTrack`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_tracking.lua#L122)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)`\|Player\|`[`gmod_tardis`](gmod_tardis)`\|`[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part), `ply`: `Player\|T`) | Server | `SetTracking(ent:` |
 | [`CanTrack`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_tracking.lua#L15)() | Shared | `SetTracking(ent:` |
 | [`CanTriggerHads`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_hads.lua#L25)() | Server | `TriggerHADS()` |
 | [`CanTurnOffFlight`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L135)() | Server | `SetFlight(on:` |
