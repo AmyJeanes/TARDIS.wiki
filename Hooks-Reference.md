@@ -12,7 +12,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | Hook | Realm | Fired on |
 |-|-|-|
 | [`AllowInteriorPos`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/init.lua#L41)(`nil`, `saved_pos`: `T`, `td.mins`: `any`, `td.maxs`: `any`) | Server | [`gmod_tardis_interior`](gmod_tardis_interior) |
-| [`AlphaTranslucentChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/cl_alpha.lua#L115)(`true`) | Client | [`gmod_tardis`](gmod_tardis) |
+| [`AlphaTranslucentChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/cl_alpha.lua#L113)(`true`) | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ArtronDepleted`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_artronenergy.lua#L49)() | Server | `SetArtron(value:` |
 | [`CanChangeDestination`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_destination.lua#L241)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle)) | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`CanChangeExterior`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/mcp/functions/sv_tardis.lua#L821)(`target`: `false`, `false`) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
@@ -62,7 +62,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`DematInterrupted`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_interrupt.lua#L80)() | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`DematStart`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L152)() | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`Destination`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_destination.lua#L285)(`ply`: `Player`, `false`) | Server | `SelectDestination(ply:` / [`gmod_tardis`](gmod_tardis) |
-| [`Destination`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_destination.lua#L523)(`enabled`: `any`) | Client | `SelectDestination(ply:` / [`gmod_tardis`](gmod_tardis) |
+| [`Destination`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_destination.lua#L561)(`enabled`: `any`) | Client | `SelectDestination(ply:` / [`gmod_tardis`](gmod_tardis) |
 | [`DestinationChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_destination.lua#L252)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle`](https://wiki.facepunch.com/gmod/Angle)) | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`DestinationOverride`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L139)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle)) | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`DoorLockToggled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_lock.lua#L30)(`locked`: `boolean`) | Server | `fun(state: boolean))?, silent: boolean?` |
@@ -172,7 +172,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldTurnOnLight`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_exterior_light.lua#L63)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldTurnOnRotorwash`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_effects.lua#L135)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldUpdateArtron`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_artronenergy.lua#L92)() | Server | [`gmod_tardis`](gmod_tardis) |
-| [`ShouldVortexIgnoreZ`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/cl_alpha.lua#L70)() | Client | [`gmod_tardis`](gmod_tardis) |
+| [`ShouldVortexIgnoreZ`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/cl_alpha.lua#L68)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldWarningBeEnabled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_warning.lua#L25)() | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`SpinChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_spin.lua#L42)(`self:GetSpinDir()`: `integer`) | Server | `SetSpinDir(dir:` / `SetSpin(on:` |
 | [`StopDemat`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L266)() | Shared | `StopDemat()` |
