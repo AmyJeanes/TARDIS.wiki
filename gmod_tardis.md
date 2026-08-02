@@ -131,7 +131,7 @@ _Write an intro for this page above the generated block._
 | [`ENT:SetPhyslock`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_physlock.lua#L37)(`on`: `boolean`) -> `boolean` | - |
 | [`ENT:SetPower`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_power.lua#L50)(`on`: `boolean`) -> `boolean`, `string?` | - |
 | [`ENT:SetRandomDestination`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_destination.lua#L258)(`grounded`: `boolean`) -> `boolean?` | - |
-| [`ENT:SetRedecoration`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_redecorate.lua#L23)(`on`: `boolean`) -> `boolean` | - |
+| [`ENT:SetRedecoration`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_redecorate.lua#L24)(`on`: `boolean`) -> `boolean` | - |
 | [`ENT:SetRepair`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_repair.lua#L26)(`on`: `boolean`) -> `boolean` | - |
 | [`ENT:SetSecurity`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_security.lua#L18)(`on`: `boolean`) -> `boolean` | - |
 | [`ENT:SetShieldsLevel`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_shields.lua#L38)(`value`: `number`, `force`: `boolean?`) | - |
@@ -158,7 +158,7 @@ _Write an intro for this page above the generated block._
 | [`ENT:ToggleLocked`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_lock.lua#L18)(`callback`: `(fun(state: boolean))?`, `force`: `boolean?`) -> `boolean` | - |
 | [`ENT:TogglePhyslock`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_physlock.lua#L63)() -> `boolean` | - |
 | [`ENT:TogglePower`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_power.lua#L41)() -> `boolean`, `string?` | - |
-| [`ENT:ToggleRedecoration`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_redecorate.lua#L62)() -> `boolean` | - |
+| [`ENT:ToggleRedecoration`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_redecorate.lua#L63)() -> `boolean` | - |
 | [`ENT:ToggleRepair`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_repair.lua#L19)() -> `boolean` | - |
 | [`ENT:ToggleSecurity`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_security.lua#L25)() -> `boolean` | - |
 | [`ENT:ToggleShields`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_shields.lua#L79)() -> `boolean` | - |
