@@ -193,6 +193,7 @@ Listen with `hook.Add(name, id, func)`.
 | Hook | Realm |
 |-|-|
 | [`CanTool`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_helper.lua#L84)(`ply`: `Player`, `pp_trace`: `TraceResult`, `""`) | Shared |
+| [`SpawnlistContentChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_spawnmenu.lua#L460)() | Client |
 | [`TARDIS_LanguageChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_localization.lua#L238)(`langCode`: `any`, `oldLangCode`: `string`) | Shared |
 | [`TARDIS_MetadataLoaded`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L539)() | Shared |
 | [`TARDIS_PostMetadataLoaded`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L540)() | Shared |
