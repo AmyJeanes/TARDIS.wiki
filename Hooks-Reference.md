@@ -151,9 +151,9 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldNotPlayLandingSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_falling.lua#L29)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldNotPulseLight`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_exterior_light.lua#L65)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldNotRenderPortal`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_portals.lua#L21)(`self`: [`gmod_tardis_interior`](gmod_tardis_interior), `portal`: `linked_portal_door`, `exit`: `linked_portal_door`, `origin`: [`Vector`](https://wiki.facepunch.com/gmod/Vector)) | Client | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
-| [`ShouldPlayDematSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L401)(`false`) | Client | [`gmod_tardis`](gmod_tardis) |
+| [`ShouldPlayDematSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L405)(`false`) | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldPlayLandingSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_falling.lua#L29)() | Server | [`gmod_tardis`](gmod_tardis) |
-| [`ShouldPlayMatSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L461)(`false`) | Client | [`gmod_tardis`](gmod_tardis) |
+| [`ShouldPlayMatSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L465)(`false`) | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldPulseLight`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_exterior_light.lua#L64)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldRegenShields`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_shields.lua#L84)() | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldStartFire`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_effects.lua#L101)() | Server | [`gmod_tardis`](gmod_tardis) |
