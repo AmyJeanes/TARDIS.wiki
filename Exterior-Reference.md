@@ -229,8 +229,8 @@ Used in [`tardis_teleport`](#tardis_teleport).
 
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
-| `MatStart` | `number` | No | `90` |  |
-| `MatFade` | `number` | No | `10` |  |
+| `MatStart` | `number` | No | `65` |  |
+| `MatFade` | `number` | No | `30` |  |
 | `DematStart` | `number` | No | `90` |  |
 | `DematFade` | `number` | No | `20` |  |
 <!-- END GENERATED API REFERENCE -->
