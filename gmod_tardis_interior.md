@@ -7,14 +7,14 @@ _Write an intro for this page above the generated block._
 
 | Function | Description |
 |-|-|
-| [`ENT:AddHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L162)(`name`: `string`, `id`: `string`, `func`: `fun(self: ``gmod_tardis_interior``, ...)`) | Hook system for modules |
-| [`ENT:ApplyLightState`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/lighting/sh_lights.lua#L229)(`state`: `string`) | - |
+| [`ENT:AddHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L151)(`name`: `string`, `id`: `string`, `func`: `fun(self: ``gmod_tardis_interior``, ...)`) | Hook system for modules |
+| [`ENT:ApplyLightState`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/lighting/sh_lights.lua#L232)(`state`: `string`) | - |
 | [`ENT:ApplyTextureSet`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_textures.lua#L3)(`set_id`: `string`) | - |
-| [`ENT:CallClientCommonHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L285)(`name`: `string`, `...`) | - |
-| [`ENT:CallClientHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L279)(`name`: `string`, `...`) | - |
-| [`ENT:CallCommonHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L192)(`name`: `string`, `...`) | - |
-| [`ENT:CallHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L200)(`name`: `string`, `...`) | - |
-| [`ENT:CancelTimer`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_timer.lua#L15)(`id`: `string`) | - |
+| [`ENT:CallClientCommonHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L274)(`name`: `string`, `...`) | - |
+| [`ENT:CallClientHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L268)(`name`: `string`, `...`) | - |
+| [`ENT:CallCommonHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L181)(`name`: `string`, `...`) | - |
+| [`ENT:CallHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L189)(`name`: `string`, `...`) | - |
+| [`ENT:CancelTimer`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_timer.lua#L18)(`id`: `string`) | - |
 | [`ENT:ChangeTexture`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_textures.lua#L28)(`part_id`: `string`, `value`: `(integer\|string)`, `material`: `string?`, `prefix`: `string?`) | Usage examples:         self:ChangeTexture(id, <submaterial_no>, <material>)         self:ChangeTexture(id, <material>)         self:ChangeTexture(id, <skin_no>) |
 | [`ENT:CheckSecurity`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_security.lua#L11)(`ply`: `Player`) -> `boolean` | - |
 | [`ENT:DoorOpen`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_doors.lua#L26)(`real`: `boolean?`) -> `boolean?` | - |
@@ -30,22 +30,22 @@ _Write an intro for this page above the generated block._
 | [`ENT:GetPart`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_parts.lua#L20)(`id`: `string`) -> [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part) | - |
 | [`ENT:GetParts`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_parts.lua#L25)() -> `table<string,`[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)`>` | - |
 | [`ENT:GetPower`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_power.lua#L4)() -> `boolean` | - |
-| [`ENT:GetScannerOn`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L27)(`id`: `integer`) -> `boolean` | - |
-| [`ENT:GetScannersOn`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L21)() -> `boolean` | - |
+| [`ENT:GetScannerOn`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L30)(`id`: `integer`) -> `boolean` | - |
+| [`ENT:GetScannersOn`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L24)() -> `boolean` | - |
 | [`ENT:GetScreensOn`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_interior_screens.lua#L21)() -> `boolean` | - |
 | [`ENT:GetSecurity`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_security.lua#L4)() -> `boolean` | - |
 | [`ENT:GetSequencesEnabled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_controlsequences.lua#L47)() -> `boolean` | - |
 | [`ENT:GetSphere`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_sphere.lua#L6)() -> [`Vector`](https://wiki.facepunch.com/gmod/Vector), `number` | - |
 | [`ENT:GetTeleportControlEnabled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L12)() -> `boolean` | - |
-| [`ENT:GetTimer`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_timer.lua#L21)(`id`: `string`) -> `table` | - |
+| [`ENT:GetTimer`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_timer.lua#L24)(`id`: `string`) -> `table` | - |
 | [`ENT:IsAprilFoolsEvent`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_events.lua#L4)() -> `boolean` | - |
 | [`ENT:IsChristmasEvent`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_events.lua#L14)() -> `boolean` | - |
 | [`ENT:IsHalloweenEvent`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_events.lua#L9)() -> `boolean` | - |
-| [`ENT:LoadFolder`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L244)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
+| [`ENT:LoadFolder`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L233)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
 | [`ENT:NotifyEvent`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_events.lua#L27)(`force`: `boolean?`, `all`: `boolean?`) | - |
 | [`ENT:OnMessage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/libraries/sh_message.lua#L39)(`name`: `string`, `func`: `fun(self: ``gmod_tardis_interior``, data: any, ply: Player)`) | - |
 | [`ENT:PlaySound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/libraries/sh_sound.lua#L6)(`opts`: `doors_sound_opts`) -> `doors_managed_sound?` | - |
-| [`ENT:RemoveHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L172)(`name`: `string`, `id`: `string`) | - |
+| [`ENT:RemoveHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L161)(`name`: `string`, `id`: `string`) | - |
 | [`ENT:SendMessage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/libraries/sh_message.lua#L11)(`name`: `string`, `data`: `table?`, `ply`: `Player?`) | - |
 | [`ENT:SetCloisters`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_cloisterbells.lua#L46)(`on`: `boolean`) | - |
 | [`ENT:SetConsoleEnabled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L20)(`on`: `boolean`) -> `boolean` | - |
@@ -56,20 +56,20 @@ _Write an intro for this page above the generated block._
 | [`ENT:SetHandbrakeControlEnabled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L28)(`on`: `boolean`) -> `boolean` | - |
 | [`ENT:SetPartInvisible`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_parts.lua#L40)(`id`: `string`, `invisible`: `boolean?`, `nofade`: `boolean?`) | - |
 | [`ENT:SetPower`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_power.lua#L25)(`on`: `boolean`) -> `boolean` | - |
-| [`ENT:SetScannerOn`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L52)(`id`: `integer`, `on`: `boolean`) -> `boolean` | - |
-| [`ENT:SetScannersOn`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L34)(`on`: `boolean`) -> `boolean` | - |
+| [`ENT:SetScannerOn`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L55)(`id`: `integer`, `on`: `boolean`) -> `boolean` | - |
+| [`ENT:SetScannersOn`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L37)(`on`: `boolean`) -> `boolean` | - |
 | [`ENT:SetScreensOn`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_interior_screens.lua#L27)(`on`: `boolean`) -> `boolean` | - |
 | [`ENT:SetSecurity`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_security.lua#L18)(`on`: `boolean`) -> `boolean` | - |
 | [`ENT:SetTeleportControlEnabled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L36)(`on`: `boolean`) -> `boolean` | - |
 | [`ENT:StopSounds`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/libraries/sh_sound.lua#L14)(`tag`: `string?`) | - |
-| [`ENT:Timer`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_timer.lua#L9)(`id`: `string`, `delay`: `number`, `action`: `function`) | - |
+| [`ENT:Timer`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_timer.lua#L12)(`id`: `string`, `delay`: `number`, `action`: `function`) | - |
 | [`ENT:ToggleCloisters`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_cloisterbells.lua#L51)() | - |
 | [`ENT:ToggleConsole`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L43)() -> `boolean` | - |
 | [`ENT:ToggleCustomBaseLightEnabled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/lighting/sh_baselight.lua#L34)() | - |
 | [`ENT:ToggleHandbrakeControl`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L49)() -> `boolean` | - |
 | [`ENT:TogglePower`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_power.lua#L18)() -> `boolean` | - |
-| [`ENT:ToggleScanner`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L72)(`id`: `integer`) -> `boolean` | - |
-| [`ENT:ToggleScanners`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L66)() -> `boolean` | - |
+| [`ENT:ToggleScanner`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L75)(`id`: `integer`) -> `boolean` | - |
+| [`ENT:ToggleScanners`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_scanner.lua#L69)() -> `boolean` | - |
 | [`ENT:ToggleScreens`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_interior_screens.lua#L36)() -> `boolean` | - |
 | [`ENT:ToggleSecurity`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_security.lua#L23)() -> `boolean` | - |
 | [`ENT:ToggleTeleportControl`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L55)() -> `boolean` | - |

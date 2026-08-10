@@ -429,7 +429,6 @@ Used in [`tardis_interior_sound_metadata`](#tardis_interior_sound_metadata).
 |-|-|-|-|-|
 | `demat` | `string?` | No | - |  |
 | `demat_damaged` | `string?` | No | - |  |
-| `demat_fast` | `string?` | No | - |  |
 | `demat_hads` | `string?` | No | - |  |
 | `demat_fail` | `string?` | No | - |  |
 | `demat_fail_loop` | `string?` | No | - |  |
@@ -437,10 +436,6 @@ Used in [`tardis_interior_sound_metadata`](#tardis_interior_sound_metadata).
 | `mat` | `string?` | No | - |  |
 | `mat_damaged` | `string?` | No | - |  |
 | `mat_fail` | `string?` | No | - |  |
-| `mat_fast` | `string?` | No | - |  |
-| `mat_damaged_fast` | `string?` | No | - |  |
-| `fullflight` | `string?` | No | - |  |
-| `fullflight_damaged` | `string?` | No | - |  |
 | `interrupt` | `string?` | No | - |  |
 
 ## `tardis_sound_power`

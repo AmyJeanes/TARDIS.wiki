@@ -29,15 +29,15 @@ _Write an intro for this page above the generated block._
 
 | Bind | Default Key | Runs on | Description |
 |-|-|-|-|
-| [Backward](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L37) | `S` | exterior (server) | - |
-| [Boost](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L72) | `Shift` | exterior (server) | Hold this key while flying to speed up |
-| [Down](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L65) | `Control` | exterior (server) | - |
-| [Forward](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L30) | `W` | exterior (server) | - |
-| [Left](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L44) | `A` | exterior (server) | - |
-| [Right](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L51) | `D` | exterior (server) | - |
-| [Rotate](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L79) | `Alt` | exterior (server) | Hold this key while using left and right to rotate |
-| [Spin Direction](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L86) | `Mouse Right` | exterior (server) | Changes which way the TARDIS rotates while flying |
-| [Up](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L58) | `Space` | exterior (server) | - |
+| [Backward](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L40) | `S` | exterior (server) | - |
+| [Boost](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L75) | `Shift` | exterior (server) | Hold this key while flying to speed up |
+| [Down](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L68) | `Control` | exterior (server) | - |
+| [Forward](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L33) | `W` | exterior (server) | - |
+| [Left](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L47) | `A` | exterior (server) | - |
+| [Right](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L54) | `D` | exterior (server) | - |
+| [Rotate](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L82) | `Alt` | exterior (server) | Hold this key while using left and right to rotate |
+| [Spin Direction](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L89) | `Mouse Right` | exterior (server) | Changes which way the TARDIS rotates while flying |
+| [Up](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L61) | `Space` | exterior (server) | - |
 | [Tracking](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_tracking.lua#L10) | `X` | exterior (client) | Hold to select an entity to track / follow |
 | [Track Rotation](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_tracking.lua#L33) | `T` | exterior (server) | Toggle tracking the target entities rotation |
 
@@ -67,9 +67,9 @@ _Write an intro for this page above the generated block._
 |-|-|-|-|
 | [Toggle Cloak](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L4) | `L` | exterior (server) | - |
 | [Destination](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_destination.lua#L9) | `H` | exterior (server) | Enter destination select state |
-| [Toggle Flight](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L4) | `R` | exterior (server) | - |
+| [Toggle Flight](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L7) | `R` | exterior (server) | - |
 | [Toggle Float](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_float.lua#L4) | `T` | exterior (server) | Lets the TARDIS fly as if there is no gravity |
-| [Toggle Handbrake](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L17) | `J` | exterior (server) | - |
+| [Toggle Handbrake](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L20) | `J` | exterior (server) | - |
 | [Toggle Physlock](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_physlock.lua#L3) | `G` | exterior (server) | Make the TARDIS constant and unmovable in space |
 | [Toggle Power](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_power.lua#L3) | `P` | exterior (server) | - |
 | [Open Screen](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_screen_ui.lua#L172) | `Mouse 3` | exterior (client) | Toggles the HUD screen |

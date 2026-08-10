@@ -182,11 +182,8 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 |-|-|-|-|-|
 | `SequenceSpeed` | `tardis_sequence_speed` | No | `0.77` |  |
 | `SequenceSpeedWarning` | `tardis_sequence_speed` | No | `0.6` |  |
-| `SequenceSpeedFast` | `tardis_sequence_speed` | No | `0.935` |  |
 | `SequenceSpeedHads` | `tardis_sequence_speed` | No | `1.8` |  |
-| `SequenceSpeedWarnFast` | `tardis_sequence_speed` | No | `0.97` |  |
 | `DematInterruptSpeed` | `number` | No | `5` |  |
-| `PrematDelayFast` | `number` | No | `1.9` |  |
 | `PrematDelay` | `number` | No | `8.5` |  |
 | `DematSequence` | `number[]` | No | `[200, 100, 150, 50, 100, 0]` |  |
 | `MatSequence` | `number[]` | No | `[50, 150, 100, 200, 150, 255]` |  |
@@ -195,10 +192,10 @@ Used in [`tardis_exterior_metadata`](#tardis_exterior_metadata).
 | `MatSequenceSaved` | `number[]?` | No | - |  |
 | `HadsDematSequenceSaved` | `number[]?` | No | - |  |
 | `DematSequenceDelays` | `number[]?` | No | - |  |
-| `DematFastSequenceDelays` | `number[]?` | No | - |  |
 | `DematHadsSequenceDelays` | `number[]?` | No | - |  |
 | `MatSequenceDelays` | `number[]?` | No | - |  |
-| `MatFastSequenceDelays` | `number[]?` | No | - |  |
+| `Crossfade` | [`tardis_teleport_crossfade`](#tardis_teleport_crossfade) | No | [`{...}`](#tardis_teleport_crossfade) | Use `tardis2_debug_crossfade` to configure |
+| `ThrottleReset` | `("finish"\|"jump"\|"none")?` | No | `"jump"` | When to return the throttle during a teleport:  `jump`: At the time of the teleport jump, just before mat starts  `finish`: When the tardis has finished landing after mat finishes  `none`: Disabled, never return the throttle automatically |
 
 ## `tardis_model_offset`
 
@@ -217,7 +214,6 @@ Used in [`tardis_exterior_sound_metadata`](#tardis_exterior_sound_metadata).
 |-|-|-|-|-|
 | `demat` | `string` | No | `"p00gie/tardis/base/demat.wav"` |  |
 | `demat_damaged` | `string` | No | `"drmatt/tardis/demat_damaged.wav"` |  |
-| `demat_fast` | `string` | No | `"p00gie/tardis/base/demat.wav"` |  |
 | `demat_hads` | `string` | No | `"p00gie/tardis/base/demat_hads.wav"` |  |
 | `demat_fail` | `string` | No | `"drmatt/tardis/demat_fail.wav"` |  |
 | `demat_fail_loop` | `string?` | No | - |  |
@@ -225,9 +221,16 @@ Used in [`tardis_exterior_sound_metadata`](#tardis_exterior_sound_metadata).
 | `mat` | `string` | No | `"p00gie/tardis/base/mat.wav"` |  |
 | `mat_damaged` | `string` | No | `"jeredek/tardis/mat_damaged.wav"` |  |
 | `mat_fail` | `string` | No | `"p00gie/tardis/mat_fail.wav"` |  |
-| `mat_fast` | `string` | No | `"p00gie/tardis/base/mat_fast.wav"` |  |
-| `mat_damaged_fast` | `string` | No | `"p00gie/tardis/base/mat_damaged_fast.wav"` |  |
-| `fullflight` | `string` | No | `"p00gie/tardis/base/full.wav"` |  |
-| `fullflight_damaged` | `string` | No | `"drmatt/tardis/full_damaged.wav"` |  |
 | `interrupt` | `string` | No | `"p00gie/tardis/base/repairfinish.wav"` |  |
+
+## `tardis_teleport_crossfade`
+
+Used in [`tardis_teleport`](#tardis_teleport).
+
+| Field | Type | Required | Default | Description |
+|-|-|-|-|-|
+| `MatStart` | `number` | No | `90` |  |
+| `MatFade` | `number` | No | `10` |  |
+| `DematStart` | `number` | No | `90` |  |
+| `DematFade` | `number` | No | `20` |  |
 <!-- END GENERATED API REFERENCE -->

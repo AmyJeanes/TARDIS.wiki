@@ -52,6 +52,7 @@ _Developer-facing debug convars and commands._
 
 | Command | Realm | Description |
 |-|-|-|
+| [`tardis2_debug_crossfade`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/cl_debug_crossfade.lua#L79) | Client | - |
 | [`tardis2_debug_func`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L44) | Shared | - |
 | [`tardis2_debug_health`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L210) | Shared | - |
 | [`tardis2_debug_minmax`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L240) | Shared | - |
