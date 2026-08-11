@@ -141,7 +141,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldDrawScanners`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/cl_scanner.lua#L15)() | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldDrawShadow`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L99)() | Server | `UpdateShadow()` |
 | [`ShouldDrawTips`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/cl_tips.lua#L192)() | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
-| [`ShouldEmitDoorSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_doors.lua#L373)() | Client | [`gmod_tardis`](gmod_tardis) |
+| [`ShouldEmitDoorSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_doors.lua#L380)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldFailDemat`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L124)(`force`: `boolean?`) | Server | [`gmod_tardis`](gmod_tardis) / `fun(success: boolean))?` / `Demat(pos:` |
 | [`ShouldFailMat`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L30)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle)) | Server | `fun(success: boolean))?` / [`gmod_tardis`](gmod_tardis) |
 | [`ShouldForceDemat`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L158)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle)) | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
@@ -181,8 +181,8 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`TeleportControlToggled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L37)(`on`: `boolean`) | Server | `SetTeleportControlEnabled(on:` |
 | [`TeleportPositionChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L214)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle`](https://wiki.facepunch.com/gmod/Angle), `phys_enable`: `boolean`) | Server | `ChangePosition(pos:` |
 | [`ThirdPerson`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_destination.lua#L276)(`ply`: `Player`, `false`) | Shared | `SelectDestination(ply:` / `PlayerThirdPerson(ply:` / [`gmod_tardis`](gmod_tardis) |
-| [`ToggleDoor`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_doors.lua#L48)(`true`) | Shared | `ToggleDoor(callback:` / [`gmod_tardis`](gmod_tardis) |
-| [`ToggleDoorReal`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_doors.lua#L43)(`doorstate`: `boolean`) | Shared | `ToggleDoor(callback:` / [`gmod_tardis`](gmod_tardis) |
+| [`ToggleDoor`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_doors.lua#L50)(`true`) | Shared | `ToggleDoor(callback:` / [`gmod_tardis`](gmod_tardis) |
+| [`ToggleDoorReal`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_doors.lua#L44)(`doorstate`: `boolean`) | Shared | `ToggleDoor(callback:` / [`gmod_tardis`](gmod_tardis) |
 | [`VortexEnabled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_vortex.lua#L32)(`pilot`: `Player`) | Shared | `IsVortexEnabled(pilot:` |
 | [`WarningToggled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_warning.lua#L20)(`on`: `boolean`) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 
