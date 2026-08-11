@@ -65,6 +65,7 @@ _Write an intro for this page above the generated block._
 
 | Bind | Default Key | Runs on | Description |
 |-|-|-|-|
+| [Toggle Auto-land](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_vortex.lua#L3) | `[` | exterior (server) | - |
 | [Toggle Cloak](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L4) | `L` | exterior (server) | - |
 | [Destination](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_destination.lua#L9) | `H` | exterior (server) | Enter destination select state |
 | [Toggle Flight](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L7) | `R` | exterior (server) | - |
@@ -72,7 +73,6 @@ _Write an intro for this page above the generated block._
 | [Toggle Handbrake](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L20) | `J` | exterior (server) | - |
 | [Toggle Physlock](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_physlock.lua#L3) | `G` | exterior (server) | Make the TARDIS constant and unmovable in space |
 | [Toggle Power](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_power.lua#L3) | `P` | exterior (server) | - |
-| [Open Screen](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_screen_ui.lua#L172) | `Mouse 3` | exterior (client) | Toggles the HUD screen |
+| [Open Screen](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_screen_ui.lua#L171) | `Mouse 3` | exterior (client) | Toggles the HUD screen |
 | [Toggle Door](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_thirdperson.lua#L3) | `F` | exterior (server) | - |
-| [Toggle Vortex](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_vortex.lua#L3) | `[` | exterior (server) | - |
 <!-- END GENERATED API REFERENCE -->
