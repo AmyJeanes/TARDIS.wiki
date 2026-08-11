@@ -59,7 +59,7 @@ _Write an intro for this page above the generated block._
 |-|-|-|-|
 | [Set](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_destination.lua#L84) | `Mouse Left` | exterior (client) | - |
 | [Demat](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L3) | `Mouse Left` | exterior | - |
-| [Mat](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L37) | `Mouse Left` | exterior (server) | - |
+| [Mat](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L38) | `Mouse Left` | exterior (server) | - |
 
 ## ThirdPerson
 

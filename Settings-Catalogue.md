@@ -73,20 +73,20 @@ _Write an intro for this page above the generated block._
 
 | Setting | Type | Default | Scope | Description |
 |-|-|-|-|-|
-| [Enable anti-gravs after flight interrupt](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L168) | bool | `true` | Per-player | Should anti-gravs be enabled automatically when flight mode is interrupted by handbrake or low artron energy? |
-| [Disable boost with opened doors](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L142) | bool | `false` | Per-player | Should the TARDIS boost stop working when doors are opened in flight? |
-| [Stop spinning with opened door](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L129) | bool | `true` | Per-player | Should the TARDIS stop spinning when doors are opened in flight? |
-| [Use walk key to enter third person](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L155) | bool | `true` | Per-player | Should the WALK ('ALT' by default) key be pressed to enter third person when pressing USE ('E' by default) key on the console? |
+| [Enable anti-gravs after flight interrupt](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L181) | bool | `true` | Per-player | Should anti-gravs be enabled automatically when flight mode is interrupted by handbrake or low artron energy? |
+| [Disable boost with opened doors](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L155) | bool | `false` | Per-player | Should the TARDIS boost stop working when doors are opened in flight? |
+| [Stop spinning with opened door](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L142) | bool | `true` | Per-player | Should the TARDIS stop spinning when doors are opened in flight? |
+| [Use walk key to enter third person](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L168) | bool | `true` | Per-player | Should the WALK ('ALT' by default) key be pressed to enter third person when pressing USE ('E' by default) key on the console? |
 
 ### Spawning the TARDIS
 
 | Setting | Type | Default | Scope | Description |
 |-|-|-|-|-|
-| [Spawn with legacy doors type](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L236) | bool | `false` | Per-player | TARDIS doors will teleport the player inside when clicked on (instead of opening) |
-| [No interior](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L223) | bool | `false` | Per-player | TARDIS will spawn without an interior when enabled |
-| [Randomize skins](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L197) | bool | `true` | Per-player | Whether or not TARDIS skin will be randomized when it's spawned |
-| [Prefer classic door interiors](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L184) | bool | `true` | Per-player | Whether classic (big) door versions of interiors will spawn by default |
-| [Use winter skins](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L210) | bool | `false` | Per-player | Whether or not winter TARDIS skins will be used while it's randomized |
+| [Spawn with legacy doors type](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L249) | bool | `false` | Per-player | TARDIS doors will teleport the player inside when clicked on (instead of opening) |
+| [No interior](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L236) | bool | `false` | Per-player | TARDIS will spawn without an interior when enabled |
+| [Randomize skins](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L210) | bool | `true` | Per-player | Whether or not TARDIS skin will be randomized when it's spawned |
+| [Prefer classic door interiors](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L197) | bool | `true` | Per-player | Whether classic (big) door versions of interiors will spawn by default |
+| [Use winter skins](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L223) | bool | `false` | Per-player | Whether or not winter TARDIS skins will be used while it's randomized |
 
 ### Teleport
 
@@ -95,6 +95,7 @@ _Write an intro for this page above the generated block._
 | [Destination - Demat on Set](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L89) | bool | `false` | Per-player | Should the TARDIS dematerialise immediately after destination is set? |
 | [Infinite Teleport Warning](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L115) | bool | `true` | Per-player | If enabled, the TARDIS will keep warning you about failed demat/mat until you fix the issue |
 | [Auto-Close Doors on Teleport](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L76) | bool | `false` | Per-player | Should TARDIS close doors automatically before demat/mat? |
+| [Aim Destination in Third Person](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L126) | bool | `true` | Per-player | Whether holding the demat key allows you to aim and set the TARDIS destination before dematerialising |
 | [Show Vortex](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/sh_miscellaneous.lua#L102) | bool | `true` | Per-player | Whether the vortex is shown during vortex flight |
 
 ## Performance
