@@ -35,7 +35,7 @@ _Write an intro for this page above the generated block._
 | [`TARDIS:ErrorMessage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_notifications.lua#L69)(`ply`: `Player`, `message`: `string`, `...`) | - |
 | [`TARDIS:GetBind`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_keybind.lua#L244)(`id`: `string`) -> `table?` | - |
 | [`TARDIS:GetBindKey`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_keybind.lua#L203)(`id`: `string`) -> `BUTTON_CODE?` | - |
-| [`TARDIS:GetBinds`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_keybind.lua#L237)() -> `table` | - |
+| [`TARDIS:GetBinds`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_keybind.lua#L237)() -> `{ [string] = table? }` | - |
 | [`TARDIS:GetBuildString`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/libraries/sh_version.lua#L122)() -> `string` | - |
 | [`TARDIS:GetControl`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_control.lua#L123)(`id`: `string`, `ent`: `(`[`gmod_tardis`](gmod_tardis)`\|`[`gmod_tardis_interior`](gmod_tardis_interior)`)?`) -> [`tardis_control?`](Controls-Reference#tardis_control) | - |
 | [`TARDIS:GetControls`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_control.lua#L115)() -> `table<string,`[`tardis_control`](Controls-Reference#tardis_control)`>` | - |
@@ -44,28 +44,28 @@ _Write an intro for this page above the generated block._
 | [`TARDIS:GetCustomSetting`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_customsettings.lua#L41)(`int_id`: `string`, `setting_id`: `string`, `ent`: [`Entity?`](https://wiki.facepunch.com/gmod/Entity), `default_val`: `any`) | - |
 | [`TARDIS:GetCustomSettings`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_customsettings.lua#L4)(`ent`: [`Entity?`](https://wiki.facepunch.com/gmod/Entity)) -> `table<string,table<string,any>>` | - |
 | [`TARDIS:GetEventName`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_events.lua#L46)(`event`: `integer?`, `id`: `boolean?`) -> `string?` | - |
-| [`TARDIS:GetExteriorCategories`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_exteriors.lua#L134)() -> `table` | - |
+| [`TARDIS:GetExteriorCategories`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_exteriors.lua#L134)() -> `{ [string] = { [string] = true } }` | - |
 | [`TARDIS:GetExteriorEnt`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_entities.lua#L64)(`ply`: `Player?`) -> [`gmod_tardis?`](gmod_tardis) | - |
 | [`TARDIS:GetExteriorEnts`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_entities.lua#L44)(`ply`: `Player?`) -> [`gmod_tardis`](gmod_tardis)`[]` | - |
-| [`TARDIS:GetExteriorIcon`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L385)(`id`: `string`, `config_override`: `table?`) -> `string?` | - |
+| [`TARDIS:GetExteriorIcon`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L386)(`id`: `string`, `config_override`: `table?`) -> `string?` | - |
 | [`TARDIS:GetExteriors`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_exteriors.lua#L129)() -> `table<string,table>` | - |
-| [`TARDIS:GetGUITheme`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_visgui_themes.lua#L79)(`id`: `string`) -> [`tardis_gui_theme?`](GUI-Themes-Reference#tardis_gui_theme) | - |
-| [`TARDIS:GetGUIThemeElement`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_visgui_themes.lua#L104)(`theme_id`: `(string\|table)`, `section`: `string`, `element`: `string?`, `no_defaults`: `boolean?`) -> `string?` | - |
-| [`TARDIS:GetGUIThemes`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_visgui_themes.lua#L72)() -> `table<string,`[`tardis_gui_theme`](GUI-Themes-Reference#tardis_gui_theme)`>` | - |
-| [`TARDIS:GetIcon`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L335)(`category`: `string`, `id`: `string`, `config_override`: `table?`) -> `string?` | - |
+| [`TARDIS:GetGUITheme`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_visgui_themes.lua#L81)(`id`: `string`) -> [`tardis_gui_theme?`](GUI-Themes-Reference#tardis_gui_theme) | - |
+| [`TARDIS:GetGUIThemeElement`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_visgui_themes.lua#L107)(`theme_id`: `(string\|table)`, `section`: `string`, `element`: `string?`, `no_defaults`: `boolean?`) -> `string?` | - |
+| [`TARDIS:GetGUIThemes`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_visgui_themes.lua#L74)() -> `table<string,`[`tardis_gui_theme`](GUI-Themes-Reference#tardis_gui_theme)`>` | - |
+| [`TARDIS:GetIcon`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L336)(`category`: `string`, `id`: `string`, `config_override`: `table?`) -> `string?` | - |
 | [`TARDIS:GetIconPack`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L146)(`id`: `string`) -> [`tardis_icon_pack?`](Icon-Packs-Reference#tardis_icon_pack) | - |
 | [`TARDIS:GetIconPacks`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L139)() -> `table<string,`[`tardis_icon_pack`](Icon-Packs-Reference#tardis_icon_pack)`>` | - |
 | [`TARDIS:GetInterior`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L876)(`id`: `string`) -> [`tardis_metadata?`](Interior-Reference#tardis_metadata) | - |
 | [`TARDIS:GetInteriorEnt`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_entities.lua#L73)(`ply`: `Player?`) -> [`gmod_tardis_interior?`](gmod_tardis_interior) | - |
 | [`TARDIS:GetInteriorEnts`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_entities.lua#L54)(`ply`: `Player?`) -> [`gmod_tardis_interior`](gmod_tardis_interior)`[]` | - |
-| [`TARDIS:GetInteriorIcon`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L393)(`id`: `string`, `config_override`: `table?`) -> `string?` | - |
+| [`TARDIS:GetInteriorIcon`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L394)(`id`: `string`, `config_override`: `table?`) -> `string?` | - |
 | [`TARDIS:GetInteriors`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L869)() -> `table<string,`[`tardis_metadata`](Interior-Reference#tardis_metadata)`>` | - |
 | [`TARDIS:GetKeyName`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_keybind.lua#L175)(`key`: `BUTTON_CODE?`) -> `string?` | - |
 | [`TARDIS:GetLanguage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_localization.lua#L194)() -> `string` | - |
 | [`TARDIS:GetLanguages`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_localization.lua#L259)() -> `{ [string] = { Name = string, Base = string?, Extends = string?, Phrases = table<string,string>, ... }, ... }` | - |
 | [`TARDIS:GetLocalPos`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_helper.lua#L19)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `ply`: `Player?`) -> [`Vector?`](https://wiki.facepunch.com/gmod/Vector), [`Angle?`](https://wiki.facepunch.com/gmod/Angle) | - |
 | [`TARDIS:GetMainVersionId`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_versions.lua#L125)(`int_id`: `string?`) -> `string?` | - |
-| [`TARDIS:GetMissingIcon`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L355)(`category`: `string`, `config_override`: `table?`) -> `string?` | - |
+| [`TARDIS:GetMissingIcon`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L356)(`category`: `string`, `config_override`: `table?`) -> `string?` | - |
 | [`TARDIS:GetPart`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L640)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `id`: `string`) -> [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part) | - |
 | [`TARDIS:GetParts`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L654)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) -> `(false\|table<string,`[`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)`>)?` | - |
 | [`TARDIS:GetPhrase`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_localization.lua#L27)(`phrase`: `string?`, `...`) -> `string` | - |
@@ -74,13 +74,13 @@ _Write an intro for this page above the generated block._
 | [`TARDIS:GetSetting`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_settings.lua#L183)(`id`: `string`, `src`: [`Entity?`](https://wiki.facepunch.com/gmod/Entity), `no_default`: `boolean?`) | - |
 | [`TARDIS:GetSettingData`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_settings.lua#L79)(`id`: `string`) -> [`tardis_setting`](Settings-Reference#tardis_setting) | - |
 | [`TARDIS:GetSettingsData`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_settings.lua#L84)() -> `table<string,`[`tardis_setting`](Settings-Reference#tardis_setting)`>` | - |
-| [`TARDIS:GetSpawnIcon`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L377)(`id`: `string`, `config_override`: `table?`) -> `string?` | - |
+| [`TARDIS:GetSpawnIcon`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L378)(`id`: `string`, `config_override`: `table?`) -> `string?` | - |
 | [`TARDIS:GetTARDISName`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L883)(`metadata`: [`tardis_metadata`](Interior-Reference#tardis_metadata)) -> `string` | - |
 | [`TARDIS:GetTipStyle`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_tip_styles.lua#L33)(`id`: `string`) -> [`tardis_tip`](Tips-Reference#tardis_tip) | - |
 | [`TARDIS:GetTipStyles`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_tip_styles.lua#L26)() -> `table<string,`[`tardis_tip`](Tips-Reference#tardis_tip)`>` | - |
 | [`TARDIS:GetVersion`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/libraries/sh_version.lua#L72)() -> `tardis_version` | - |
 | [`TARDIS:GetVersionString`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/libraries/sh_version.lua#L115)(`version`: `tardis_version?`) -> `string` | - |
-| [`TARDIS:HUDScreen`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_screen_ui.lua#L345)(`window`: [`Panel?`](https://wiki.facepunch.com/gmod/Panel)) | - |
+| [`TARDIS:HUDScreen`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_screen_ui.lua#L346)(`window`: [`Panel?`](https://wiki.facepunch.com/gmod/Panel)) | - |
 | [`TARDIS:ImportExterior`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_exteriors.lua#L54)(`int_id`: `string`, `import_options`: `table?`) -> `boolean` | supported import_options:     ext_id     base     name     category     modify_func |
 | [`TARDIS:IsBindDown`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_keybind.lua#L284)(`id`: `string`) -> `boolean?` | - |
 | [`TARDIS:IsBindDown`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_keybind.lua#L47)(`ply`: `Player`, `id`: `string`) -> `boolean?` | - |
@@ -102,7 +102,7 @@ _Write an intro for this page above the generated block._
 | [`TARDIS:PopToScreen`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_screen_ui.lua#L79)(`name`: `string`, `ply`: `Player?`) | - |
 | [`TARDIS:RemoveControl`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_control.lua#L110)(`id`: `string`) | - |
 | [`TARDIS:RemoveCustomMusic`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/screens/cl_screen_music.lua#L76)(`index`: `integer`) | - |
-| [`TARDIS:RemoveHUDScreen`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_screen_ui.lua#L321)() | - |
+| [`TARDIS:RemoveHUDScreen`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_screen_ui.lua#L322)() | - |
 | [`TARDIS:RemoveKeyBind`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_keybind.lua#L57)(`id`: `string`) | - |
 | [`TARDIS:RemoveKeyBind`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_keybind.lua#L221)(`id`: `string`) | - |
 | [`TARDIS:RemoveLocation`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/cl_savedlocations.lua#L78)(`map`: `string`, `index`: `integer`) | - |
@@ -123,6 +123,6 @@ _Write an intro for this page above the generated block._
 | [`TARDIS:StatusMessage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_notifications.lua#L79)(`ply`: `Player`, `name`: `string`, `condition`: `boolean`, `enabled_msg`: `string?`, `disabled_msg`: `string?`) | - |
 | [`TARDIS:ToggleCustomSetting`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_customsettings.lua#L107)(`int_id`: `string`, `setting_id`: `string`) | - |
 | [`TARDIS:ToggleFavoriteInt`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_customsettings.lua#L134)(`id`: `string`) | - |
-| [`TARDIS:TogglePart`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L971)(`part`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)) | - |
+| [`TARDIS:TogglePart`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L972)(`part`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)) | - |
 | [`TARDIS:UpdateLanguage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_localization.lua#L202)() | - |
 <!-- END GENERATED API REFERENCE -->
