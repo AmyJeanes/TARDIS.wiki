@@ -7,13 +7,13 @@ _Write an intro for this page above the generated block._
 
 | Function | Description |
 |-|-|
-| [`ENT:AddHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L152)(`name`: `string`, `id`: `string`, `func`: `fun(self: ``gmod_tardis_interior``, ...)`) | Hook system for modules |
+| [`ENT:AddHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L112)(`name`: `string`, `id`: `string`, `func`: `fun(self: ``gmod_tardis_interior``, ...)`) | Hook system for modules |
 | [`ENT:ApplyLightState`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/lighting/sh_lights.lua#L232)(`state`: `string`) | - |
 | [`ENT:ApplyTextureSet`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_textures.lua#L3)(`set_id`: `string`) | - |
-| [`ENT:CallClientCommonHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L275)(`name`: `string`, `...`) | - |
-| [`ENT:CallClientHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L269)(`name`: `string`, `...`) | - |
-| [`ENT:CallCommonHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L182)(`name`: `string`, `...`) | - |
-| [`ENT:CallHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L190)(`name`: `string`, `...`) | - |
+| [`ENT:CallClientCommonHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L235)(`name`: `string`, `...`) | - |
+| [`ENT:CallClientHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L229)(`name`: `string`, `...`) | - |
+| [`ENT:CallCommonHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L142)(`name`: `string`, `...`) | - |
+| [`ENT:CallHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L150)(`name`: `string`, `...`) | - |
 | [`ENT:CancelTimer`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_timer.lua#L18)(`id`: `string`) | - |
 | [`ENT:ChangeTexture`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_textures.lua#L28)(`part_id`: `string`, `value`: `(integer\|string)`, `material`: `string?`, `prefix`: `string?`) | Usage examples:         self:ChangeTexture(id, <submaterial_no>, <material>)         self:ChangeTexture(id, <material>)         self:ChangeTexture(id, <skin_no>) |
 | [`ENT:CheckSecurity`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_security.lua#L11)(`ply`: `Player`) -> `boolean` | - |
@@ -41,11 +41,11 @@ _Write an intro for this page above the generated block._
 | [`ENT:IsAprilFoolsEvent`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_events.lua#L4)() -> `boolean` | - |
 | [`ENT:IsChristmasEvent`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_events.lua#L14)() -> `boolean` | - |
 | [`ENT:IsHalloweenEvent`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_events.lua#L9)() -> `boolean` | - |
-| [`ENT:LoadFolder`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L234)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
+| [`ENT:LoadFolder`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L194)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
 | [`ENT:NotifyEvent`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_events.lua#L27)(`force`: `boolean?`, `all`: `boolean?`) | - |
 | [`ENT:OnMessage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/libraries/sh_message.lua#L39)(`name`: `string`, `func`: `fun(self: ``gmod_tardis_interior``, data: any, ply: Player)`) | - |
 | [`ENT:PlaySound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/libraries/sh_sound.lua#L6)(`opts`: `doors_sound_opts`) -> `doors_managed_sound?` | - |
-| [`ENT:RemoveHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L162)(`name`: `string`, `id`: `string`) | - |
+| [`ENT:RemoveHook`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/shared.lua#L122)(`name`: `string`, `id`: `string`) | - |
 | [`ENT:SendMessage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/libraries/sh_message.lua#L11)(`name`: `string`, `data`: `table?`, `ply`: `Player?`) | - |
 | [`ENT:SetCloisters`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_cloisterbells.lua#L46)(`on`: `boolean`) | - |
 | [`ENT:SetConsoleEnabled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L20)(`on`: `boolean`) -> `boolean` | - |
