@@ -28,7 +28,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`CanRepair`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_redecorate.lua#L26)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`CanStartControlSequence`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_controlsequences.lua#L80)(`id`: `string`) | Shared | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`CanToggleAutoland`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_vortex.lua#L43)(`force`: `boolean?`) | Shared | [`gmod_tardis`](gmod_tardis) |
-| [`CanToggleCloak`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L38)() | Server | [`gmod_tardis`](gmod_tardis) |
+| [`CanToggleCloak`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L40)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`CanToggleDoor`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_doors.lua#L31)(`doorstate`: `boolean`) | Server | [`gmod_tardis`](gmod_tardis) |
 | [`CanToggleHandbrake`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_handbrake.lua#L22)() | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`CanTogglePower`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_power.lua#L51)(`on`: `boolean`) | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
@@ -52,9 +52,9 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`CanUseTardisControl`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_control.lua#L150)(`control`: [`tardis_control`](Controls-Reference#tardis_control), `ply`: `Player`, `part`: [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part)) | Shared | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ChameleonAnimationFinished`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_chameleon.lua#L94)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ChameleonAnimationStarted`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_chameleon.lua#L71)() | Client | [`gmod_tardis`](gmod_tardis) |
-| [`CloakAnimationFinished`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L135)() | Client | [`gmod_tardis`](gmod_tardis) |
-| [`CloakAnimationStarted`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L141)() | Client | [`gmod_tardis`](gmod_tardis) |
-| [`CloakToggled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L43)(`on`: `boolean`) | Server | [`gmod_tardis`](gmod_tardis) |
+| [`CloakAnimationFinished`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L161)() | Client | [`gmod_tardis`](gmod_tardis) |
+| [`CloakAnimationStarted`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L167)() | Client | [`gmod_tardis`](gmod_tardis) |
+| [`CloakToggled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L45)(`on`: `boolean`) | Server | [`gmod_tardis`](gmod_tardis) |
 | [`ConsoleToggled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_toggle_console.lua#L21)(`on`: `boolean`) | Server | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`DataChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/libraries/sh_data.lua#L60)(`key`: `string`, `value`: `T`) | Shared | [`gmod_tardis`](gmod_tardis) |
 | [`DataLoaded`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/libraries/sh_data.lua#L34)() | Client | [`gmod_tardis`](gmod_tardis) |
@@ -139,7 +139,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldDrawProjectedLight`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/cl_projectedlight.lua#L126)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldDrawScanner`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/cl_scanner.lua#L18)(`k`: `integer`) | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldDrawScanners`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/cl_scanner.lua#L15)() | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
-| [`ShouldDrawShadow`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L99)() | Server | [`gmod_tardis`](gmod_tardis) |
+| [`ShouldDrawShadow`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L101)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldDrawTips`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/cl_tips.lua#L192)() | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldEmitDoorSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_doors.lua#L377)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldFailDemat`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L124)(`force`: `boolean?`) | Server | [`gmod_tardis`](gmod_tardis) |
@@ -151,9 +151,9 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldNotPlayLandingSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_falling.lua#L29)() | Server | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldNotPulseLight`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_exterior_light.lua#L65)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldNotRenderPortal`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/sh_portals.lua#L21)(`self`: [`gmod_tardis_interior`](gmod_tardis_interior), `portal`: `linked_portal_door`, `exit`: `linked_portal_door`, `origin`: [`Vector`](https://wiki.facepunch.com/gmod/Vector)) | Client | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
-| [`ShouldPlayDematSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L505)(`false`) | Client | [`gmod_tardis`](gmod_tardis) |
+| [`ShouldPlayDematSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L509)(`false`) | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldPlayLandingSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_falling.lua#L29)() | Server | [`gmod_tardis`](gmod_tardis) |
-| [`ShouldPlayMatSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L554)(`false`) | Client | [`gmod_tardis`](gmod_tardis) |
+| [`ShouldPlayMatSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L558)(`false`) | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldPulseLight`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_exterior_light.lua#L64)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldRegenShields`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_shields.lua#L84)() | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldStartFire`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_effects.lua#L104)() | Server | [`gmod_tardis`](gmod_tardis) |

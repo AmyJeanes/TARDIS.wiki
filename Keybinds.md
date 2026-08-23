@@ -66,7 +66,7 @@ _Write an intro for this page above the generated block._
 | Bind | Default Key | Runs on | Description |
 |-|-|-|-|
 | [Toggle Auto-land](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_vortex.lua#L3) | `[` | exterior (server) | - |
-| [Toggle Cloak](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L4) | `L` | exterior (server) | - |
+| [Toggle Cloak](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L6) | `L` | exterior (server) | - |
 | [Destination](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_destination.lua#L9) | `H` | exterior (server) | Enter destination select state |
 | [Toggle Flight](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_flight.lua#L7) | `R` | exterior (server) | - |
 | [Toggle Float](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_float.lua#L4) | `T` | exterior (server) | Lets the TARDIS fly as if there is no gravity |
