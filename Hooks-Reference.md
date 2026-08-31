@@ -116,7 +116,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`PreScannerRender`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/cl_scanner.lua#L36)() | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`PreTeleportPositionChange`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_main.lua#L210)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle`](https://wiki.facepunch.com/gmod/Angle), `phys_enable`: `boolean`) | Server | [`gmod_tardis`](gmod_tardis) |
 | [`RandomDestinationSet`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_destination.lua#L261)(`randomLocation`: [`Vector`](https://wiki.facepunch.com/gmod/Vector)) | Server | [`gmod_tardis`](gmod_tardis) |
-| [`RandomizeTips`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/cl_tips.lua#L214)() | Client | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
+| [`RandomizeTips`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/cl_tips.lua#L207)() | Client | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`RedecorateToggled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_redecorate.lua#L51)(`on`: `true`) | Server | [`gmod_tardis`](gmod_tardis) |
 | [`RepairCancelled`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_repair.lua#L53)() | Server | [`gmod_tardis`](gmod_tardis) / [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`RepairFinished`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_repair.lua#L91)() | Server | [`gmod_tardis`](gmod_tardis) |
@@ -140,7 +140,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`ShouldDrawScanner`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/cl_scanner.lua#L18)(`k`: `integer`) | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldDrawScanners`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/cl_scanner.lua#L15)() | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldDrawShadow`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_cloak.lua#L101)() | Server | [`gmod_tardis`](gmod_tardis) |
-| [`ShouldDrawTips`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/cl_tips.lua#L192)() | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
+| [`ShouldDrawTips`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/cl_tips.lua#L185)() | Client | [`gmod_tardis_interior`](gmod_tardis_interior) |
 | [`ShouldEmitDoorSound`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/sh_doors.lua#L377)() | Client | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldFailDemat`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L124)(`force`: `boolean?`) | Server | [`gmod_tardis`](gmod_tardis) |
 | [`ShouldFailMat`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/sh_tp_failed.lua#L30)(`pos`: [`Vector?`](https://wiki.facepunch.com/gmod/Vector), `ang`: [`Angle?`](https://wiki.facepunch.com/gmod/Angle)) | Server | [`gmod_tardis`](gmod_tardis) |
