@@ -119,7 +119,7 @@ _Write an intro for this page above the generated block._
 | [`TARDIS:ShouldUseClassicDoors`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_versions.lua#L34)(`ent`: [`Entity?`](https://wiki.facepunch.com/gmod/Entity)) -> `boolean` | - |
 | [`TARDIS:SkipEvent`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_events.lua#L67)() | - |
 | [`TARDIS:SpawnByID`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_spawnmenu.lua#L3)(`id`: `string`) | - |
-| [`TARDIS:SpawnTARDIS`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_spawn_tardis.lua#L40)(`ply`: `Player`, `customData`: `table`, `force`: `boolean?`) -> [`gmod_tardis?`](gmod_tardis) | - |
+| [`TARDIS:SpawnTARDIS`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_spawn_tardis.lua#L31)(`ply`: `Player`, `customData`: `table`, `force`: `boolean?`) -> [`gmod_tardis?`](gmod_tardis) | - |
 | [`TARDIS:StatusMessage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_notifications.lua#L79)(`ply`: `Player`, `name`: `string`, `condition`: `boolean`, `enabled_msg`: `string?`, `disabled_msg`: `string?`) | - |
 | [`TARDIS:ToggleCustomSetting`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_customsettings.lua#L107)(`int_id`: `string`, `setting_id`: `string`) | - |
 | [`TARDIS:ToggleFavoriteInt`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_customsettings.lua#L134)(`id`: `string`) | - |
