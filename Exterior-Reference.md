@@ -22,6 +22,7 @@ Used in [`tardis_metadata`](Interior-Reference#tardis_metadata).
 | `Fallback` | [`tardis_exterior_fallback`](#tardis_exterior_fallback) | No | [`{...}`](#tardis_exterior_fallback) |  |
 | `Light` | [`tardis_exterior_light`](#tardis_exterior_light) | No | [`{...}`](#tardis_exterior_light) |  |
 | `ProjectedLight` | [`tardis_projected_light`](#tardis_projected_light) | No | [`{...}`](#tardis_projected_light) |  |
+| `Lamps` | [`tardis_lamp`](Interior-Reference#tardis_lamp)`[]?` | No | - |  |
 | `Sounds` | [`tardis_exterior_sound_metadata`](#tardis_exterior_sound_metadata) | No | [`{...}`](#tardis_exterior_sound_metadata) |  |
 | `Chameleon` | [`tardis_chameleon`](#tardis_chameleon) | No | [`{...}`](#tardis_chameleon) |  |
 | `LockedDoor` | [`tardis_locked_door`](#tardis_locked_door) | No | [`{...}`](#tardis_locked_door) |  |

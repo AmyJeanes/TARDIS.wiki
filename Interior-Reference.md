@@ -358,7 +358,7 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 
 ## `tardis_lamp`
 
-Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
+Used in [`tardis_interior_metadata`](#tardis_interior_metadata), [`tardis_exterior_metadata`](Exterior-Reference#tardis_exterior_metadata).
 
 | Field | Type | Required | Default | Description |
 |-|-|-|-|-|
@@ -366,6 +366,8 @@ Used in [`tardis_interior_metadata`](#tardis_interior_metadata).
 | `color` | [`Color`](https://wiki.facepunch.com/gmod/Color) | Yes | - |  |
 | `texture` | `string?` | No | - |  |
 | `fov` | `number?` | No | - |  |
+| `horizfov` | `number?` | No | - | Shadows only line up when this matches `vertfov` |
+| `vertfov` | `number?` | No | - | Shadows only line up when this matches `horizfov` |
 | `distance` | `number?` | No | - |  |
 | `brightness` | `number?` | No | - |  |
 | `ang` | [`Angle?`](https://wiki.facepunch.com/gmod/Angle) | No | - |  |

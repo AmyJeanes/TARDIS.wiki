@@ -43,7 +43,7 @@ _Developer-facing debug convars and commands._
 |-|-|-|-|-|
 | [`tardis2_debug`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua) | `0` | `FCVAR_ARCHIVE` `FCVAR_REPLICATED` | Shared | TARDIS - debug enabled |
 | [`tardis2_debug_chat`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua) | `0` | `FCVAR_ARCHIVE` `FCVAR_REPLICATED` | Shared | TARDIS - print debug to chat as well |
-| [`tardis2_debug_lamps`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_interior/modules/lighting/sh_debug_lamps.lua#L1) | `0` | `FCVAR_ARCHIVE` | Shared | TARDIS - enable debugging interior lamps |
+| [`tardis2_debug_lamps`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua) | `0` | `FCVAR_ARCHIVE` `FCVAR_REPLICATED` | Shared | TARDIS - spawn editable stand-ins for interior and exterior lamps |
 | [`tardis2_debug_projectedlight`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/cl_debug_projectedlight.lua#L3) | `0` | `FCVAR_ARCHIVE` | Client | Draw the exterior projected light details for debugging |
 | [`tardis2_debug_textures`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua) | `0` | `FCVAR_ARCHIVE` `FCVAR_REPLICATED` | Shared | TARDIS - print the texture list in TextureSet format |
 | [`tardis2_debug_tips`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua) | `0` | `FCVAR_ARCHIVE` `FCVAR_REPLICATED` | Shared | TARDIS - generate tip code when using the part |
@@ -54,17 +54,17 @@ _Developer-facing debug convars and commands._
 | Command | Realm | Description |
 |-|-|-|
 | [`tardis2_debug_crossfade`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis/modules/teleport/cl_debug_crossfade.lua#L79) | Client | - |
-| [`tardis2_debug_health`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L161) | Shared | - |
-| [`tardis2_debug_minmax`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L191) | Shared | - |
-| [`tardis2_debug_ply_pos`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L184) | Shared | - |
+| [`tardis2_debug_health`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L162) | Shared | - |
+| [`tardis2_debug_minmax`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L192) | Shared | - |
+| [`tardis2_debug_ply_pos`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L185) | Shared | - |
 | [`tardis2_debug_pointer`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_debug_pointer/shared.lua#L38) | Shared | - |
 | [`tardis2_debug_pointer_clear`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_debug_pointer/shared.lua#L26) | Shared | - |
 | [`tardis2_debug_pointer_color`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_debug_pointer/shared.lua#L32) | Shared | - |
 | [`tardis2_debug_portals`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug_portals.lua#L419) | Shared | - |
-| [`tardis2_debug_power`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L177) | Shared | - |
-| [`tardis2_debug_shields`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L169) | Shared | - |
-| [`tardis2_debug_tips_print`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L46) | Shared | - |
-| [`tardis2_debug_tips_reset`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L53) | Shared | - |
-| [`tardis2_debug_warning`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L127) | Shared | - |
+| [`tardis2_debug_power`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L178) | Shared | - |
+| [`tardis2_debug_shields`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L170) | Shared | - |
+| [`tardis2_debug_tips_print`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L47) | Shared | - |
+| [`tardis2_debug_tips_reset`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L54) | Shared | - |
+| [`tardis2_debug_warning`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_debug.lua#L128) | Shared | - |
 | [`tardis2_pointer_debug`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/entities/gmod_tardis_debug_pointer/shared.lua#L488) | Shared | - |
 <!-- END GENERATED API REFERENCE -->

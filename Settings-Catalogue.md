@@ -107,7 +107,7 @@ _Write an intro for this page above the generated block._
 | [Projected Door Exterior Light](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/cl_performance.lua#L77) | bool | `true` | Client | Should light shine out through the doors when they're open? |
 | [Interior Extra Lights](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/cl_performance.lua#L15) | bool | `true` | Client | Have more than one light source per interior |
 | [Enable GUI animations](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/cl_performance.lua#L101) | bool | `true` | Client | Whether the elements of the UI should have animations |
-| [Interior Lamps](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/cl_performance.lua#L27) | bool | `true` | Client | Enable additional interior lamps |
+| [Interior & Exterior Lamps](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/cl_performance.lua#L27) | bool | `true` | Client | Enable lamps in interiors and on exteriors |
 | [Lighting Override](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/cl_performance.lua#L3) | bool | `true` | Client | Better interior lighting independent from the map ambience.
 May cause performance drops on lower end systems. |
 | [Door Close Distance](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/settings/cl_performance.lua#L51) | number | `1000` (350-5000) | Client | The distance at which the door automatically closes |
