@@ -68,6 +68,7 @@ Used in [`tardis_metadata`](#tardis_metadata).
 | `CustomHooks` | `{...}[]?` | No | - |  |
 | `RequireLightOverride` | `boolean?` | No | - |  |
 | `RequireHighModelDetail` | `boolean?` | No | - |  |
+| `RequireHighShadowDetail` | `boolean?` | No | - |  |
 | `BreakdownEffectPos` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No | - |  |
 | `Sequences` | `string?` | No | - |  |
 | `PortalNoCollide` | `boolean?` | No | - |  |

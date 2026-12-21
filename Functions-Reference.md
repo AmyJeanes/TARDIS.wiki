@@ -15,7 +15,7 @@ _Write an intro for this page above the generated block._
 | [`TARDIS:AddExterior`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_exteriors.lua#L33)(`exterior`: [`tardis_exterior_metadata`](Exterior-Reference#tardis_exterior_metadata)) | - |
 | [`TARDIS:AddGUITheme`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_visgui_themes.lua#L26)(`theme`: [`tardis_gui_theme`](GUI-Themes-Reference#tardis_gui_theme)) | - |
 | [`TARDIS:AddIconPack`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L159)(`iconpack`: [`tardis_icon_pack`](Icon-Packs-Reference#tardis_icon_pack)) | - |
-| [`TARDIS:AddInterior`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L700)(`interior`: [`tardis_metadata`](Interior-Reference#tardis_metadata)) | - |
+| [`TARDIS:AddInterior`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L701)(`interior`: [`tardis_metadata`](Interior-Reference#tardis_metadata)) | - |
 | [`TARDIS:AddInteriorTemplate`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_templates.lua#L244)(`id`: `string`, `template`: [`tardis_metadata`](Interior-Reference#tardis_metadata)) | - |
 | [`TARDIS:AddKeyBind`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_keybind.lua#L212)(`id`: `string`, `data`: `table`) | - |
 | [`TARDIS:AddKeyBind`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_keybind.lua#L35)(`id`: `string`, `data`: `table`) | - |
@@ -55,11 +55,11 @@ _Write an intro for this page above the generated block._
 | [`TARDIS:GetIcon`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L336)(`category`: `string`, `id`: `string`, `config_override`: `table?`) -> `string?` | - |
 | [`TARDIS:GetIconPack`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L146)(`id`: `string`) -> [`tardis_icon_pack?`](Icon-Packs-Reference#tardis_icon_pack) | - |
 | [`TARDIS:GetIconPacks`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L139)() -> `table<string,`[`tardis_icon_pack`](Icon-Packs-Reference#tardis_icon_pack)`>` | - |
-| [`TARDIS:GetInterior`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L879)(`id`: `string`) -> [`tardis_metadata?`](Interior-Reference#tardis_metadata) | - |
+| [`TARDIS:GetInterior`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L880)(`id`: `string`) -> [`tardis_metadata?`](Interior-Reference#tardis_metadata) | - |
 | [`TARDIS:GetInteriorEnt`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_entities.lua#L73)(`ply`: `Player?`) -> [`gmod_tardis_interior?`](gmod_tardis_interior) | - |
 | [`TARDIS:GetInteriorEnts`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_entities.lua#L54)(`ply`: `Player?`) -> [`gmod_tardis_interior`](gmod_tardis_interior)`[]` | - |
 | [`TARDIS:GetInteriorIcon`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L394)(`id`: `string`, `config_override`: `table?`) -> `string?` | - |
-| [`TARDIS:GetInteriors`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L872)() -> `table<string,`[`tardis_metadata`](Interior-Reference#tardis_metadata)`>` | - |
+| [`TARDIS:GetInteriors`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L873)() -> `table<string,`[`tardis_metadata`](Interior-Reference#tardis_metadata)`>` | - |
 | [`TARDIS:GetKeyName`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_keybind.lua#L175)(`key`: `BUTTON_CODE?`) -> `string?` | - |
 | [`TARDIS:GetLanguage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_localization.lua#L194)() -> `string` | - |
 | [`TARDIS:GetLanguages`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_localization.lua#L259)() -> `{ [string] = { Name = string, Base = string?, Extends = string?, Phrases = table<string,string>, ... }, ... }` | - |
@@ -75,7 +75,7 @@ _Write an intro for this page above the generated block._
 | [`TARDIS:GetSettingData`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_settings.lua#L79)(`id`: `string`) -> [`tardis_setting`](Settings-Reference#tardis_setting) | - |
 | [`TARDIS:GetSettingsData`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_settings.lua#L84)() -> `table<string,`[`tardis_setting`](Settings-Reference#tardis_setting)`>` | - |
 | [`TARDIS:GetSpawnIcon`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L378)(`id`: `string`, `config_override`: `table?`) -> `string?` | - |
-| [`TARDIS:GetTARDISName`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L886)(`metadata`: [`tardis_metadata`](Interior-Reference#tardis_metadata)) -> `string` | - |
+| [`TARDIS:GetTARDISName`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L887)(`metadata`: [`tardis_metadata`](Interior-Reference#tardis_metadata)) -> `string` | - |
 | [`TARDIS:GetTipStyle`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_tip_styles.lua#L33)(`id`: `string`) -> [`tardis_tip`](Tips-Reference#tardis_tip) | - |
 | [`TARDIS:GetTipStyles`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_tip_styles.lua#L26)() -> `table<string,`[`tardis_tip`](Tips-Reference#tardis_tip)`>` | - |
 | [`TARDIS:GetVersion`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/libraries/sh_version.lua#L72)() -> `tardis_version` | - |
@@ -93,7 +93,7 @@ _Write an intro for this page above the generated block._
 | [`TARDIS:NewExterior`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_exteriors.lua#L27)() -> [`tardis_exterior_metadata`](Exterior-Reference#tardis_exterior_metadata) | Functionally identical to E = {} but gives proper type checking for exteriors |
 | [`TARDIS:NewGUITheme`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_visgui_themes.lua#L20)() -> [`tardis_gui_theme`](GUI-Themes-Reference#tardis_gui_theme) | Functionally identical to {} but gives proper type checking for GUI themes |
 | [`TARDIS:NewIconPack`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_icons.lua#L153)() -> [`tardis_icon_pack`](Icon-Packs-Reference#tardis_icon_pack) | Functionally identical to {} but gives proper type checking for icon packs |
-| [`TARDIS:NewInterior`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L694)() -> [`tardis_metadata`](Interior-Reference#tardis_metadata) | Functionally identical to T = {} but gives proper type checking for interiors |
+| [`TARDIS:NewInterior`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L695)() -> [`tardis_metadata`](Interior-Reference#tardis_metadata) | Functionally identical to T = {} but gives proper type checking for interiors |
 | [`TARDIS:NewInteriorTemplate`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_templates.lua#L237)(`def`: `table`) -> [`tardis_metadata`](Interior-Reference#tardis_metadata) | Types a partial template literal as tardis_metadata without literal-checking it (templates are partial metadata merged into an interior on apply, so downstream .Interior/.Exterior access must resolve). Mirrors NewInterior. |
 | [`TARDIS:NewLanguage`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_localization.lua#L86)() -> `tardis_language` | Functionally identical to {} but gives proper type checking for languages |
 | [`TARDIS:NewPart`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_parts.lua#L646)() -> [`gmod_tardis_part`](Parts-Reference#gmod_tardis_part) | Functionally identical to PART = {} but gives proper type checking for parts |

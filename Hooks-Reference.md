@@ -196,7 +196,7 @@ Listen with `hook.Add(name, id, func)`.
 | [`CanTool`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_helper.lua#L84)(`ply`: `Player`, `pp_trace`: `TraceResult`, `""`) | Shared |
 | [`SpawnlistContentChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/metadata/sh_spawnmenu.lua#L460)() | Client |
 | [`TARDIS_LanguageChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/sh_localization.lua#L238)(`langCode`: `any`, `oldLangCode`: `string`) | Shared |
-| [`TARDIS_MetadataLoaded`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L540)() | Shared |
-| [`TARDIS_PostMetadataLoaded`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L541)() | Shared |
+| [`TARDIS_MetadataLoaded`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L541)() | Shared |
+| [`TARDIS_PostMetadataLoaded`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/sh_metadata.lua#L542)() | Shared |
 | [`TARDIS_SettingChanged`](https://github.com/AmyJeanes/TARDIS/blob/main/lua/tardis/libraries/libraries/sh_settings.lua#L512)(`id`: `string`, `value`: `any`, `old_value`: `any`, `ply`: `Player`) | Shared |
 <!-- END GENERATED API REFERENCE -->
